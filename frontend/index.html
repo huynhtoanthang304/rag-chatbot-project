@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAG Chatbot · Hỏi đáp tài liệu</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f1;color:#193d30;font:15px/1.55 "Segoe UI",Arial,sans-serif}
+header{background:white;border-bottom:1px solid #e0e9e0}
+nav,main{width:min(920px,94%);margin:auto;display:flex;gap:20px}
+nav{height:72px;align-items:center}
+.brand{letter-spacing:-1px;font-size:25px;font-weight:750;display:flex;align-items:center;gap:9px}
+.brand b{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:#174535;color:#dafa98;font-style:italic}
+nav span{border-radius:20px;background:#eff6df;font-weight:600;padding:4px 11px;font-size:12px}
+a{margin-left:auto;text-decoration:none;color:#426258;font-size:14px}
+main{padding:24px 0;align-items:start}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+button:disabled{opacity:.6;cursor:wait}
+button:hover{color:#548029}
+h1,h2,p{margin:0}
+h1,h2{font-size:18px;font-weight:630;letter-spacing:-.4px}
+.chat{background:#fff;border:1px solid #dfe8dd;border-radius:20px}
+.chat{flex:1;min-width:0;display:flex;flex-direction:column;height:clamp(510px,calc(100dvh - 122px),900px)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.heading{padding:19px 25px;border-bottom:1px solid #eef1ed}
+#clear,.examples button{font-size:14px;border:1px solid #dce6dd;border-radius:28px;padding:9px 15px}
+#clear:hover,.examples button:hover{background:#f2f6ec}
+#clear{border-radius:10px;padding:6px 11px;font-size:13px}
+#log{flex:1;display:flex;flex-direction:column;overflow:auto;gap:18px;padding:24px 28px}
+#welcome{text-align:center;margin:auto;width:100%}
+#welcome h2{font-size:clamp(22px,2.2vw,30px);line-height:1.3;letter-spacing:-1px;margin:10px 0}
+#welcome p,small{color:#63766d}
+.examples{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:26px auto 0;max-width:510px}
+.examples b{color:#46825f;margin-right:7px}
+form{display:flex;gap:10px;margin:0 24px;padding:9px 9px 9px 17px;border:1px solid #cddccf;border-radius:18px;box-shadow:0 4px 12px #1e4b3007}
+form:focus-within{border-color:#46825f}
+input{outline:none;border:0;flex:1;min-width:0;font-size:16px}
+form button{background:#194837;color:white;border-radius:12px;font-size:25px;width:42px;height:42px}
+form button:hover{color:#daff94}
+.chat>small{text-align:center;margin:10px 12px 16px;font-size:12px}
+small{display:block;font-size:12px;font-weight:400}
+.message{align-self:flex-start;max-width:90%;white-space:pre-line;overflow-wrap:anywhere}
+.user{align-self:flex-end;color:white;background:#1b4a3c;padding:10px 16px;border-radius:16px 16px 4px 16px}
+.bot:before{display:block;content:"RAG Chatbot";font-size:13px;font-weight:bold;color:#477553;margin-bottom:5px}
+details{padding:9px;background:#f3f7ee;border-left:3px solid #abc691;font-size:14px;margin-top:8px}
+summary{cursor:pointer;font-weight:600}
+.message small{margin-top:8px}
+.votes{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px}
+.votes button{border:1px solid #d8e4d9;border-radius:16px;padding:5px 10px}
+.votes button[aria-pressed=true]{background:#174535;color:white}
+@media(max-width:850px){main{display:block;padding:12px 0}.chat{height:clamp(600px,calc(100dvh - 88px),800px)}nav{height:58px;gap:10px}#log,.heading{padding:14px}h1{font-size:16px}#clear{font-size:12px}form{margin:0 12px}#welcome svg{width:106px}.examples{margin-top:14px}}
+nav,main{width:min(1160px,94%)}
+.chat{min-width:0}
+aside{width:304px;display:grid;gap:14px}
+aside section{background:white;border:1px solid #dfe8dd;border-radius:18px;padding:19px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:18px;padding:4px 9px;background:#ecf6e3;color:#315b34}
+aside p{margin:10px 0 0;color:#567162;font-size:13px}
+.step{display:flex;align-items:center;justify-content:space-between;font-size:13px;gap:9px;padding:9px 0;border-bottom:1px solid #edf2ea}
+.step:last-child{border:none}.step small{color:#376048;font-variant-numeric:tabular-nums}
+.step.active{font-weight:700;color:#225a39}.step.active small{color:#994c0c}
+.src{display:block;text-align:left;margin-top:10px;color:#275b46;font-size:13px;overflow-wrap:anywhere}
+.src:hover{text-decoration:underline}#traceid{overflow-wrap:anywhere;margin-top:8px}
+#history{font-size:12px;color:#567162}
+@media(max-width:850px){aside{width:100%;margin-top:12px;grid-template-columns:1fr 1fr}.brand{font-size:19px}nav{gap:10px}}
+@media(max-width:540px){aside{grid-template-columns:1fr}.message{max-width:98%}nav a{font-size:13px}.votes{flex-wrap:wrap}#history{display:none}#clear{white-space:nowrap}}
+</style></head>
+<body>
+<header><nav><div class="brand"><b>R</b>RAG Chatbot</div><a href="/monitor">Giám sát</a><a style="margin:0" href="/docs">API ↗</a></nav></header>
+<main>
+<section class="chat">
+<div class="row heading"><h1>Hỏi đáp tài liệu</h1><span id="history"></span><button id="clear">＋ Trò chuyện mới</button></div>
+<div id="log" role="log">
+<div id="welcome">
+<svg viewBox="0 0 144 112" width="144" aria-hidden="true">
+<ellipse cx="72" cy="98" rx="51" ry="6" fill="#e9eee6"/>
+<g transform="rotate(-10 72 60)">
+<rect x="23" y="32" width="93" height="56" rx="11" fill="#123d32"/>
+<path d="M37 43L62 13l36 30" fill="#c2ed89" stroke="#123d32" stroke-width="2.5"/>
+<path d="M52 46L91 16l20 30" fill="#e4faad" stroke="#123d32" stroke-width="2.5"/>
+<rect x="23" y="41" width="97" height="52" rx="10" fill="#43836b" stroke="#123d32" stroke-width="2.5"/>
+<rect x="91" y="57" width="32" height="20" rx="7" fill="#fffdf6" stroke="#123d32" stroke-width="2.5"/>
+<circle cx="101" cy="67" r="3" fill="#143f34"/>
+<path d="M43 60v3m22-3v3m-17 8q6 7 12 0" fill="none" stroke="white" stroke-width="3.4" stroke-linecap="round"/>
+</g><path d="M120 9q1 13 12 14-11 1-12 14-1-13-12-14 11-1 12-14M20 8q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9" fill="#e7a531"/></svg>
+<h2>Bạn muốn hỏi gì về ví FinMate?</h2>
+<p>Tra cứu chính sách và hướng dẫn sử dụng ví giả lập, kèm nguồn tham khảo.</p>
+<div class="examples">
+<button data-q="Hạn mức chuyển tiền mỗi ngày là bao nhiêu?"><b>↗</b>Hạn mức chuyển tiền</button>
+<button data-q="Phí chuyển tiền liên ngân hàng là bao nhiêu?"><b>₫</b>Tìm hiểu phí chuyển tiền</button>
+<button data-q="Thanh toán thất bại thì bao lâu được hoàn tiền?"><b>⌕</b>Thời gian hoàn tiền</button>
+<button data-q="Mã QR động theo đơn có hiệu lực bao lâu?"><b>◷</b>Thời hạn của mã QR</button>
+</div></div></div>
+<form><input aria-label="Câu hỏi" placeholder="Nhập câu hỏi của bạn…" maxlength="500" autocomplete="off" required><button aria-label="Gửi">↑</button></form>
+<small>Dữ liệu giả lập · Lưu tối đa 20 lượt trong tab này. Không nhập thông tin cá nhân.</small>
+</section>
+<aside>
+<section><div class="row"><h2>Quá trình trả lời</h2><span class="badge" id="state">Sẵn sàng</span></div>
+<p id="config"></p><div id="pipeline"></div><small id="traceid"></small></section>
+<section><h2>Nguồn tham khảo</h2><div id="references"><p>Chọn một câu hỏi để xem tài liệu được sử dụng.</p></div></section>
+</aside>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const log = $('#log'), welcome = $('#welcome'), input = $('input');
+let previous_source = null, busy = false;
+function add(parent, tag, value='', cls='') {
+  const node = document.createElement(tag);
+  node.textContent = value;
+  node.className = cls;
+  parent.append(node);
+  return node;
+}
+const sessionKey='finmate.chat.v1';
+let turns=[];
+const stageLabels={start:'Tiếp nhận',response_cache:'Cache trả lời',queue:'Chờ xử lý',rewrite:'Diễn giải câu hỏi',query_cache:'Cache truy vấn',bm25:'Tìm kiếm BM25',dense:'Tìm kiếm vector',rerank:'Xếp hạng',cross:'Xếp hạng ngữ nghĩa',semantic:'Đánh giá ngữ nghĩa',verification:'Xác minh nguồn',context:'Tạo ngữ cảnh',generation:'Sinh câu trả lời',render:'Ghép dẫn chứng',join_wait:'Chờ kết quả chung'};
+function persist(){
+  try{sessionStorage.setItem(sessionKey,JSON.stringify(turns))}catch{}
+  $('#history').textContent=turns.length?turns.length+' lượt trong tab':'';
+}
+function step(key,timing){
+  const row=add($('#pipeline'),'div',stageLabels[key]||key,'step'+(timing==null?' active':''));
+  add(row,'small',timing==null?'Đang chạy…':timing.toLocaleString('vi-VN',{maximumFractionDigits:2})+' ms');
+}
+function resetPanel(){
+  $('#pipeline').replaceChildren();
+  $('#traceid').textContent='';
+  $('#state').textContent='Sẵn sàng';
+  $('#references').replaceChildren();
+}
+async function streamAnswer(question,bot){
+  const res=await fetch('/api/chat/stream',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({question,previous_source})});
+  if(!res.ok)throw Error(res.status);
+  const reader=res.body.pipeThrough(new TextDecoderStream()).getReader();
+  let buffer='',answer='';
+  while(true){
+    const {done,value}=await reader.read();
+    if(done)throw Error('Missing result');
+    buffer+=value;
+    let pos;
+    while((pos=buffer.indexOf('\n\n'))>=0){
+      const block=buffer.slice(0,pos);buffer=buffer.slice(pos+2);
+      if(block.startsWith(':'))continue;
+      const [kind,json]=block.split('\n');
+      const payload=JSON.parse(json.slice(6));
+      if(kind==='event: stage'){
+        $('#pipeline').replaceChildren();step(payload,null);
+        bot.textContent=(stageLabels[payload]||payload)+'…';
+      }else if(kind==='event: text'){answer+=payload;bot.textContent=answer}
+      else if(kind==='event: result'){return payload}
+      else if(kind==='event: error')throw Error(payload);
+    }
+  }
+}
+async function ask(question) {
+  if (busy || !question) return;
+  busy = true;
+  welcome.remove();
+  resetPanel();$('#state').textContent='Đang xử lý';
+  input.value = '';
+  add(log,'div',question,'message user');
+  const bot = add(log,'div','Đang tra cứu…','message bot');
+  document.querySelectorAll('button').forEach(b => b.disabled = true);
+  log.scrollTop = log.scrollHeight;
+  try {
+    const result=await streamAnswer(question,bot);
+    turns.push({question,result});turns=turns.slice(-20);persist();
+    render(question,result,bot);
+    while(log.children.length>40)log.firstElementChild.remove();
+  } catch {
+    bot.textContent='Chưa kết nối được với FinMate. Hãy thử lại.';
+    resetPanel();$('#state').textContent='Gián đoạn';
+  } finally {
+    busy = false;
+    document.querySelectorAll('button').forEach(b => b.disabled = false);
+    log.scrollTop = log.scrollHeight;
+  }
+}
+function render(question,result,bot){
+    resetPanel();
+    $('#state').textContent=result.fallback?'Dự phòng':result.cache==='hit'?'Từ cache':result.engine==='abstain'?'Từ chối':'Hoàn tất';
+    for(const [name,ms] of Object.entries(result.stages_ms||{}))step(name,ms);
+    $('#traceid').textContent='Mã lượt hỏi · '+result.request_id.slice(0,9);
+    if(!result.sources.length)add($('#references'),'p','Chưa có nguồn đủ căn cứ để trả lời.');
+    bot.textContent = result.answer;
+    previous_source = result.source?.id || null;
+    for (const source of result.sources || []) {
+      const detail = add(bot,'details');
+      add(detail,'summary','Nguồn · '+source.title);
+      const meta = source.metadata;
+      if(meta.documentId) add(detail,'small',meta.documentId+' · Hiệu lực từ '+meta.effectiveFrom);
+      if (!meta.documentId) add(detail,'small','FAQ · '+meta.category+' · '+source.id);
+      if (result.query !== question) add(detail,'small','Truy vấn · '+result.query);
+      add(detail,'p',source.text);
+      const ref=add($('#references'),'button','↗ '+source.title,'src');
+      add($('#references'),'small',source.id);
+      ref.onclick=()=>{detail.open=true;detail.scrollIntoView({block:'nearest',behavior:'smooth'})};
+    }
+    const labels = {extractive:'Trích nguyên văn',abstain:'Chưa đủ thông tin'};
+    const mode = result.direct?'Trả trực tiếp':result.mode === 'evidence' ? 'Chọn dẫn chứng' : '';
+    add(bot,'small',[result.retrieval?.toUpperCase(),labels[result.engine] || result.engine,mode,result.elapsed_ms+' ms'].filter(Boolean).join(' · '));
+    const votes=add(bot,'div','','votes');
+    const status=add(votes,'span','', '');
+    status.setAttribute('role','status');
+    for(const [vote,label] of [['up','Hữu ích'],['down','Chưa đúng']]){
+      const b=add(votes,'button',label);
+      b.setAttribute('aria-pressed',String(result.vote===vote));
+      b.onclick=async()=>{
+        const buttons=votes.querySelectorAll('button');
+        buttons.forEach(btn=>btn.disabled=true);
+        try {
+          const response=await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},
+            body:JSON.stringify({request_id:result.request_id,vote})});
+          if(!response.ok) throw Error();
+          buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn===b)));
+          result.vote=vote;persist();status.textContent='Đã ghi nhận';
+        } catch {status.textContent='Chưa lưu được'}
+        finally {buttons.forEach(btn=>btn.disabled=false)}
+      };
+    }
+}
+document.onclick = e => { const b=e.target.closest('[data-q]'); if (b) ask(b.dataset.q) };
+$('form').onsubmit = e => { e.preventDefault(); ask(input.value.trim()) };
+$('#clear').onclick = () => {
+  previous_source=null;turns=[];persist();resetPanel();log.replaceChildren(welcome);input.value='';input.focus();
+  add($('#references'),'p','Chọn một câu hỏi để xem tài liệu được sử dụng.');
+};
+try{
+ turns=JSON.parse(sessionStorage.getItem(sessionKey)||'[]').slice(-20);
+ if(turns.length)welcome.remove();
+ for(const {question,result} of turns){add(log,'div',question,'message user');render(question,result,add(log,'div','','message bot'))}
+ log.scrollTop=log.scrollHeight;persist();
+}catch{$('#clear').click()}
+fetch('/health').then(r=>r.json()).then(s=>{
+ $('#config').textContent=s.search.toUpperCase()+' · '+s.sections+' đoạn tài liệu · '+(s.configured_model||'Trích nguyên văn');
+}).catch(()=>{$('#config').textContent='Chưa đọc được cấu hình'});
+</script></body></html>

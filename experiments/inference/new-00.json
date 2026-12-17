@@ -1,0 +1,162 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 47.001,
+    "p50_ms": 4824.951999999999,
+    "p95_ms": 10625.016,
+    "qps": 0.213,
+    "cache": {
+      "miss": 10
+    },
+    "direct": 2,
+    "fallback": 0,
+    "cpu_s": 192.672,
+    "peak_gib": 3.065,
+    "generation": 8,
+    "verification": 1,
+    "prompt_tokens": 2457,
+    "output_tokens": 98
+  },
+  "rows": [
+    {
+      "uid": "test-1",
+      "ms": 5399.576,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bills#identity"
+      ],
+      "answer": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê.\nDanh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ.\nTên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị.\nĐổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.",
+      "signature": "ab617b3d0ba003968547c91f9edfdaf2bf12440c911d0e2c436e375ac9a18eab",
+      "ok": true
+    },
+    {
+      "uid": "test-2",
+      "ms": 6858.336,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bills#identity"
+      ],
+      "answer": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê.\nDanh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ.\nTên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị.\nĐổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.",
+      "signature": "ab617b3d0ba003968547c91f9edfdaf2bf12440c911d0e2c436e375ac9a18eab",
+      "ok": true
+    },
+    {
+      "uid": "test-3",
+      "ms": 4630.405,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bills#pending"
+      ],
+      "answer": "Trong thời gian đồng bộ, trạng thái trên cổng của nhà cung cấp có thể cập nhật sau lịch sử ví. Nếu giao dịch đã thành công, đối chiếu mã hợp đồng, kỳ thu và số tiền. Với ba giá trị đều khớp, chọn Kiểm tra đồng bộ trong giao dịch gốc sau 60 phút nếu công nợ vẫn chưa thay đổi.\nLưu ý: Một kỳ thu khác còn mở không đồng nghĩa với việc thanh toán trước đó thất bại. Cần kiểm tra từng kỳ riêng trước khi lập yêu cầu đối chiếu.",
+      "signature": "f3e5b490458ea1f368dde59d4219b37e82a21749fb8b60855eeaa17abfe98e28",
+      "ok": true
+    },
+    {
+      "uid": "test-4",
+      "ms": 10625.016,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bills#pending"
+      ],
+      "answer": "Trong thời gian đồng bộ, trạng thái trên cổng của nhà cung cấp có thể cập nhật sau lịch sử ví. Nếu giao dịch đã thành công, đối chiếu mã hợp đồng, kỳ thu và số tiền. Với ba giá trị đều khớp, chọn Kiểm tra đồng bộ trong giao dịch gốc sau 60 phút nếu công nợ vẫn chưa thay đổi.\nLưu ý: Một kỳ thu khác còn mở không đồng nghĩa với việc thanh toán trước đó thất bại. Cần kiểm tra từng kỳ riêng trước khi lập yêu cầu đối chiếu.",
+      "signature": "f3e5b490458ea1f368dde59d4219b37e82a21749fb8b60855eeaa17abfe98e28",
+      "ok": true
+    },
+    {
+      "uid": "test-5",
+      "ms": 4606.311,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "refund#partial"
+      ],
+      "answer": "Ví dụ, một đơn hàng 250.000 đồng được hoàn hai lần tương ứng 40.000 đồng và 60.000 đồng.\nTổng số tiền đã hoàn là 100.000 đồng và phần còn lại của đơn là 150.000 đồng.\nKhi kiểm tra, chỉ cộng các dòng có trạng thái Đã hoàn và cùng mã đơn gốc.",
+      "signature": "3c5045a72bb0b135919c70594b7f3b15ceb1785a2f5aa8b63a31d14438475b3e",
+      "ok": true
+    },
+    {
+      "uid": "test-6",
+      "ms": 4356.754,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "refund#partial"
+      ],
+      "answer": "Ví dụ, một đơn hàng 250.000 đồng được hoàn hai lần tương ứng 40.000 đồng và 60.000 đồng. Tổng số tiền đã hoàn là 100.000 đồng và phần còn lại của đơn là 150.000 đồng. Khi kiểm tra, chỉ cộng các dòng có trạng thái Đã hoàn và cùng mã đơn gốc.\nMỗi dòng hoàn có mã riêng. Nếu cùng một mã hoàn xuất hiện trong thông báo và trong lịch sử, chỉ ghi nhận mã đó một lần.",
+      "signature": "61697364adad088750ea3eaeaf4a914f75547660d39812f6e2be672bd999f7b2",
+      "ok": true
+    },
+    {
+      "uid": "test-7",
+      "ms": 5019.499,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "qr#double"
+      ],
+      "answer": "Hai thông báo mang cùng mã FM chỉ phản ánh một giao dịch. Hai mã FM khác nhau cần được kiểm tra thêm theo mã đơn, tên cửa hàng, số tiền và kết quả cuối cùng. Trong tình huống hai lần thanh toán đều thành công nhưng chỉ có một đơn hàng, mở Chi tiết và chọn Báo giao dịch trùng.\nGhi nhận mã của lần thanh toán thứ nhất trong trường Giao dịch gốc.\nĐiền mã còn lại vào trường Giao dịch cần đối chiếu.\nKiểm tra mã đơn trên cả hai biên nhận rồi chọn Gửi yêu cầu.",
+      "signature": "85981344f648f0270a6792fb0fedbaddfc0a656494aa23e52551e422d4da0a74",
+      "ok": true
+    },
+    {
+      "uid": "test-8",
+      "ms": 5319.285,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "qr#double"
+      ],
+      "answer": "Hai thông báo mang cùng mã FM chỉ phản ánh một giao dịch.\nHai mã FM khác nhau cần được kiểm tra thêm theo mã đơn, tên cửa hàng, số tiền và kết quả cuối cùng.\nTrong tình huống hai lần thanh toán đều thành công nhưng chỉ có một đơn hàng, mở Chi tiết và chọn Báo giao dịch trùng.",
+      "signature": "1d58f4a26da63242210a43ec35da927220d40d15e7ee44267ee0197ba49c297c",
+      "ok": true
+    },
+    {
+      "uid": "test-9",
+      "ms": 86.546,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "qr#counter"
+      ],
+      "answer": "Một đơn hàng trị giá 85.000 đồng tạo ra hai mã giao dịch. Mã thứ nhất ghi Thất bại, mã thứ hai ghi Thành công. Chỉ lần thanh toán 85.000 đồng thành công mới có biên nhận hoàn tất. Nếu khoản trừ của lần thất bại chưa được hoàn, tra cứu theo chính mã thất bại và quy trình hoàn tiền, không tạo yêu cầu thanh toán trùng.",
+      "signature": "74df8de28dfd625c404e10c38438dc3484350a77c9c566c9a769d86f032bcc90",
+      "ok": true
+    },
+    {
+      "uid": "test-10",
+      "ms": 95.94,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "qr#counter"
+      ],
+      "answer": "Một đơn hàng trị giá 85.000 đồng tạo ra hai mã giao dịch. Mã thứ nhất ghi Thất bại, mã thứ hai ghi Thành công. Chỉ lần thanh toán 85.000 đồng thành công mới có biên nhận hoàn tất. Nếu khoản trừ của lần thất bại chưa được hoàn, tra cứu theo chính mã thất bại và quy trình hoàn tiền, không tạo yêu cầu thanh toán trùng.",
+      "signature": "74df8de28dfd625c404e10c38438dc3484350a77c9c566c9a769d86f032bcc90",
+      "ok": true
+    }
+  ]
+}

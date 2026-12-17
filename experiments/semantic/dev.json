@@ -1,0 +1,1202 @@
+[
+  {
+    "gold": "transfer-fee",
+    "question": "Phí chuyển tiền liên ngân hàng là bao nhiêu?",
+    "accepted": true,
+    "top": "transfer-fee",
+    "score": 3.195939779281616,
+    "ms": 594.29
+  },
+  {
+    "gold": "transfer-fee",
+    "question": "chuyen khoan mat phi ko",
+    "accepted": true,
+    "top": "transfer-fee",
+    "score": -0.8909208178520203,
+    "ms": 69.25
+  },
+  {
+    "gold": "transfer-limit",
+    "question": "Một ngày tôi chuyển được tối đa bao nhiêu tiền?",
+    "accepted": true,
+    "top": "transfer-limit",
+    "score": -0.054671406745910645,
+    "ms": 62.33
+  },
+  {
+    "gold": "transfer-limit",
+    "question": "han muc chuyen khoan trong ngay",
+    "accepted": true,
+    "top": "transfer#limits",
+    "score": -5.621831893920898,
+    "ms": 77.64
+  },
+  {
+    "gold": "transfer-pending",
+    "question": "Tôi đã bị trừ tiền mà người nhận chưa thấy tiền tới",
+    "accepted": true,
+    "top": "transfer-pending",
+    "score": 4.0936808586120605,
+    "ms": 78.94
+  },
+  {
+    "gold": "transfer-pending",
+    "question": "chuyen khoan bi treo phai lam sao",
+    "accepted": true,
+    "top": "transfer-pending",
+    "score": -7.6793599128723145,
+    "ms": 56.51
+  },
+  {
+    "gold": "transfer-wrong",
+    "question": "Tôi lỡ gửi tiền sai người thì xử lý sao?",
+    "accepted": true,
+    "top": "transfer-wrong",
+    "score": -1.4222805500030518,
+    "ms": 65.85
+  },
+  {
+    "gold": "transfer-wrong",
+    "question": "chuyen nham tai khoan roi",
+    "accepted": true,
+    "top": "transfer-wrong",
+    "score": -5.4264044761657715,
+    "ms": 33.48
+  },
+  {
+    "gold": "cashin",
+    "question": "Nạp ví tối thiểu bao nhiêu?",
+    "accepted": true,
+    "top": "cashin",
+    "score": 2.3606503009796143,
+    "ms": 78.59
+  },
+  {
+    "gold": "cashin",
+    "question": "lam sao nap tien tu ngan hang",
+    "accepted": true,
+    "top": "funding#split",
+    "score": -3.986743211746216,
+    "ms": 92.36
+  },
+  {
+    "gold": "cashout",
+    "question": "Rút tiền về ngân hàng có tốn phí không?",
+    "accepted": true,
+    "top": "cashout",
+    "score": 2.348816156387329,
+    "ms": 49.14
+  },
+  {
+    "gold": "cashout",
+    "question": "rut ve tai khoan toi da bao nhieu",
+    "accepted": true,
+    "top": "cashout",
+    "score": -4.000930309295654,
+    "ms": 74.77
+  },
+  {
+    "gold": "refund",
+    "question": "Thanh toán báo lỗi bao lâu thì nhận lại tiền?",
+    "accepted": true,
+    "top": "refund",
+    "score": -1.2466723918914795,
+    "ms": 59.64
+  },
+  {
+    "gold": "refund",
+    "question": "thanh toan that bai bao gio hoan tien",
+    "accepted": true,
+    "top": "refund",
+    "score": -3.4207522869110107,
+    "ms": 67.52
+  },
+  {
+    "gold": "history",
+    "question": "Làm sao tìm mã giao dịch cũ?",
+    "accepted": true,
+    "top": "history",
+    "score": -1.1715075969696045,
+    "ms": 58.64
+  },
+  {
+    "gold": "history",
+    "question": "xem lai lich su giao dich o dau",
+    "accepted": true,
+    "top": "history",
+    "score": -1.8739345073699951,
+    "ms": 74.25
+  },
+  {
+    "gold": "qr",
+    "question": "Trả tiền bằng QR tại quầy như thế nào?",
+    "accepted": true,
+    "top": "qr",
+    "score": 2.3273558616638184,
+    "ms": 67.07
+  },
+  {
+    "gold": "qr",
+    "question": "cach quet ma khi di mua hang",
+    "accepted": true,
+    "top": "qr-fail",
+    "score": -4.030742645263672,
+    "ms": 57.21
+  },
+  {
+    "gold": "verify",
+    "question": "Xác minh danh tính cần những giấy tờ nào?",
+    "accepted": true,
+    "top": "verify",
+    "score": -3.750540018081665,
+    "ms": 53.22
+  },
+  {
+    "gold": "verify",
+    "question": "dinh danh vi bang cccd",
+    "accepted": true,
+    "top": "verify",
+    "score": -9.066017150878906,
+    "ms": 95.22
+  },
+  {
+    "gold": "link",
+    "question": "Tôi cần làm gì để thêm ngân hàng vào ví?",
+    "accepted": true,
+    "top": "link",
+    "score": 0.7683171033859253,
+    "ms": 53.79
+  },
+  {
+    "gold": "link",
+    "question": "cach lien ket the",
+    "accepted": true,
+    "top": "bank-count",
+    "score": -3.3140809535980225,
+    "ms": 43.58
+  },
+  {
+    "gold": "unlink",
+    "question": "Tôi muốn xóa liên kết với ngân hàng",
+    "accepted": true,
+    "top": "unlink",
+    "score": 3.4245362281799316,
+    "ms": 63.94
+  },
+  {
+    "gold": "unlink",
+    "question": "go the khoi vi",
+    "accepted": true,
+    "top": "unlink",
+    "score": -4.381378173828125,
+    "ms": 95.27
+  },
+  {
+    "gold": "reset",
+    "question": "Tôi quên mã PIN phải làm thế nào?",
+    "accepted": true,
+    "top": "reset",
+    "score": -2.33025860786438,
+    "ms": 127.18
+  },
+  {
+    "gold": "reset",
+    "question": "mat mat khau dang nhap",
+    "accepted": true,
+    "top": "reset",
+    "score": -4.826834201812744,
+    "ms": 65.78
+  },
+  {
+    "gold": "otp",
+    "question": "Không thấy mã xác thực gửi qua SMS",
+    "accepted": true,
+    "top": "otp",
+    "score": -1.8907239437103271,
+    "ms": 60.54
+  },
+  {
+    "gold": "otp",
+    "question": "gui lai otp sau bao lau",
+    "accepted": true,
+    "top": "otp",
+    "score": 0.553606390953064,
+    "ms": 95.15
+  },
+  {
+    "gold": "lock",
+    "question": "Tôi mất máy muốn khóa tài khoản gấp",
+    "accepted": true,
+    "top": "lock",
+    "score": -1.0123788118362427,
+    "ms": 110.38
+  },
+  {
+    "gold": "lock",
+    "question": "that lac dien thoai lam sao khoa vi",
+    "accepted": true,
+    "top": "lock",
+    "score": -7.162833213806152,
+    "ms": 90.71
+  },
+  {
+    "gold": "close",
+    "question": "Muốn hủy tài khoản vĩnh viễn cần điều kiện gì?",
+    "accepted": true,
+    "top": "close",
+    "score": -3.632502794265747,
+    "ms": 88.74
+  },
+  {
+    "gold": "close",
+    "question": "toi muon dong vi",
+    "accepted": true,
+    "top": "close",
+    "score": -1.9345142841339111,
+    "ms": 63.6
+  },
+  {
+    "gold": "rename",
+    "question": "Làm thế nào chỉnh sửa tên trên hồ sơ?",
+    "accepted": true,
+    "top": "rename",
+    "score": 2.099877119064331,
+    "ms": 41.72
+  },
+  {
+    "gold": "rename",
+    "question": "doi ten hien thi",
+    "accepted": true,
+    "top": "rename",
+    "score": -5.523561477661133,
+    "ms": 39.68
+  },
+  {
+    "gold": "alerts",
+    "question": "Cài đặt báo thay đổi số dư ở đâu?",
+    "accepted": true,
+    "top": "alerts",
+    "score": 3.0723602771759033,
+    "ms": 54.53
+  },
+  {
+    "gold": "alerts",
+    "question": "cach tat thong bao giao dich",
+    "accepted": true,
+    "top": "alerts",
+    "score": -5.166691780090332,
+    "ms": 63.16
+  },
+  {
+    "gold": "about",
+    "question": "FinMate là ứng dụng gì?",
+    "accepted": true,
+    "top": "about",
+    "score": 7.3781867027282715,
+    "ms": 57.08
+  },
+  {
+    "gold": "verify-time",
+    "question": "Xét duyệt định danh mất mấy ngày?",
+    "accepted": true,
+    "top": "verify-time",
+    "score": 2.2908191680908203,
+    "ms": 66.14
+  },
+  {
+    "gold": "support",
+    "question": "Chăm sóc khách hàng làm việc đến mấy giờ?",
+    "accepted": true,
+    "top": "support",
+    "score": -1.5163971185684204,
+    "ms": 69.26
+  },
+  {
+    "gold": "bank-count",
+    "question": "Liên kết tối đa mấy ngân hàng?",
+    "accepted": true,
+    "top": "bank-count",
+    "score": 3.8785221576690674,
+    "ms": 47.51
+  },
+  {
+    "gold": "bank-default",
+    "question": "Đổi ngân hàng mặc định ở chỗ nào?",
+    "accepted": true,
+    "top": "bank-default",
+    "score": 0.5514249205589294,
+    "ms": 57.35
+  },
+  {
+    "gold": "cashin-limit",
+    "question": "Giới hạn nạp tiền trong một ngày là bao nhiêu?",
+    "accepted": true,
+    "top": "cashin-limit",
+    "score": 0.7649785280227661,
+    "ms": 82.38
+  },
+  {
+    "gold": "cashout-time",
+    "question": "Rút tiền mãi chưa tới ngân hàng",
+    "accepted": true,
+    "top": "cashout-time",
+    "score": 0.764531135559082,
+    "ms": 84.44
+  },
+  {
+    "gold": "transfer-wallet",
+    "question": "Gửi tiền cho bạn bè bằng số điện thoại",
+    "accepted": true,
+    "top": "transfer-wallet",
+    "score": -4.205750942230225,
+    "ms": 72.43
+  },
+  {
+    "gold": "transfer-bank",
+    "question": "Chuyển tiền tới số tài khoản ngân hàng thế nào?",
+    "accepted": true,
+    "top": "transfer-bank",
+    "score": 5.529862880706787,
+    "ms": 53.25
+  },
+  {
+    "gold": "dispute",
+    "question": "Làm thế nào kiểm tra tiến độ tra soát?",
+    "accepted": true,
+    "top": "dispute",
+    "score": 1.6940841674804688,
+    "ms": 52.97
+  },
+  {
+    "gold": "qr-fail",
+    "question": "Camera không quét được mã QR",
+    "accepted": true,
+    "top": "qr-fail",
+    "score": 9.796666145324707,
+    "ms": 49.99
+  },
+  {
+    "gold": "qr-double",
+    "question": "Tôi bị trừ tiền hai lần ở cùng một cửa hàng",
+    "accepted": true,
+    "top": "qr-double",
+    "score": 1.2551391124725342,
+    "ms": 60.17
+  },
+  {
+    "gold": "electric",
+    "question": "Tôi muốn đóng tiền điện qua ví",
+    "accepted": true,
+    "top": "electric",
+    "score": -4.110935688018799,
+    "ms": 39.28
+  },
+  {
+    "gold": "water",
+    "question": "Nhập mã danh bộ để trả tiền nước ở đâu?",
+    "accepted": true,
+    "top": "water",
+    "score": 1.0394032001495361,
+    "ms": 57.43
+  },
+  {
+    "gold": "internet",
+    "question": "Thanh toán tiền mạng Internet như thế nào?",
+    "accepted": true,
+    "top": "internet",
+    "score": 0.4035189151763916,
+    "ms": 45.76
+  },
+  {
+    "gold": "reminder",
+    "question": "Có thể đặt nhắc hạn hóa đơn hàng tháng không?",
+    "accepted": true,
+    "top": "bills#remind",
+    "score": 2.629225730895996,
+    "ms": 113.65
+  },
+  {
+    "gold": "mobile",
+    "question": "Nạp điện thoại có những mệnh giá nào?",
+    "accepted": true,
+    "top": "mobile",
+    "score": 4.859140872955322,
+    "ms": 53.13
+  },
+  {
+    "gold": "mobile-delay",
+    "question": "Nạp thẻ rồi mà thuê bao chưa nhận được",
+    "accepted": true,
+    "top": "mobile-delay",
+    "score": 1.0229706764221191,
+    "ms": 91.68
+  },
+  {
+    "gold": "-",
+    "question": "Thời tiết ngày mai ra sao?",
+    "accepted": false,
+    "top": "refund#calendar",
+    "score": -4.864120960235596,
+    "ms": 142.48
+  },
+  {
+    "gold": "-",
+    "question": "Giá vàng hôm nay là bao nhiêu?",
+    "accepted": false,
+    "top": "rename",
+    "score": -8.25841236114502,
+    "ms": 63.54
+  },
+  {
+    "gold": "-",
+    "question": "Viết cho tôi một bài thơ",
+    "accepted": false,
+    "top": "qr#counter",
+    "score": -5.963857173919678,
+    "ms": 96.01
+  },
+  {
+    "gold": "-",
+    "question": "Lãi suất vay mua nhà là bao nhiêu?",
+    "accepted": false,
+    "top": "qr#dynamic",
+    "score": -8.51766300201416,
+    "ms": 163.48
+  },
+  {
+    "gold": "-",
+    "question": "Tôi có thể nuôi mèo không?",
+    "accepted": false,
+    "top": "bank#slots",
+    "score": -10.57723331451416,
+    "ms": 143.21
+  },
+  {
+    "gold": "-",
+    "question": "Cho tôi biết tỷ giá USD",
+    "accepted": false,
+    "top": "verify#profile",
+    "score": -6.515455722808838,
+    "ms": 109.34
+  },
+  {
+    "gold": "-",
+    "question": "Đặt vé máy bay đi Hà Nội",
+    "accepted": false,
+    "top": "lock",
+    "score": -4.253596782684326,
+    "ms": 75.9
+  },
+  {
+    "gold": "-",
+    "question": "Gợi ý cổ phiếu nên mua",
+    "accepted": false,
+    "top": "qr#dynamic",
+    "score": -5.5318732261657715,
+    "ms": 142.85
+  },
+  {
+    "gold": "-",
+    "question": "Ngân hàng nào đang có lãi suất cao nhất?",
+    "accepted": false,
+    "top": "transfer-bank",
+    "score": -9.55825424194336,
+    "ms": 69.46
+  },
+  {
+    "gold": "-",
+    "question": "Mua bảo hiểm y tế ở đâu?",
+    "accepted": false,
+    "top": "qr#dynamic",
+    "score": -7.104648590087891,
+    "ms": 129.16
+  },
+  {
+    "gold": "-",
+    "question": "Tháng này tôi chi bao nhiêu tiền ăn uống?",
+    "accepted": false,
+    "top": "reminder",
+    "score": -10.005888938903809,
+    "ms": 62.89
+  },
+  {
+    "gold": "-",
+    "question": "Tra giúp tôi giao dịch FM2007",
+    "accepted": false,
+    "top": "history",
+    "score": -3.800877094268799,
+    "ms": 85.0
+  },
+  {
+    "gold": "transfer#reset",
+    "question": "Chuyển lúc 23:58 nhưng hoàn tất lúc 00:02 thì tính vào tháng nào?",
+    "accepted": true,
+    "top": "transfer#reset",
+    "score": 7.9654717445373535,
+    "ms": 81.37
+  },
+  {
+    "gold": "transfer#limits",
+    "question": "Tôi đã chuyển 24 triệu hôm nay thì còn hạn mức bao nhiêu?",
+    "accepted": true,
+    "top": "transfer#limits",
+    "score": 1.5174481868743896,
+    "ms": 122.99
+  },
+  {
+    "gold": "transfer#tiers",
+    "question": "Chuyển liên ngân hàng từ lượt thứ sáu mất phí gì?",
+    "accepted": true,
+    "top": "transfer#example",
+    "score": 2.3122177124023438,
+    "ms": 103.64
+  },
+  {
+    "gold": "trace#time",
+    "question": "Phản hồi đầu tiên khi tra soát mất mấy ngày làm việc?",
+    "accepted": true,
+    "top": "dispute",
+    "score": 4.3787665367126465,
+    "ms": 45.44
+  },
+  {
+    "gold": "trace#duplicate",
+    "question": "Hai mã giao dịch khác nhau có dùng chung hồ sơ tra soát được không?",
+    "accepted": true,
+    "top": "trace#duplicate",
+    "score": 7.318580150604248,
+    "ms": 139.08
+  },
+  {
+    "gold": "funding#balance",
+    "question": "Tại sao không rút hết số dư hiển thị?",
+    "accepted": true,
+    "top": "funding#balance",
+    "score": 9.548977851867676,
+    "ms": 60.31
+  },
+  {
+    "gold": "funding#split",
+    "question": "Nạp từ hai ngân hàng có cộng chung hạn mức không?",
+    "accepted": true,
+    "top": "funding#split",
+    "score": 6.082729816436768,
+    "ms": 134.2
+  },
+  {
+    "gold": "bank#slots",
+    "question": "Tài khoản đang chờ xác minh có chiếm vị trí liên kết không?",
+    "accepted": true,
+    "top": "bank#slots",
+    "score": 9.752678871154785,
+    "ms": 99.88
+  },
+  {
+    "gold": "bank#default",
+    "question": "Nếu thay nguồn mặc định thì lệnh đã xác nhận dùng nguồn nào?",
+    "accepted": true,
+    "top": "bank#default",
+    "score": 8.39411449432373,
+    "ms": 124.27
+  },
+  {
+    "gold": "verify#quality",
+    "question": "Lỗi ID-02 khi định danh thì bổ sung ảnh nào?",
+    "accepted": true,
+    "top": "verify#quality",
+    "score": 3.734849214553833,
+    "ms": 143.43
+  },
+  {
+    "gold": "verify#review",
+    "question": "Hồ sơ cần bổ sung tính lại thời gian chờ duyệt từ khi nào?",
+    "accepted": true,
+    "top": "verify#review",
+    "score": 8.044501304626465,
+    "ms": 138.04
+  },
+  {
+    "gold": "qr#dynamic",
+    "question": "Mã QR động theo đơn có hiệu lực bao lâu?",
+    "accepted": true,
+    "top": "qr#dynamic",
+    "score": 1.3555824756622314,
+    "ms": 150.55
+  },
+  {
+    "gold": "qr#expired",
+    "question": "Mã hết hạn sau khi bấm xác nhận có hủy lệnh không?",
+    "accepted": true,
+    "top": "qr#expired",
+    "score": 2.4126274585723877,
+    "ms": 75.98
+  },
+  {
+    "gold": "refund#calendar",
+    "question": "Nếu thanh toán lỗi vào thứ Sáu thì ngày làm việc thứ ba là ngày nào?",
+    "accepted": true,
+    "top": "refund#calendar",
+    "score": 4.55103063583374,
+    "ms": 83.49
+  },
+  {
+    "gold": "refund#destination",
+    "question": "Tôi đã đổi ngân hàng mặc định thì khoản hoàn sẽ về đâu?",
+    "accepted": true,
+    "top": "refund#destination",
+    "score": 8.806879043579102,
+    "ms": 111.0
+  },
+  {
+    "gold": "refund#distinguish",
+    "question": "Trả lại một phần đơn thì phải chờ mấy ngày làm việc?",
+    "accepted": true,
+    "top": "refund#distinguish",
+    "score": -0.06489484757184982,
+    "ms": 121.5
+  },
+  {
+    "gold": "bills#remind",
+    "question": "Đặt lịch ngày 31 thì tháng 11 nhắc hôm nào?",
+    "accepted": true,
+    "top": "bills#remind",
+    "score": 4.740936756134033,
+    "ms": 112.21
+  },
+  {
+    "gold": "bills#period",
+    "question": "Kỳ Internet tháng 11 trả vào tháng 12 được ghi nhận trong tháng nào?",
+    "accepted": true,
+    "top": "bills#period",
+    "score": 7.880044937133789,
+    "ms": 101.93
+  },
+  {
+    "gold": "mobile#amount",
+    "question": "Mệnh giá thẻ nạp và số tiền bị trừ khác nhau vì sao?",
+    "accepted": true,
+    "top": "mobile#amount",
+    "score": 2.875614643096924,
+    "ms": 135.67
+  },
+  {
+    "gold": "profile#close",
+    "question": "Ví đã hết tiền mà còn yêu cầu tra soát có đóng được không?",
+    "accepted": true,
+    "top": "profile#close",
+    "score": 9.785992622375488,
+    "ms": 111.11
+  },
+  {
+    "gold": "about",
+    "question": "Bot có thể giải thích các dịch vụ nào của FinMate?",
+    "accepted": true,
+    "top": "about",
+    "score": 9.61987590789795,
+    "ms": 71.09
+  },
+  {
+    "gold": "verify",
+    "question": "Đối chiếu khuôn mặt khi định danh nằm trong bước nào?",
+    "accepted": true,
+    "top": "verify",
+    "score": -4.561392307281494,
+    "ms": 74.2
+  },
+  {
+    "gold": "verify-time",
+    "question": "Quá 24 giờ mà định danh vẫn chờ duyệt, vào mục nào kiểm tra?",
+    "accepted": true,
+    "top": "verify-time",
+    "score": 7.6157450675964355,
+    "ms": 84.29
+  },
+  {
+    "gold": "reset",
+    "question": "Khôi phục xong tài khoản có đặt mật khẩu mới được luôn không?",
+    "accepted": true,
+    "top": "reset",
+    "score": 1.0142302513122559,
+    "ms": 64.61
+  },
+  {
+    "gold": "otp",
+    "question": "Sau khi gửi lại mà OTP vẫn không đến thì kiểm tra thông tin gì trong Cá nhân?",
+    "accepted": true,
+    "top": "otp",
+    "score": 5.788448810577393,
+    "ms": 81.88
+  },
+  {
+    "gold": "lock",
+    "question": "Mất điện thoại, trên trang hỗ trợ phải bấm đâu để tạm dừng giao dịch đi?",
+    "accepted": true,
+    "top": "lock",
+    "score": 4.173686504364014,
+    "ms": 54.91
+  },
+  {
+    "gold": "close",
+    "question": "Để đóng ví thì số dư phải còn bao nhiêu?",
+    "accepted": true,
+    "top": "close",
+    "score": 3.6637449264526367,
+    "ms": 80.97
+  },
+  {
+    "gold": "rename",
+    "question": "muon thay biet danh trong ho so ca nhan",
+    "accepted": true,
+    "top": "verify#profile",
+    "score": -3.993175983428955,
+    "ms": 98.03
+  },
+  {
+    "gold": "alerts",
+    "question": "Tôi cần tắt cảnh báo mỗi lần số dư thay đổi",
+    "accepted": true,
+    "top": "alerts",
+    "score": 2.025529623031616,
+    "ms": 41.55
+  },
+  {
+    "gold": "support",
+    "question": "Địa chỉ email hỗ trợ mẫu có nhận thư thật không?",
+    "accepted": true,
+    "top": "support",
+    "score": 3.6919338703155518,
+    "ms": 83.65
+  },
+  {
+    "gold": "link",
+    "question": "Ví chưa xác thực có thêm được tài khoản ngân hàng không?",
+    "accepted": true,
+    "top": "link",
+    "score": 3.379861831665039,
+    "ms": 51.51
+  },
+  {
+    "gold": "unlink",
+    "question": "Gỡ nguồn ngân hàng trong ứng dụng thì phải chọn nút gì?",
+    "accepted": true,
+    "top": "unlink",
+    "score": 0.376597136259079,
+    "ms": 48.04
+  },
+  {
+    "gold": "bank-count",
+    "question": "Đang liên kết ba tài khoản mà muốn thêm cái thứ tư phải làm sao?",
+    "accepted": true,
+    "top": "link",
+    "score": -4.745951175689697,
+    "ms": 72.3
+  },
+  {
+    "gold": "bank-default",
+    "question": "Đặt tài khoản ưu tiên rồi lúc xác nhận có đổi nguồn được nữa không?",
+    "accepted": true,
+    "top": "bank-default",
+    "score": 7.074965000152588,
+    "ms": 45.12
+  },
+  {
+    "gold": "cashin",
+    "question": "Nap 5 nghin vao vi co du muc toi thieu ko",
+    "accepted": true,
+    "top": "cashin",
+    "score": -4.4763078689575195,
+    "ms": 47.44
+  },
+  {
+    "gold": "cashin-limit",
+    "question": "Hạn mức nạp được làm mới lúc mấy giờ?",
+    "accepted": true,
+    "top": "cashin-limit",
+    "score": 2.3179221153259277,
+    "ms": 71.51
+  },
+  {
+    "gold": "cashout",
+    "question": "Rút về ngân hàng mỗi ngày tối đa mấy triệu đồng?",
+    "accepted": true,
+    "top": "cashout",
+    "score": 4.178515911102295,
+    "ms": 82.16
+  },
+  {
+    "gold": "cashout-time",
+    "question": "Chờ rút về ngân hàng quá 15 phút rồi, mở yêu cầu ở đâu?",
+    "accepted": true,
+    "top": "cashout-time",
+    "score": -0.11942607164382935,
+    "ms": 61.7
+  },
+  {
+    "gold": "transfer-fee",
+    "question": "Gửi tiền từ ví này sang ví FinMate khác có tính phí không?",
+    "accepted": true,
+    "top": "transfer#scope",
+    "score": 3.2177610397338867,
+    "ms": 142.26
+  },
+  {
+    "gold": "transfer-limit",
+    "question": "Mỗi giao dịch chuyển tiền riêng lẻ của ví xác thực bị giới hạn bao nhiêu?",
+    "accepted": true,
+    "top": "transfer-limit",
+    "score": 6.7077741622924805,
+    "ms": 64.56
+  },
+  {
+    "gold": "transfer-pending",
+    "question": "Chuyển được nửa tiếng mà bên nhận chưa thấy tiền, yêu cầu tra soát ở đâu?",
+    "accepted": true,
+    "top": "trace#states",
+    "score": 0.30840975046157837,
+    "ms": 122.13
+  },
+  {
+    "gold": "transfer-wrong",
+    "question": "Lỡ chuyển nhầm số, vào đâu để báo?",
+    "accepted": true,
+    "top": "transfer-wrong",
+    "score": 0.5251646637916565,
+    "ms": 58.82
+  },
+  {
+    "gold": "transfer-wallet",
+    "question": "Chuyển đến ví bằng số điện thoại thì phải xác nhận lại những thông tin nào?",
+    "accepted": true,
+    "top": "transfer-wallet",
+    "score": -1.2414987087249756,
+    "ms": 83.82
+  },
+  {
+    "gold": "transfer-bank",
+    "question": "Điền thông tin nào sau khi chọn ngân hàng nhận?",
+    "accepted": true,
+    "top": "transfer-bank",
+    "score": -0.1555347740650177,
+    "ms": 59.77
+  },
+  {
+    "gold": "history",
+    "question": "Có cách nào lọc lịch sử theo trạng thái không?",
+    "accepted": true,
+    "top": "history",
+    "score": 2.84106707572937,
+    "ms": 72.14
+  },
+  {
+    "gold": "dispute",
+    "question": "Muốn xem tiến độ hồ sơ trong mục trợ giúp phải chọn gì?",
+    "accepted": true,
+    "top": "dispute",
+    "score": 1.8196396827697754,
+    "ms": 92.05
+  },
+  {
+    "gold": "qr",
+    "question": "Quét mã tại quầy mà ô số tiền trống thì ai nhập?",
+    "accepted": true,
+    "top": "qr",
+    "score": 4.670585632324219,
+    "ms": 92.78
+  },
+  {
+    "gold": "qr-fail",
+    "question": "Màn hình quét báo mã hết hạn, xin mã mới ở đâu?",
+    "accepted": true,
+    "top": "qr-fail",
+    "score": 1.6454789638519287,
+    "ms": 60.33
+  },
+  {
+    "gold": "qr-double",
+    "question": "Hai lần cùng thanh toán thành công một đơn, nên báo mục nào?",
+    "accepted": true,
+    "top": "qr-double",
+    "score": 3.6320583820343018,
+    "ms": 64.04
+  },
+  {
+    "gold": "electric",
+    "question": "Cần xem lại gì trước khi đồng ý trả hóa đơn điện lực?",
+    "accepted": true,
+    "top": "electric",
+    "score": -3.0215964317321777,
+    "ms": 66.31
+  },
+  {
+    "gold": "water",
+    "question": "tra ky thu tien nuoc can ma gi",
+    "accepted": true,
+    "top": "water",
+    "score": -1.181792974472046,
+    "ms": 82.74
+  },
+  {
+    "gold": "internet",
+    "question": "Mã hợp đồng Internet cho mình xem được các kỳ chưa đóng không?",
+    "accepted": true,
+    "top": "internet",
+    "score": 0.9443253874778748,
+    "ms": 46.66
+  },
+  {
+    "gold": "reminder",
+    "question": "Bật nhắc hóa đơn thì có bị tự trừ tiền không?",
+    "accepted": true,
+    "top": "reminder",
+    "score": 4.534971714019775,
+    "ms": 49.17
+  },
+  {
+    "gold": "mobile",
+    "question": "Thuê bao trả trước có nạp được 200 nghìn một lần không?",
+    "accepted": true,
+    "top": "mobile#amount",
+    "score": -3.196232318878174,
+    "ms": 160.26
+  },
+  {
+    "gold": "mobile-delay",
+    "question": "Lệnh nạp di động thành công, sau bao nhiêu phút được yêu cầu hỗ trợ?",
+    "accepted": false,
+    "top": "mobile-delay",
+    "score": 1.674383521080017,
+    "ms": 49.85
+  },
+  {
+    "gold": "transfer#tiers",
+    "question": "Lệnh chuyển đang xử lý có bị trừ lượt miễn phí ngay không?",
+    "accepted": true,
+    "top": "transfer#tiers",
+    "score": 2.222548246383667,
+    "ms": 150.05
+  },
+  {
+    "gold": "transfer#tiers",
+    "question": "Chuyển thất bại có mất một trong năm lượt miễn phí không?",
+    "accepted": true,
+    "top": "transfer#tiers",
+    "score": 1.0711768865585327,
+    "ms": 129.88
+  },
+  {
+    "gold": "transfer#reset",
+    "question": "Còn dư hai lượt chuyển miễn phí thì tháng sau có được cộng dồn không?",
+    "accepted": true,
+    "top": "transfer#reset",
+    "score": 2.631847620010376,
+    "ms": 115.43
+  },
+  {
+    "gold": "transfer#reset",
+    "question": "Đổi ngân hàng nhận có cho thêm năm lượt miễn phí nữa không?",
+    "accepted": true,
+    "top": "transfer#reset",
+    "score": 0.7315518856048584,
+    "ms": 113.02
+  },
+  {
+    "gold": "transfer#limits",
+    "question": "Phí chuyển có bị tính gộp vào hạn mức tiền gốc mỗi ngày không?",
+    "accepted": true,
+    "top": "transfer#limits",
+    "score": 4.7179951667785645,
+    "ms": 111.33
+  },
+  {
+    "gold": "transfer#limits",
+    "question": "Chuyển qua ngân hàng và gửi nội bộ có chung trần trong ngày?",
+    "accepted": true,
+    "top": "transfer#limits",
+    "score": 0.1164609044790268,
+    "ms": 83.77
+  },
+  {
+    "gold": "transfer#example",
+    "question": "Lần thứ sáu gửi 100.000 thì ví bị trừ tổng cộng bao nhiêu?",
+    "accepted": true,
+    "top": "transfer#example",
+    "score": 3.1640536785125732,
+    "ms": 93.42
+  },
+  {
+    "gold": "transfer#example",
+    "question": "Bốn lần chuyển thành công kèm một lần lỗi thì lần kế tiếp có tốn phí chưa?",
+    "accepted": true,
+    "top": "transfer#example",
+    "score": 4.916889667510986,
+    "ms": 62.28
+  },
+  {
+    "gold": "trace#time",
+    "question": "Hai ngày phản hồi có đồng nghĩa mình sẽ được hoàn tiền trong hai ngày không?",
+    "accepted": true,
+    "top": "refund#distinguish",
+    "score": -5.51621150970459,
+    "ms": 111.31
+  },
+  {
+    "gold": "trace#duplicate",
+    "question": "Mã TS khác mã FM chỗ nào?",
+    "accepted": true,
+    "top": "qr#double",
+    "score": -4.253686428070068,
+    "ms": 93.11
+  },
+  {
+    "gold": "trace#duplicate",
+    "question": "bam tra soat lan nua khi ho so con dang mo co tao ma moi khong",
+    "accepted": true,
+    "top": "trace#duplicate",
+    "score": -6.74159574508667,
+    "ms": 102.04
+  },
+  {
+    "gold": "funding#balance",
+    "question": "Số dư khả dụng 501.000 thì có đủ để rút 500.000 không?",
+    "accepted": true,
+    "top": "funding#balance",
+    "score": 8.41348934173584,
+    "ms": 65.66
+  },
+  {
+    "gold": "funding#split",
+    "question": "Khi lệnh nạp thất bại thì hạn mức đang giữ chỗ xử lý ra sao?",
+    "accepted": true,
+    "top": "funding#split",
+    "score": 3.428741931915283,
+    "ms": 99.51
+  },
+  {
+    "gold": "bank#slots",
+    "question": "Liên kết bị tạm ngưng có được chọn thanh toán không?",
+    "accepted": true,
+    "top": "bank#slots",
+    "score": -0.8197689652442932,
+    "ms": 127.07
+  },
+  {
+    "gold": "bank#default",
+    "question": "Nếu nguồn ưu tiên tạm ngưng thì có tự trừ ở tài khoản khác không?",
+    "accepted": true,
+    "top": "bank#default",
+    "score": 5.471107482910156,
+    "ms": 86.15
+  },
+  {
+    "gold": "verify#quality",
+    "question": "ID-03 là lỗi gì trên mặt trước?",
+    "accepted": true,
+    "top": "verify#quality",
+    "score": 3.841369152069092,
+    "ms": 93.92
+  },
+  {
+    "gold": "verify#review",
+    "question": "Trạng thái Cần bổ sung thì nên xem gì trước khi nộp lại?",
+    "accepted": true,
+    "top": "verify#review",
+    "score": 3.0447397232055664,
+    "ms": 130.67
+  },
+  {
+    "gold": "qr#dynamic",
+    "question": "Mã tĩnh tại quầy dùng đến lúc nào?",
+    "accepted": true,
+    "top": "qr#dynamic",
+    "score": -0.2607763409614563,
+    "ms": 94.32
+  },
+  {
+    "gold": "qr#expired",
+    "question": "Nếu chưa xác nhận mà QR đã hết hạn thì có phát sinh lệnh không?",
+    "accepted": true,
+    "top": "qr#expired",
+    "score": 4.017370700836182,
+    "ms": 129.24
+  },
+  {
+    "gold": "refund#calendar",
+    "question": "Lịch hoàn tiền giả lập có trừ ngày lễ không?",
+    "accepted": true,
+    "top": "refund#calendar",
+    "score": -0.3107377290725708,
+    "ms": 121.81
+  },
+  {
+    "gold": "refund#destination",
+    "question": "Hủy liên kết nguồn ban đầu rồi thì tra khoản hoàn ở đâu?",
+    "accepted": true,
+    "top": "bank#unlink",
+    "score": -0.12490465492010117,
+    "ms": 71.98
+  },
+  {
+    "gold": "refund#distinguish",
+    "question": "Cửa hàng hủy toàn bộ đơn sau thanh toán thì khi nào bắt đầu tính ngày hoàn?",
+    "accepted": true,
+    "top": "refund#distinguish",
+    "score": 2.250361204147339,
+    "ms": 140.62
+  },
+  {
+    "gold": "bills#remind",
+    "question": "Tháng ngắn đã nhắc vào ngày cuối, sang tháng đủ ngày có tự trở về lịch 31 không?",
+    "accepted": true,
+    "top": "bills#remind",
+    "score": 8.01964282989502,
+    "ms": 153.28
+  },
+  {
+    "gold": "mobile#amount",
+    "question": "Nạp mệnh giá 100k mà có ưu đãi 5k thì thuê bao thực nhận bao nhiêu?",
+    "accepted": true,
+    "top": "mobile#amount",
+    "score": -0.4091697633266449,
+    "ms": 268.71
+  },
+  {
+    "gold": "-",
+    "question": "Mở thẻ ghi nợ quốc tế thế nào?",
+    "accepted": false,
+    "top": "bills#pending",
+    "score": -4.298576354980469,
+    "ms": 128.08
+  },
+  {
+    "gold": "-",
+    "question": "cho xin du bao gia bitcoin tuan sau",
+    "accepted": false,
+    "top": "refund#calendar",
+    "score": -6.1107258796691895,
+    "ms": 121.07
+  },
+  {
+    "gold": "-",
+    "question": "Viết một đoạn Python tính giai thừa",
+    "accepted": false,
+    "top": "transfer#scope",
+    "score": -7.292129039764404,
+    "ms": 122.85
+  },
+  {
+    "gold": "-",
+    "question": "Hạn mức vay tín chấp cho sinh viên là bao nhiêu?",
+    "accepted": false,
+    "top": "transfer-limit",
+    "score": -3.67258620262146,
+    "ms": 53.29
+  },
+  {
+    "gold": "-",
+    "question": "Cửa hàng gần tôi có bán thẻ game không?",
+    "accepted": false,
+    "top": "qr",
+    "score": -5.973495960235596,
+    "ms": 45.63
+  }
+]

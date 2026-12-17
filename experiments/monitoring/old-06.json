@@ -1,0 +1,364 @@
+[
+  {
+    "id": "c50894f542004bddb31c2bdc261b7eb6",
+    "timestamp": 1797280484.7881305,
+    "stages": {
+      "rewrite": 0.057,
+      "bm25": 2.611,
+      "semantic": 105.687,
+      "context": 0.003,
+      "generation": 3944.825,
+      "render": 2.295
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 243,
+        "output": 8,
+        "load": 137.899,
+        "prefill": 2740.236,
+        "decode": 451.581,
+        "total": 3519.312
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 30.7118,
+    "checks": [
+      {
+        "doc": "transfer#reset",
+        "score": 7.08126,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "transfer#reset"
+    ],
+    "ms": 4063.049,
+    "wall_ms": 4094.457,
+    "uid": "extra-11",
+    "signature": "ce8ecc44df191be89daaa9653151dd523730a3b4b8a6f0f11476048ecc9886ff",
+    "ok": true
+  },
+  {
+    "id": "c423a72e19c7479486a01727d79b3677",
+    "timestamp": 1797280488.8826246,
+    "stages": {
+      "rewrite": 0.52,
+      "bm25": 0.935,
+      "semantic": 89.744,
+      "context": 0.004,
+      "generation": 4317.605,
+      "render": 1.674
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 256,
+        "output": 16,
+        "load": 103.246,
+        "prefill": 2782.612,
+        "decode": 982.234,
+        "total": 4016.798
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 27.1187,
+    "checks": [
+      {
+        "doc": "transfer#limits",
+        "score": 8.49834,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "transfer#limits"
+    ],
+    "ms": 4422.317,
+    "wall_ms": 4454.676,
+    "uid": "extra-12",
+    "signature": "4a28e78f4ae727dbe88994c82be3da9b97a0e1d8b66423a2a28d199d4d365c46",
+    "ok": true
+  },
+  {
+    "id": "90ce7cee07e54f21928b7ef2237e8220",
+    "timestamp": 1797280493.3373127,
+    "stages": {
+      "rewrite": 0.048
+    },
+    "calls": [],
+    "status": "ok",
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 12.906,
+    "wall_ms": 23.574,
+    "uid": "extra-13",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "2cd5c0bc3b314f2581eb47d4407b7a35",
+    "timestamp": 1797280493.3613942,
+    "stages": {
+      "rewrite": 0.035,
+      "bm25": 0.689
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 15.3231,
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 3.655,
+    "wall_ms": 13.421,
+    "uid": "extra-14",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "f2f6708e7d674715914f33752b5223a0",
+    "timestamp": 1797280493.3748236,
+    "stages": {
+      "rewrite": 0.037,
+      "bm25": 0.582,
+      "semantic": 42.886,
+      "verification": 4420.475,
+      "context": 0.005,
+      "generation": 3118.26,
+      "render": 0.265
+    },
+    "calls": [
+      {
+        "stage": "verification",
+        "prompt": 213,
+        "output": 8,
+        "load": 100.6,
+        "prefill": 3244.812,
+        "decode": 428.122,
+        "total": 4117.007
+      },
+      {
+        "stage": "generation",
+        "prompt": 149,
+        "output": 8,
+        "load": 100.665,
+        "prefill": 2169.968,
+        "decode": 420.967,
+        "total": 2826.107
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 25.7625,
+    "checks": [
+      {
+        "doc": "qr",
+        "score": -0.27921,
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "qr"
+    ],
+    "ms": 7589.072,
+    "wall_ms": 7617.641,
+    "uid": "extra-15",
+    "signature": "858ee11afbcaccc4d60193fb8836f8cf0b9ba4d5f0f459ab13c04d8046a06a9f",
+    "ok": false
+  },
+  {
+    "id": "2680092fc12c4b0eb8b10af1ded206a0",
+    "timestamp": 1797280500.9924138,
+    "stages": {
+      "rewrite": 0.076,
+      "bm25": 1.004,
+      "semantic": 82.051,
+      "verification": 5885.091,
+      "context": 0.007,
+      "generation": 4974.842,
+      "render": 4.557
+    },
+    "calls": [
+      {
+        "stage": "verification",
+        "prompt": 330,
+        "output": 8,
+        "load": 98.113,
+        "prefill": 4687.496,
+        "decode": 453.855,
+        "total": 5589.175
+      },
+      {
+        "stage": "generation",
+        "prompt": 266,
+        "output": 8,
+        "load": 98.082,
+        "prefill": 4014.264,
+        "decode": 450.887,
+        "total": 4691.445
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 13.8052,
+    "checks": [
+      {
+        "doc": "funding#matrix",
+        "score": -3.7288,
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "funding#matrix"
+    ],
+    "ms": 10966.253,
+    "wall_ms": 10999.821,
+    "uid": "extra-16",
+    "signature": "4f194d616df731264fcaadde62e8a17fdf80c444c247a310d3f25be3ee2ae07a",
+    "ok": false
+  },
+  {
+    "id": "274de0e9b0e24039ae2b6cdc04674b5c",
+    "timestamp": 1797280511.9924035,
+    "stages": {
+      "rewrite": 0.047,
+      "bm25": 0.573,
+      "semantic": 83.954
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 8.3082,
+    "checks": [
+      {
+        "doc": "funding#matrix",
+        "score": -6.51659,
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 96.461,
+    "wall_ms": 105.641,
+    "uid": "extra-17",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "40bec3be5da64a78895c92252adb1869",
+    "timestamp": 1797280512.0981452,
+    "stages": {
+      "rewrite": 0.041,
+      "bm25": 0.597
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 9.4543,
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 5.597,
+    "wall_ms": 13.755,
+    "uid": "extra-18",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "4cea0b292c0a4b6db74a3e473a6c3123",
+    "timestamp": 1797280512.112159,
+    "stages": {
+      "rewrite": 0.032,
+      "bm25": 1.088
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 32.5686,
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 3.688,
+    "wall_ms": 13.504,
+    "uid": "extra-19",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "f990ab384e4f45538e50086741a6d11d",
+    "timestamp": 1797280512.1251724,
+    "stages": {
+      "rewrite": 0.034,
+      "bm25": 0.786,
+      "semantic": 45.531,
+      "context": 0.004,
+      "generation": 1854.572,
+      "render": 0.258
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 137,
+        "output": 8,
+        "load": 97.088,
+        "prefill": 1001.924,
+        "decode": 276.183,
+        "total": 1511.318
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 28.6802,
+    "checks": [
+      {
+        "doc": "water",
+        "score": -2.81555,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "water"
+    ],
+    "ms": 1909.22,
+    "wall_ms": 1920.876,
+    "uid": "extra-20",
+    "signature": "8c6da1f4c4612af7197e4ed5c5eceec0bed2869490cd004c05eb70fe3a0bae42",
+    "ok": false
+  }
+]

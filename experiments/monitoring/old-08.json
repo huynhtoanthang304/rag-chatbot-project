@@ -1,0 +1,350 @@
+[
+  {
+    "id": "da1c7ed4b1fb457fbce7bcbcdc63a80d",
+    "timestamp": 1797280550.5340466,
+    "stages": {
+      "rewrite": 0.051,
+      "bm25": 1.307,
+      "semantic": 55.28,
+      "context": 0.002,
+      "generation": 2154.45,
+      "render": 0.29
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 143,
+        "output": 8,
+        "load": 82.7,
+        "prefill": 1145.971,
+        "decode": 556.435,
+        "total": 1904.472
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 32.5835,
+    "checks": [
+      {
+        "doc": "transfer-wallet",
+        "score": 2.77905,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "transfer-wallet"
+    ],
+    "ms": 2216.984,
+    "wall_ms": 2265.487,
+    "uid": "fresh-7",
+    "signature": "cec679569ff2ddc142a1821fa1235f0e87bd66fe28a812b9b5012f3ca22e81f2"
+  },
+  {
+    "id": "3da0025d22c94359a423ba3ca671106d",
+    "timestamp": 1797280552.7990086,
+    "stages": {
+      "rewrite": 0.045,
+      "bm25": 1.334,
+      "semantic": 53.772,
+      "context": 0.008,
+      "generation": 2490.572,
+      "render": 0.586
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 156,
+        "output": 6,
+        "load": 118.246,
+        "prefill": 1481.931,
+        "decode": 353.979,
+        "total": 2125.162
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 28.0457,
+    "checks": [
+      {
+        "doc": "cashout",
+        "score": 0.59012,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "cashout"
+    ],
+    "ms": 2557.355,
+    "wall_ms": 2610.655,
+    "uid": "fresh-8",
+    "signature": "2cca713b5d1dd81f3e4e662b25a7a9ee3bb87461ef6af69106e4e65ea36c2609"
+  },
+  {
+    "id": "fe7da03b63ef43ab84fbdec2c3c82252",
+    "timestamp": 1797280555.4104452,
+    "stages": {
+      "rewrite": 0.049,
+      "bm25": 2.869,
+      "semantic": 147.005,
+      "context": 0.004,
+      "generation": 5373.372,
+      "render": 1.809
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 315,
+        "output": 16,
+        "load": 118.4,
+        "prefill": 3716.264,
+        "decode": 986.522,
+        "total": 4983.728
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 28.9451,
+    "checks": [
+      {
+        "doc": "qr#dynamic",
+        "score": -0.32533,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "qr#dynamic"
+    ],
+    "ms": 5532.847,
+    "wall_ms": 5556.309,
+    "uid": "fresh-9",
+    "signature": "e5973101d130830463715292839c57567a7b9bde5c9f76498737abde1e16d127"
+  },
+  {
+    "id": "b3864d9cd4314358823d6f0dd1cc1104",
+    "timestamp": 1797280560.9665902,
+    "stages": {
+      "rewrite": 0.061,
+      "bm25": 0.938,
+      "semantic": 91.234,
+      "verification": 6650.769,
+      "context": 0.005,
+      "generation": 4960.873,
+      "render": 2.121
+    },
+    "calls": [
+      {
+        "stage": "verification",
+        "prompt": 314,
+        "output": 20,
+        "load": 103.69,
+        "prefill": 4341.534,
+        "decode": 1167.161,
+        "total": 6337.674
+      },
+      {
+        "stage": "generation",
+        "prompt": 250,
+        "output": 14,
+        "load": 87.165,
+        "prefill": 3570.887,
+        "decode": 888.764,
+        "total": 4669.487
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 48.5438,
+    "checks": [
+      {
+        "doc": "bank#default",
+        "score": 7.55301,
+        "verified": true,
+        "accepted": true,
+        "evidence": 4,
+        "reason": "supported"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "bank#default"
+    ],
+    "ms": 11739.684,
+    "wall_ms": 11762.073,
+    "uid": "fresh-10",
+    "signature": "e9f555b2e2a88fceb3152f17569d2ff4b1efcfb94a139280cdbf044f8f1f9056"
+  },
+  {
+    "id": "8065c6ed66a44e4287d8d79de5f1cbbd",
+    "timestamp": 1797280572.7292116,
+    "stages": {
+      "rewrite": 0.084,
+      "bm25": 0.825,
+      "semantic": 41.044
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 18.855,
+    "checks": [
+      {
+        "doc": "electric",
+        "score": -4.80521,
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 57.378,
+    "wall_ms": 68.102,
+    "uid": "fresh-11",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d"
+  },
+  {
+    "id": "9e10bcaf5f6f465da95cbf84ebfcfe72",
+    "timestamp": 1797280572.7974498,
+    "stages": {
+      "rewrite": 0.043,
+      "bm25": 0.744,
+      "semantic": 48.01
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 24.0757,
+    "checks": [
+      {
+        "doc": "qr",
+        "score": 0.95478,
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 52.837,
+    "wall_ms": 61.537,
+    "uid": "fresh-12",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d"
+  },
+  {
+    "id": "1c9a1825e05e492ea68e6ef34b1578d7",
+    "timestamp": 1797280572.858703,
+    "stages": {
+      "rewrite": 0.043,
+      "bm25": 0.939
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 19.7303,
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 9.576,
+    "wall_ms": 18.325,
+    "uid": "fresh-13",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d"
+  },
+  {
+    "id": "6b27216ed44f4fd9916a969789488319",
+    "timestamp": 1797280572.8767638,
+    "stages": {
+      "rewrite": 0.035,
+      "bm25": 0.692,
+      "semantic": 45.312
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 10.275,
+    "checks": [
+      {
+        "doc": "link",
+        "score": -6.08594,
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 49.751,
+    "wall_ms": 58.564,
+    "uid": "fresh-14",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d"
+  },
+  {
+    "id": "b5eb452c053944a7b7998234bbf92a2b",
+    "timestamp": 1797280572.935969,
+    "stages": {
+      "rewrite": 0.042,
+      "bm25": 0.981
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 23.2072,
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 3.688,
+    "wall_ms": 14.391,
+    "uid": "fresh-15",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d"
+  },
+  {
+    "id": "ffe2bf0659fa43c096d44140b0c1974a",
+    "timestamp": 1797280572.9500282,
+    "stages": {
+      "rewrite": 0.051,
+      "bm25": 0.777,
+      "semantic": 70.132
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 21.0152,
+    "checks": [
+      {
+        "doc": "internet",
+        "score": -2.32867,
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 76.617,
+    "wall_ms": 87.419,
+    "uid": "fresh-16",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d"
+  }
+]

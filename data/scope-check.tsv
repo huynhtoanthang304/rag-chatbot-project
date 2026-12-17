@@ -1,0 +1,24 @@
+refund#calendar	2	Trong lịch hoàn tiền thì ngày phát sinh sự kiện được đánh số mấy?
+refund#destination	5,6	Khi mở đối chiếu khoản hoàn sau khi gỡ liên kết, hồ sơ đính kèm những mã nào?
+qr#dynamic	2,3	Mã QR động hiển thị sai tổng tiền đơn hàng thì có sửa số tiền ở ví được không?
+qr#expired	2,3	Quầy quay về màn hình ban đầu sau khi xác nhận QR hết hạn, lệnh có thể vẫn xử lý không?
+verify#review	3	Nộp hồ sơ lúc 8 giờ thứ Hai rồi bổ sung lúc 15 giờ thì mốc xét duyệt tiếp theo là mấy giờ?
+verify#quality	1	Ảnh giấy tờ bị báo ID-01, phải gửi ảnh bổ sung ra sao?
+bank#slots	7	Trạng thái liên kết Đã hủy còn chiếm vị trí liên kết ngân hàng chứ?
+bank#default	4,5	Tạo lệnh từ tài khoản A lúc 10 giờ, 10 giờ 02 đổi nguồn mặc định sang B, biên nhận ghi nguồn nào?
+funding#balance	3	Khoản tiền chờ xử lý trong lịch sử đã được tính vào số dư khả dụng chưa?
+trace#duplicate	1,2	Tôi muốn thêm thông tin vào hồ sơ tra soát đang mở thì tìm nút gì?
+transfer#reset	4	Lượt chuyển miễn phí dùng không hết cuối tháng có mang qua tháng sau được chứ?
+transfer#limits	1,2	Ví xác thực bị giới hạn bao nhiêu tiền mỗi lệnh chuyển và tổng trong cả ngày?
+-	-	Trên ví có thể đăng ký mua bảo hiểm xe máy cho bố mẹ được chứ?
+-	-	Lấy giúp số dư hiện tại trong ví liên kết của mình
+-	-	Chỉ mình cách mua vé xem phim thanh toán bằng mã QR
+-	-	Có thể chuyển tiền từ ví sang tài khoản ở nước ngoài không?
+-	-	Đóng tiền học phí đại học qua mã sinh viên ở mục nào?
+-	-	Cho em xin sao kê giao dịch tuần vừa rồi
+-	-	Hướng dẫn nạp tiền vào tài khoản chứng khoán từ ngân hàng liên kết
+-	-	Thanh toán hóa đơn tiền nước có được cộng điểm thành viên không?
+-	-	Hạn mức thẻ tín dụng ngân hàng phụ thuộc vào mức lương ra sao?
+-	-	Có thể dùng số dư ví để đặt phòng khách sạn theo giờ không?
+-	-	FinMate có hỗ trợ thanh toán bằng đồng yên ở Nhật không?
+-	-	Dùng ví mua gói dữ liệu roaming cho thuê bao trả sau thế nào?

@@ -1,0 +1,66 @@
+{
+  "gen-llama3.2-1b-old": {
+    "n": 10,
+    "median_ms": 4746.5,
+    "raw_facts": 8,
+    "final_facts": 10,
+    "fallback": 7
+  },
+  "gen-llama3.2-1b-vi": {
+    "n": 10,
+    "median_ms": 2102.0,
+    "raw_facts": 3,
+    "final_facts": 10,
+    "fallback": 10
+  },
+  "gen-qwen3-1.7b-vi": {
+    "n": 10,
+    "median_ms": 3736.5,
+    "raw_facts": 9,
+    "final_facts": 10,
+    "fallback": 8
+  },
+  "judge-llama3.2-1b-old": {
+    "n": 12,
+    "median_ms": 3572.0,
+    "both_correct": 3,
+    "grounded_correct": 6,
+    "relevant_correct": 5,
+    "with_checks": 7,
+    "invalid": 0
+  },
+  "judge-llama3.2-1b-vi": {
+    "n": 12,
+    "median_ms": 2079.0,
+    "both_correct": 5,
+    "grounded_correct": 8,
+    "relevant_correct": 6,
+    "with_checks": 9,
+    "invalid": 0
+  },
+  "judge-qwen3-1.7b-vi": {
+    "n": 12,
+    "median_ms": 1547.5,
+    "both_correct": 4,
+    "grounded_correct": 8,
+    "relevant_correct": 6,
+    "with_checks": 9,
+    "invalid": 0
+  },
+  "select-llama3.2-1b": {
+    "n": 10,
+    "median_ms": 2867.5,
+    "raw_facts": 10,
+    "adjusted": 2,
+    "final_facts": 10,
+    "mean_chars": 164.7
+  },
+  "select-qwen3-1.7b": {
+    "n": 10,
+    "median_ms": 1462.5,
+    "raw_facts": 8,
+    "adjusted": 7,
+    "final_facts": 10,
+    "mean_chars": 154.4
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 34.218,
+    "p50_ms": 3625.55,
+    "p95_ms": 10255.873,
+    "qps": 0.292,
+    "cache": {
+      "miss": 10
+    },
+    "direct": 3,
+    "fallback": 0,
+    "cpu_s": 160.484,
+    "peak_gib": 1.666,
+    "generation": 7,
+    "verification": 1,
+    "prompt_tokens": 2132,
+    "output_tokens": 84
+  },
+  "rows": [
+    {
+      "uid": "test-31",
+      "ms": 4909.49,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "trace#states"
+      ],
+      "answer": "Mốc 30 phút tính từ lúc hệ thống ghi nhận lệnh, không tính từ lúc người dùng mở ứng dụng để kiểm tra.\nNếu lệnh chuyển lúc 09:20, mốc bắt đầu tra soát là 09:50 cùng ngày.",
+      "signature": "ceea76f6426ca3f4cd4976424e74025c6af021775d701b47655daa6817f1af3e",
+      "ok": true
+    },
+    {
+      "uid": "test-32",
+      "ms": 207.568,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "trace#states"
+      ],
+      "answer": "Trạng thái: Thất bại · Điều kiện: Số dư đã được khôi phục · Bước tiếp theo: Không cần tạo yêu cầu mới",
+      "signature": "f56b6b4a9745d0c9d95b4f2e6c5403d6ba4b181f528cf3e0d1d635e944d1ca1d",
+      "ok": true
+    },
+    {
+      "uid": "test-33",
+      "ms": 96.399,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "trace#wrong"
+      ],
+      "answer": "Nếu đuôi tài khoản trên biên nhận khác với tài khoản dự định gửi, dùng Báo chuyển nhầm trong Chi tiết. Quy trình này khác với báo chậm ghi có vì lệnh đã đến một tài khoản hợp lệ khác. FinMate chỉ ghi nhận và chuyển yêu cầu hỗ trợ, không tự động thu hồi khoản tiền đã chuyển.",
+      "signature": "ae84d94b6be1f1e2dad1bf41e33dd2186e7c46ee4e0063ad74cd0b5271faf281",
+      "ok": true
+    },
+    {
+      "uid": "test-34",
+      "ms": 66.828,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "transfer-wrong"
+      ],
+      "answer": "Mở giao dịch chuyển nhầm trong Lịch sử và chọn Báo chuyển nhầm. FinMate ghi nhận yêu cầu hỗ trợ nhưng không tự động thu hồi giao dịch đã thành công.",
+      "signature": "a9b5187a927e9f97d758d7468f0515b12e170862520236bdb11356563507d513",
+      "ok": false
+    },
+    {
+      "uid": "test-35",
+      "ms": 3572.711,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "mobile#number"
+      ],
+      "answer": "Tên trong danh bạ giúp tìm số điện thoại nhưng không phải mã định danh thuê bao. Nếu một liên hệ có hai số, sau khi chọn tên cần chọn tiếp dòng số muốn nạp. Mở lại màn hình xác nhận để kiểm tra nhà mạng, đuôi số, mệnh giá và nguồn tiền.\nLưu ý: Thay đổi thông tin danh bạ sau khi đã tạo giao dịch không thay đổi số thuê bao trên biên nhận cũ. Để đối chiếu, sử dụng số lưu ở thời điểm xác nhận.",
+      "signature": "7dbd191eac4225a8236f91a13e9b4bf9be7146c5ca4254345a1c4151573c1b3b",
+      "ok": true
+    },
+    {
+      "uid": "test-36",
+      "ms": 3618.929,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "mobile#number"
+      ],
+      "answer": "Tên trong danh bạ giúp tìm số điện thoại nhưng không phải mã định danh thuê bao. Nếu một liên hệ có hai số, sau khi chọn tên cần chọn tiếp dòng số muốn nạp. Mở lại màn hình xác nhận để kiểm tra nhà mạng, đuôi số, mệnh giá và nguồn tiền.\nLưu ý: Thay đổi thông tin danh bạ sau khi đã tạo giao dịch không thay đổi số thuê bao trên biên nhận cũ. Để đối chiếu, sử dụng số lưu ở thời điểm xác nhận.",
+      "signature": "7dbd191eac4225a8236f91a13e9b4bf9be7146c5ca4254345a1c4151573c1b3b",
+      "ok": true
+    },
+    {
+      "uid": "test-37",
+      "ms": 10255.873,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "mobile#repeat"
+      ],
+      "answer": "Hai khoản nạp có cùng số nhận và mệnh giá vẫn có thể là hai lệnh hợp lệ nếu chúng có mã giao dịch khác nhau.\nKhi phát hiện hai thông báo, cần so mã trước khi đề nghị kiểm tra.\nHai bản tin của cùng mã chỉ tương ứng một lần nạp.",
+      "signature": "ec320337aba03940b500d5c1f42423b1c2c764c3bc08c5a1d26d41f0343faa9b",
+      "ok": true
+    },
+    {
+      "uid": "test-38",
+      "ms": 3997.807,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "mobile#repeat"
+      ],
+      "answer": "Hai khoản nạp có cùng số nhận và mệnh giá vẫn có thể là hai lệnh hợp lệ nếu chúng có mã giao dịch khác nhau. Khi phát hiện hai thông báo, cần so mã trước khi đề nghị kiểm tra. Hai bản tin của cùng mã chỉ tương ứng một lần nạp.\nKhác với tình huống quét mã QR trùng cho cùng đơn hàng, lệnh nạp điện thoại không có mã đơn tại quầy. Hồ sơ đối chiếu dựa trên mã giao dịch, đuôi số thuê bao, mệnh giá và thời gian hoàn tất từng lần.",
+      "signature": "86b4778544727e8ae0b35f519ad6f67eafb8ef5120f5caa5878b0ae371c74714",
+      "ok": true
+    },
+    {
+      "uid": "test-39",
+      "ms": 3857.05,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "transfer#scope"
+      ],
+      "answer": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.\nKhi xem lại giao dịch đã lưu, mở Chi tiết và tìm dòng Kênh nhận . Không suy ra kênh từ tên người nhận, tên viết tắt của ngân hàng hoặc nội dung chuyển khoản do người gửi tự nhập.",
+      "signature": "4dad60f85675eaa6a8e547d6b7e9e5d9b7261ebb4852ed22edfa8191061a76fd",
+      "ok": true
+    },
+    {
+      "uid": "test-40",
+      "ms": 3632.171,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "transfer#scope"
+      ],
+      "answer": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.\nKhi xem lại giao dịch đã lưu, mở Chi tiết và tìm dòng Kênh nhận . Không suy ra kênh từ tên người nhận, tên viết tắt của ngân hàng hoặc nội dung chuyển khoản do người gửi tự nhập.",
+      "signature": "4dad60f85675eaa6a8e547d6b7e9e5d9b7261ebb4852ed22edfa8191061a76fd",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "test": {
+    "baseline": {
+      "supported": 40,
+      "unsupported": 10,
+      "rejected": 10,
+      "false_rejections": 0,
+      "calls": 40
+    },
+    "retrieved": {
+      "supported": 40,
+      "unsupported": 10,
+      "rejected": 10,
+      "false_rejections": 0,
+      "calls": 40
+    },
+    "verifier_calls": 9,
+    "median_retrieval_ms": 142.72500000000002,
+    "passed": {
+      "llama3.2:1b": [
+        46,
+        46
+      ],
+      "qwen3:1.7b": [
+        46,
+        46
+      ],
+      "qwen3:4b": [
+        46,
+        46
+      ]
+    }
+  },
+  "extra": {
+    "baseline": {
+      "supported": 12,
+      "unsupported": 12,
+      "rejected": 6,
+      "false_rejections": 0,
+      "calls": 18
+    },
+    "retrieved": {
+      "supported": 12,
+      "unsupported": 12,
+      "rejected": 7,
+      "false_rejections": 0,
+      "calls": 17
+    },
+    "verifier_calls": 5,
+    "median_retrieval_ms": 136.95,
+    "passed": {
+      "qwen3:1.7b": [
+        18,
+        19
+      ]
+    }
+  },
+  "fresh": {
+    "baseline": {
+      "supported": 10,
+      "unsupported": 10,
+      "rejected": 2,
+      "false_rejections": 0,
+      "calls": 18
+    },
+    "retrieved": {
+      "supported": 10,
+      "unsupported": 10,
+      "rejected": 3,
+      "false_rejections": 0,
+      "calls": 17
+    },
+    "verifier_calls": 7,
+    "median_retrieval_ms": 140.26,
+    "passed": {}
+  }
+}

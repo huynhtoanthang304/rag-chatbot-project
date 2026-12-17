@@ -1,0 +1,20 @@
+transfer#reset	Chuyển lúc 23:58 nhưng hoàn tất lúc 00:02 thì tính vào tháng nào?
+transfer#limits	Tôi đã chuyển 24 triệu hôm nay thì còn hạn mức bao nhiêu?
+transfer#tiers	Chuyển liên ngân hàng từ lượt thứ sáu mất phí gì?
+trace#time	Phản hồi đầu tiên khi tra soát mất mấy ngày làm việc?
+trace#duplicate	Hai mã giao dịch khác nhau có dùng chung hồ sơ tra soát được không?
+funding#balance	Tại sao không rút hết số dư hiển thị?
+funding#split	Nạp từ hai ngân hàng có cộng chung hạn mức không?
+bank#slots	Tài khoản đang chờ xác minh có chiếm vị trí liên kết không?
+bank#default	Nếu thay nguồn mặc định thì lệnh đã xác nhận dùng nguồn nào?
+verify#quality	Lỗi ID-02 khi định danh thì bổ sung ảnh nào?
+verify#review	Hồ sơ cần bổ sung tính lại thời gian chờ duyệt từ khi nào?
+qr#dynamic	Mã QR động theo đơn có hiệu lực bao lâu?
+qr#expired	Mã hết hạn sau khi bấm xác nhận có hủy lệnh không?
+refund#calendar	Nếu thanh toán lỗi vào thứ Sáu thì ngày làm việc thứ ba là ngày nào?
+refund#destination	Tôi đã đổi ngân hàng mặc định thì khoản hoàn sẽ về đâu?
+refund#distinguish	Trả lại một phần đơn thì phải chờ mấy ngày làm việc?
+bills#remind	Đặt lịch ngày 31 thì tháng 11 nhắc hôm nào?
+bills#period	Kỳ Internet tháng 11 trả vào tháng 12 được ghi nhận trong tháng nào?
+mobile#amount	Mệnh giá thẻ nạp và số tiền bị trừ khác nhau vì sao?
+profile#close	Ví đã hết tiền mà còn yêu cầu tra soát có đóng được không?

@@ -1,0 +1,102 @@
+{
+  "metrics": {
+    "llama3.2:1b": {
+      "model": "llama3.2:1b",
+      "quant": "Q8_0",
+      "n": 40,
+      "n_live": 48,
+      "live_ok": 38,
+      "load_s": 4.61,
+      "p50_s": 3.6979,
+      "p95_s": 4.6257,
+      "cpu_s_per_call": 16.0573,
+      "mean_cores": 4.4353,
+      "tokens_s": 21.6616,
+      "peak_rss_gib": 1.6441,
+      "vram_gib": 0.0,
+      "raw_full": 22,
+      "raw_exact": 3,
+      "final_full": 39,
+      "final_exact": 3,
+      "adjusted": 29,
+      "live_full": 36,
+      "raw_f1": 0.3572,
+      "raw_recall": 0.5917,
+      "raw_precision": 0.2869,
+      "final_f1": 0.4952,
+      "final_recall": 0.9875,
+      "final_precision": 0.3594
+    },
+    "qwen3:1.7b": {
+      "model": "qwen3:1.7b",
+      "quant": "Q4_K_M",
+      "n": 40,
+      "n_live": 48,
+      "live_ok": 38,
+      "load_s": 1.8354,
+      "p50_s": 2.6315,
+      "p95_s": 3.9415,
+      "cpu_s_per_call": 14.6257,
+      "mean_cores": 5.5665,
+      "tokens_s": 24.6995,
+      "peak_rss_gib": 1.9817,
+      "vram_gib": 0.0,
+      "raw_full": 31,
+      "raw_exact": 8,
+      "final_full": 40,
+      "final_exact": 3,
+      "adjusted": 28,
+      "live_full": 36,
+      "raw_f1": 0.5791,
+      "raw_recall": 0.825,
+      "raw_precision": 0.487,
+      "final_f1": 0.5028,
+      "final_recall": 1.0,
+      "final_precision": 0.3652
+    },
+    "qwen3:4b": {
+      "model": "qwen3:4b",
+      "quant": "Q4_K_M",
+      "n": 40,
+      "n_live": 48,
+      "live_ok": 38,
+      "load_s": 2.768,
+      "p50_s": 7.3033,
+      "p95_s": 9.8886,
+      "cpu_s_per_call": 41.93,
+      "mean_cores": 5.6637,
+      "tokens_s": 11.3293,
+      "peak_rss_gib": 3.4742,
+      "vram_gib": 0.0,
+      "raw_full": 30,
+      "raw_exact": 14,
+      "final_full": 39,
+      "final_exact": 3,
+      "adjusted": 25,
+      "live_full": 36,
+      "raw_f1": 0.7126,
+      "raw_recall": 0.8708,
+      "raw_precision": 0.7328,
+      "final_f1": 0.4969,
+      "final_recall": 0.9875,
+      "final_precision": 0.3727
+    }
+  },
+  "paired_raw_f1_delta_ci95": {
+    "llama3.2:1b minus qwen3:1.7b": [
+      -0.2219,
+      -0.3333,
+      -0.1155
+    ],
+    "llama3.2:1b minus qwen3:4b": [
+      -0.3554,
+      -0.4943,
+      -0.2102
+    ],
+    "qwen3:1.7b minus qwen3:4b": [
+      -0.1335,
+      -0.2339,
+      -0.0392
+    ]
+  }
+}

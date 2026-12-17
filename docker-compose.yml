@@ -1,0 +1,14 @@
+name: rag-chatbot-cv
+services:
+  rag-chatbot:
+    build: .
+    ports:
+      - "127.0.0.1:8018:8017"
+    environment:
+      FINMATE_SEARCH: bm25
+      FINMATE_MODEL: ""
+      FINMATE_MONITOR_KEY: "${FINMATE_MONITOR_KEY:-}"
+    volumes:
+      - telemetry:/app/data/processed
+volumes:
+  telemetry:

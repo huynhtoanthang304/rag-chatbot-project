@@ -1,0 +1,1946 @@
+{
+  "exportDate": "2026-12-14T08:00:00.000Z",
+  "database": "finmate_demo",
+  "tables": {
+    "knowledgeDocuments": [
+      {
+        "id": "KB-transfer-v2",
+        "slug": "transfer",
+        "title": "Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "transfer",
+        "categoryId": "sending",
+        "service": {
+          "id": "transfer",
+          "name": "Chuyển tiền"
+        },
+        "category": {
+          "id": "sending",
+          "name": "Chuyển tiền và tra soát"
+        },
+        "excerpt": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Chuyển tiền và tra soát</nav>\n<h1>Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày</h1>\n<section id=\"scope\"><h2><span>Phân biệt chuyển ví và chuyển liên ngân hàng</span></h2>\n<p>Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.</p>\n<p>Khi xem lại giao dịch đã lưu, mở Chi tiết và tìm dòng <strong>Kênh nhận</strong>. Không suy ra kênh từ tên người nhận, tên viết tắt của ngân hàng hoặc nội dung chuyển khoản do người gửi tự nhập.</p>\n</section>\n<section id=\"tiers\"><h2><span>Lượt chuyển khoản nào được miễn phí?</span></h2>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Kênh nhận</th><th scope=\"col\">Thứ tự giao dịch thành công trong tháng</th><th scope=\"col\">Phí mỗi giao dịch</th></tr></thead><tbody>\n<tr><td><p>Ví FinMate</p></td><td><p>Mọi lượt</p></td><td><p>0 đồng</p></td></tr>\n<tr><td><p>Tài khoản ngân hàng</p></td><td><p>Lượt 1 đến 5</p></td><td><p>0 đồng</p></td></tr>\n<tr><td><p>Tài khoản ngân hàng</p></td><td><p>Từ lượt thứ 6</p></td><td><p>2.000 đồng</p></td></tr>\n</tbody></table></div>\n<p>Chỉ giao dịch liên ngân hàng đã thành công mới làm giảm số lượt miễn phí. Lệnh nháp, lệnh thất bại và chuyển giữa hai ví không chiếm lượt. Một giao dịch đang xử lý chỉ được ghi nhận khi có kết quả cuối cùng.</p>\n</section>\n<section id=\"reset\"><h2><span>Lệnh chuyển tiền qua thời điểm chuyển tháng</span></h2>\n<p>Bộ đếm lượt được đặt lại lúc 00:00 ngày đầu tháng theo giờ Việt Nam. Nếu lệnh khởi tạo lúc 23:58 ngày 30/11 nhưng hoàn tất lúc 00:02 ngày 01/12, lệnh thuộc bộ đếm tháng 12. Thời điểm tạo lệnh chỉ dùng để tìm giao dịch trong lịch sử.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Lượt miễn phí chưa dùng hết trong tháng trước không được cộng dồn sang tháng sau. Đổi ngân hàng nhận cũng không tạo bộ đếm mới.</aside>\n</section>\n<section id=\"limits\"><h2><span>Hạn mức chuyển theo lần và theo ngày</span></h2>\n<p>Mỗi lệnh của ví đã xác thực được chuyển tối đa 10 triệu đồng. Tổng tiền gốc của các lệnh chuyển thành công trong ngày không vượt 30 triệu đồng. Hai kênh ví và ngân hàng dùng chung hạn mức ngày. Phí chuyển khoản được hạch toán riêng, không cộng vào tiền gốc khi xét hạn mức.</p>\n<p>Ví dụ, bạn đã chuyển 24 triệu đồng trong ngày. Một lệnh mới 7 triệu đồng thấp hơn trần từng lần nhưng làm tổng ngày thành 31 triệu đồng. Phần hạn mức còn dùng được chỉ là 6 triệu đồng.</p>\n</section>\n<section id=\"example\"><h2><span>Ví dụ tính phí khi xen kẽ giao dịch lỗi</span></h2>\n<p>Trong tháng, Lan chuyển liên ngân hàng thành công 4 lần, chuyển cho bạn cùng ví 2 lần và có 1 lệnh liên ngân hàng thất bại. Lần chuyển ngân hàng thành công kế tiếp vẫn là lượt thứ 5, nên không phát sinh phí. Nếu tiếp tục chuyển 100.000 đồng lần thứ 6, ví bị trừ 102.000 đồng và người nhận nhận 100.000 đồng.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "scope",
+            "name": "Phân biệt chuyển ví và chuyển liên ngân hàng"
+          },
+          {
+            "id": "tiers",
+            "name": "Lượt chuyển khoản nào được miễn phí?"
+          },
+          {
+            "id": "reset",
+            "name": "Lệnh chuyển tiền qua thời điểm chuyển tháng"
+          },
+          {
+            "id": "limits",
+            "name": "Hạn mức chuyển theo lần và theo ngày"
+          },
+          {
+            "id": "example",
+            "name": "Ví dụ tính phí khi xen kẽ giao dịch lỗi"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "transfer-fee",
+            "title": "Phí chuyển tiền",
+            "url": "/help/transfer-fee"
+          },
+          {
+            "articleId": "transfer-limit",
+            "title": "Hạn mức chuyển tiền",
+            "url": "/help/transfer-limit"
+          },
+          {
+            "articleId": "transfer-bank",
+            "title": "Cách chuyển tiền đến ngân hàng",
+            "url": "/help/transfer-bank"
+          }
+        ],
+        "seo": {
+          "title": "Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày | FinMate",
+          "description": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điể…",
+          "image": null
+        },
+        "updatedAt": "2026-11-21T09:30:00+07:00"
+      },
+      {
+        "id": "KB-trace-v2",
+        "slug": "trace",
+        "title": "Tra soát chuyển khoản khi hai bên thấy trạng thái khác nhau",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "transfer",
+        "categoryId": "sending",
+        "service": {
+          "id": "transfer",
+          "name": "Chuyển tiền"
+        },
+        "category": {
+          "id": "sending",
+          "name": "Chuyển tiền và tra soát"
+        },
+        "excerpt": "Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có. Để đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo. Hai lệnh cùng số tiền trong một phút vẫn có hai mã giao dịch khác nhau.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Chuyển tiền và tra soát</nav>\n<h1>Tra soát chuyển khoản khi hai bên thấy trạng thái khác nhau</h1>\n<section id=\"evidence\"><h2><span>Thông tin cần đối chiếu khi bên nhận chưa thấy tiền</span></h2>\n<p>Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có. Để đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo. Hai lệnh cùng số tiền trong một phút vẫn có hai mã giao dịch khác nhau.</p>\n<ol><li>Mở Lịch sử ở ví gửi, chọn ngày và lọc Chuyển tiền.</li><li>Mở đúng dòng có mã tham chiếu trùng với biên nhận.</li><li>Đối chiếu Kênh nhận, thời gian ghi nhận và bốn số cuối tài khoản mẫu.</li><li>Đọc trạng thái trong màn hình Chi tiết rồi chọn hành động phù hợp.</li></ol>\n</section>\n<section id=\"states\"><h2><span>Bảng xử lý khi đã bị trừ tiền</span></h2>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Trạng thái</th><th scope=\"col\">Điều kiện</th><th scope=\"col\">Bước tiếp theo</th></tr></thead><tbody>\n<tr><td><p>Đang xử lý</p></td><td><p>Chưa đủ 30 phút</p></td><td><p>Theo dõi lệnh hiện tại</p></td></tr>\n<tr><td><p>Đang xử lý</p></td><td><p>Từ 30 phút và vẫn bị trừ tiền</p></td><td><p>Chọn Yêu cầu tra soát</p></td></tr>\n<tr><td><p>Thành công</p></td><td><p>Sau 30 phút bên nhận vẫn chưa thấy tiền</p></td><td><p>Gửi yêu cầu đối chiếu ghi có</p></td></tr>\n<tr><td><p>Thất bại</p></td><td><p>Số dư đã được khôi phục</p></td><td><p>Không cần tạo yêu cầu mới</p></td></tr>\n</tbody></table></div>\n<p>Mốc 30 phút tính từ lúc hệ thống ghi nhận lệnh, không tính từ lúc người dùng mở ứng dụng để kiểm tra. Nếu lệnh chuyển lúc 09:20, mốc bắt đầu tra soát là 09:50 cùng ngày.</p>\n</section>\n<section id=\"duplicate\"><h2><span>Hai lần báo lỗi cùng một giao dịch</span></h2>\n<p>Khi một yêu cầu đang mở, bấm Tra soát lần nữa sẽ đưa bạn về hồ sơ cũ. Hãy thêm thông tin bằng nút Bổ sung trong chính hồ sơ đó. Với hai giao dịch có mã khác nhau, cần giữ hai hồ sơ độc lập để đối chiếu được kết quả riêng.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Mã giao dịch bắt đầu bằng FM ghi nhận lần chuyển. Mã hồ sơ bắt đầu bằng TS đại diện cho quá trình tra soát. Hai mã không thay thế cho nhau.</aside>\n</section>\n<section id=\"wrong\"><h2><span>Báo chuyển nhầm khi giao dịch đã thành công</span></h2>\n<p>Nếu đuôi tài khoản trên biên nhận khác với tài khoản dự định gửi, dùng Báo chuyển nhầm trong Chi tiết. Quy trình này khác với báo chậm ghi có vì lệnh đã đến một tài khoản hợp lệ khác. FinMate chỉ ghi nhận và chuyển yêu cầu hỗ trợ, không tự động thu hồi khoản tiền đã chuyển.</p>\n</section>\n<section id=\"time\"><h2><span>Thời hạn phản hồi và cách đọc kết quả</span></h2>\n<p>Trong Trợ giúp, mở Yêu cầu của tôi và chọn mã TS tương ứng. Mốc 2 ngày làm việc là thời hạn phản hồi đầu tiên, không phải cam kết hoàn tất hoàn tiền. Khi trạng thái là Chờ bổ sung, mở phần Ghi chú để biết trường thông tin nào chưa khớp.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "evidence",
+            "name": "Thông tin cần đối chiếu khi bên nhận chưa thấy tiền"
+          },
+          {
+            "id": "states",
+            "name": "Bảng xử lý khi đã bị trừ tiền"
+          },
+          {
+            "id": "duplicate",
+            "name": "Hai lần báo lỗi cùng một giao dịch"
+          },
+          {
+            "id": "wrong",
+            "name": "Báo chuyển nhầm khi giao dịch đã thành công"
+          },
+          {
+            "id": "time",
+            "name": "Thời hạn phản hồi và cách đọc kết quả"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "transfer-pending",
+            "title": "Chuyển tiền nhưng người nhận chưa nhận được",
+            "url": "/help/transfer-pending"
+          },
+          {
+            "articleId": "transfer-wrong",
+            "title": "Chuyển tiền nhầm người",
+            "url": "/help/transfer-wrong"
+          },
+          {
+            "articleId": "dispute",
+            "title": "Theo dõi yêu cầu tra soát",
+            "url": "/help/dispute"
+          }
+        ],
+        "seo": {
+          "title": "Tra soát chuyển khoản khi hai bên thấy trạng thái khác nhau | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-11-22T09:30:00+07:00"
+      },
+      {
+        "id": "KB-funding-v2",
+        "slug": "funding",
+        "title": "Nạp tiền và rút về ngân hàng theo từng nguồn liên kết",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "cashin",
+        "categoryId": "funding",
+        "service": {
+          "id": "cashin",
+          "name": "Nạp tiền"
+        },
+        "category": {
+          "id": "funding",
+          "name": "Ngân hàng và nguồn tiền"
+        },
+        "excerpt": null,
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Ngân hàng và nguồn tiền</nav>\n<h1>Nạp tiền và rút về ngân hàng theo từng nguồn liên kết</h1>\n<section id=\"channels\"><h2><span>Điều kiện để một tài khoản xuất hiện trong danh sách rút</span></h2>\n<p>Danh sách Nguồn tiền hiển thị cả tài khoản vừa thêm và tài khoản đã xác minh. Màn hình Rút tiền chỉ liệt kê tài khoản cùng tên với chủ ví, có trạng thái Hoạt động và hỗ trợ nhận khoản rút. Vì thế, tài khoản hiện ở màn hình đầu chưa chắc đã xuất hiện ở màn hình sau.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Trong ví mô phỏng, nạp và rút có hai bộ đếm riêng. Rút một khoản vừa nạp không khôi phục phần hạn mức nạp đã sử dụng.</aside>\n</section>\n<section id=\"matrix\"><h2><span>Biểu phí và hạn mức nạp rút</span></h2>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Thao tác</th><th scope=\"col\">Hạn mức mỗi ngày</th><th scope=\"col\">Phí mỗi lần thành công</th></tr></thead><tbody>\n<tr><td><p>Nạp từ ngân hàng liên kết</p></td><td><p>20.000.000 đồng</p></td><td><p>Miễn phí</p></td></tr>\n<tr><td><p>Rút về tài khoản cùng tên</p></td><td><p>5.000.000 đồng</p></td><td><p>1.000 đồng</p></td></tr>\n</tbody></table></div>\n<p>Số tiền nạp tối thiểu mỗi lệnh là 10.000 đồng. Hạn mức ngày áp dụng trên toàn ví, cộng các tài khoản liên kết và đặt lại lúc 0 giờ theo giờ Việt Nam. Phí rút trừ từ ví ngoài khoản gốc chuyển về ngân hàng.</p>\n</section>\n<section id=\"split\"><h2><span>Cộng hạn mức nạp tiền từ hai ngân hàng</span></h2>\n<p>Giả sử sáng nay Mai nạp 12 triệu đồng từ ngân hàng A và 5 triệu đồng từ ngân hàng B. Tổng tiền nạp đã dùng là 17 triệu đồng. Dù ngân hàng B còn cho phép chuyển thêm, ví chỉ tiếp nhận tối đa 3 triệu đồng trong phần còn lại của ngày.</p>\n<p>Nếu lệnh nạp 3 triệu đồng đang xử lý, phần hạn mức này được giữ chỗ đến khi có kết quả. Lệnh thất bại sẽ giải phóng phần giữ chỗ, còn lệnh thành công sẽ chuyển phần đó sang số tiền đã sử dụng.</p>\n</section>\n<section id=\"balance\"><h2><span>Vì sao không rút hết số dư hiển thị?</span></h2>\n<p>Số dư khả dụng phải đủ cho cả tiền gốc và phí. Ví có 501.000 đồng khả dụng có thể rút 500.000 đồng với phí 1.000 đồng nếu chưa chạm hạn mức ngày. Một khoản đang chờ xử lý xuất hiện trong lịch sử nhưng chưa trở thành số dư khả dụng.</p>\n</section>\n<section id=\"delay\"><h2><span>Đã rút thành công nhưng tài khoản chưa ghi có</span></h2>\n<ol><li>Mở Chi tiết lệnh rút và xác nhận đúng tài khoản đích.</li><li>So sánh thời điểm ghi nhận lệnh với thời điểm kiểm tra.</li><li>Sau 15 phút, nếu tài khoản đích vẫn chưa nhận được tiền, chọn Tra soát trong chính lệnh rút.</li></ol>\n<p>Thời gian 15 phút chỉ áp dụng cho rút tiền về tài khoản liên kết. Khi gửi cho một người khác qua chức năng chuyển khoản, sử dụng quy trình tra soát chuyển tiền.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "channels",
+            "name": "Điều kiện để một tài khoản xuất hiện trong danh sách rút"
+          },
+          {
+            "id": "matrix",
+            "name": "Biểu phí và hạn mức nạp rút"
+          },
+          {
+            "id": "split",
+            "name": "Cộng hạn mức nạp tiền từ hai ngân hàng"
+          },
+          {
+            "id": "balance",
+            "name": "Vì sao không rút hết số dư hiển thị?"
+          },
+          {
+            "id": "delay",
+            "name": "Đã rút thành công nhưng tài khoản chưa ghi có"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "cashin",
+            "title": "Nạp tiền vào ví",
+            "url": "/help/cashin"
+          },
+          {
+            "articleId": "cashin-limit",
+            "title": "Hạn mức nạp tiền",
+            "url": "/help/cashin-limit"
+          },
+          {
+            "articleId": "cashout",
+            "title": "Rút tiền về ngân hàng",
+            "url": "/help/cashout"
+          },
+          {
+            "articleId": "cashout-time",
+            "title": "Rút tiền bao lâu thì tới ngân hàng?",
+            "url": "/help/cashout-time"
+          }
+        ],
+        "seo": {
+          "title": "Nạp tiền và rút về ngân hàng theo từng nguồn liên kết | FinMate",
+          "description": "Danh sách Nguồn tiền hiển thị cả tài khoản vừa thêm và tài khoản đã xác minh. Màn hình Rút tiền chỉ …",
+          "image": null
+        },
+        "updatedAt": "2026-11-23T09:30:00+07:00"
+      },
+      {
+        "id": "KB-bank-v2",
+        "slug": "bank",
+        "title": "Vòng đời tài khoản liên kết và cách thay đổi nguồn tiền ưu tiên",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "bank",
+        "categoryId": "funding",
+        "service": {
+          "id": "bank",
+          "name": "Kết nối ngân hàng"
+        },
+        "category": {
+          "id": "funding",
+          "name": "Ngân hàng và nguồn tiền"
+        },
+        "excerpt": "Mỗi ví FinMate có tối đa 3 vị trí liên kết. Số vị trí đang dùng được tính theo tài khoản ngân hàng, không theo số ngân hàng khác nhau. Ví dụ, hai tài khoản thanh toán tại cùng một ngân hàng sẽ chiếm hai vị trí nếu cả hai đã được thêm thành công.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Ngân hàng và nguồn tiền</nav>\n<h1>Vòng đời tài khoản liên kết và cách thay đổi nguồn tiền ưu tiên</h1>\n<section id=\"slots\"><h2><span>Tài khoản chờ xác minh có chiếm một chỗ liên kết?</span></h2>\n<p>Mỗi ví FinMate có tối đa 3 vị trí liên kết. Số vị trí đang dùng được tính theo tài khoản ngân hàng, không theo số ngân hàng khác nhau. Ví dụ, hai tài khoản thanh toán tại cùng một ngân hàng sẽ chiếm hai vị trí nếu cả hai đã được thêm thành công.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Trạng thái liên kết</th><th scope=\"col\">Có chiếm vị trí?</th><th scope=\"col\">Có thể chọn để thanh toán?</th></tr></thead><tbody>\n<tr><td><p>Hoạt động</p></td><td><p>Có</p></td><td><p>Có</p></td></tr>\n<tr><td><p>Chờ xác minh</p></td><td><p>Có</p></td><td><p>Chưa thể</p></td></tr>\n<tr><td><p>Tạm ngưng</p></td><td><p>Có</p></td><td><p>Không</p></td></tr>\n<tr><td><p>Đã hủy</p></td><td><p>Không</p></td><td><p>Không</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"link\"><h2><span>Thêm tài khoản khi tên chủ ví có dấu hoặc khác thứ tự</span></h2>\n<p>Trong Nguồn tiền, chọn Thêm ngân hàng và chọn ngân hàng mẫu. Khi đối chiếu tên, hệ thống bỏ khoảng trắng lặp và không phân biệt chữ hoa chữ thường. Thứ tự họ tên vẫn phải khớp với hồ sơ đã xác thực. Tên hiển thị trên trang cá nhân không tham gia bước đối chiếu này.</p>\n<p>Nếu kết quả là Không khớp chủ tài khoản, mở Hồ sơ định danh để xem lại tên đã xác minh. Đổi biệt danh của ví không làm thay đổi kết quả kiểm tra chủ tài khoản.</p>\n</section>\n<section id=\"default\"><h2><span>Đổi nguồn mặc định khi có lệnh đang chờ</span></h2>\n<p>Nguồn ưu tiên được áp dụng cho lệnh mới sau lúc lưu thay đổi. Lệnh đã xác nhận vẫn tiếp tục dùng nguồn đã chọn ban đầu. Khi nguồn mặc định tạm ngưng, hệ thống yêu cầu chọn lại tại màn hình thanh toán thay vì tự động trừ tiền từ tài khoản còn lại.</p>\n<p>Ví dụ, bạn tạo lệnh lúc 10:00 từ tài khoản A và đổi mặc định sang B lúc 10:02. Nếu lệnh hoàn tất lúc 10:05, mục Nguồn thanh toán trên biên nhận vẫn hiển thị tài khoản A.</p>\n</section>\n<section id=\"unlink\"><h2><span>Gỡ liên kết khi còn giao dịch đang xử lý</span></h2>\n<ol><li>Mở Nguồn tiền và chọn đúng tài khoản theo đuôi số hiển thị.</li><li>Kiểm tra danh sách lệnh chưa hoàn tất của riêng nguồn đó.</li><li>Khi không còn lệnh chờ, chọn Hủy liên kết và xác nhận.</li><li>Nếu vừa gỡ nguồn mặc định, chọn lại tài khoản ưu tiên ở lần thanh toán kế tiếp.</li></ol>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Hủy liên kết giữ nguyên các biên nhận đã tạo. Lịch sử vẫn ghi tên nguồn ở thời điểm giao dịch, kể cả sau khi tài khoản được liên kết lại.</aside>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "slots",
+            "name": "Tài khoản chờ xác minh có chiếm một chỗ liên kết?"
+          },
+          {
+            "id": "link",
+            "name": "Thêm tài khoản khi tên chủ ví có dấu hoặc khác thứ tự"
+          },
+          {
+            "id": "default",
+            "name": "Đổi nguồn mặc định khi có lệnh đang chờ"
+          },
+          {
+            "id": "unlink",
+            "name": "Gỡ liên kết khi còn giao dịch đang xử lý"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "link",
+            "title": "Liên kết ngân hàng",
+            "url": "/help/link"
+          },
+          {
+            "articleId": "unlink",
+            "title": "Hủy liên kết ngân hàng",
+            "url": "/help/unlink"
+          },
+          {
+            "articleId": "bank-count",
+            "title": "Số ngân hàng có thể liên kết",
+            "url": "/help/bank-count"
+          },
+          {
+            "articleId": "bank-default",
+            "title": "Đổi nguồn tiền mặc định",
+            "url": "/help/bank-default"
+          }
+        ],
+        "seo": {
+          "title": "Vòng đời tài khoản liên kết và cách thay đổi nguồn tiền ưu tiên | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-11-24T09:30:00+07:00"
+      },
+      {
+        "id": "KB-verify-v2",
+        "slug": "verify",
+        "title": "Hướng dẫn đọc kết quả đối chiếu hồ sơ và cập nhật thông tin ví",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "wallet",
+        "categoryId": "account",
+        "service": {
+          "id": "wallet",
+          "name": "Quản lý ví"
+        },
+        "category": {
+          "id": "account",
+          "name": "Tài khoản và định danh"
+        },
+        "excerpt": "Tên hiển thị giúp phân biệt các ví khi tìm kiếm trong danh sách bạn bè. Tên đã xác minh là giá trị dùng để đối chiếu chủ tài khoản ngân hàng trong bản mô phỏng. Chỉnh sửa tên hiển thị không gửi lại hồ sơ định danh và không thay đổi hạn mức của ví.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Tài khoản và định danh</nav>\n<h1>Hướng dẫn đọc kết quả đối chiếu hồ sơ và cập nhật thông tin ví</h1>\n<section id=\"profile\"><h2><span>Phân biệt tên hiển thị và tên đã xác minh</span></h2>\n<p>Tên hiển thị giúp phân biệt các ví khi tìm kiếm trong danh sách bạn bè. Tên đã xác minh là giá trị dùng để đối chiếu chủ tài khoản ngân hàng trong bản mô phỏng. Chỉnh sửa tên hiển thị không gửi lại hồ sơ định danh và không thay đổi hạn mức của ví.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Trường thông tin</th><th scope=\"col\">Nơi cập nhật</th><th scope=\"col\">Tác động đến hồ sơ</th></tr></thead><tbody>\n<tr><td><p>Biệt danh</p></td><td><p>Chỉnh sửa hồ sơ</p></td><td><p>Chỉ đổi tên hiển thị</p></td></tr>\n<tr><td><p>Họ tên đã xác minh</p></td><td><p>Điều chỉnh thông tin định danh</p></td><td><p>Cần xét duyệt lại</p></td></tr>\n<tr><td><p>Ảnh đại diện</p></td><td><p>Trang Cá nhân</p></td><td><p>Không thay ảnh đối chiếu</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"flow\"><h2><span>Các bước xác thực bằng dữ liệu minh họa</span></h2>\n<p>Để thử quy trình xác thực, mở Cá nhân và chọn Xác thực tài khoản. Dùng thẻ mẫu mặt trước, mặt sau và kết quả đối chiếu khuôn mặt do kịch bản cung cấp. Không nhập dữ liệu cá nhân hoặc gửi ảnh giấy tờ thật vào chatbot.</p>\n<ol><li>Kiểm tra các trường đọc từ thẻ mẫu và trạng thái của từng mặt.</li><li>Đối chiếu giá trị hiển thị với bộ dữ liệu mẫu, đánh dấu trường bị đọc sai.</li><li>Chọn Gửi hồ sơ và lưu mã hồ sơ trên màn hình xác nhận.</li></ol>\n</section>\n<section id=\"review\"><h2><span>Vì sao thời gian chờ duyệt thay đổi sau khi bổ sung?</span></h2>\n<p>Thời hạn 24 giờ được tính từ lần nộp đủ hồ sơ gần nhất. Khoảng thời gian hồ sơ ở trạng thái Cần bổ sung không tính vào lượt xét duyệt mới. Nếu người dùng nộp lúc 08:00 thứ Hai rồi bổ sung mặt sau lúc 15:00, mốc xem xét tiếp theo là 15:00 thứ Ba.</p>\n<p>Khi quá mốc mà trạng thái vẫn là Chờ duyệt, mở Trợ giúp và chọn Kiểm tra hồ sơ. Nếu trạng thái là Cần bổ sung, xem lý do cụ thể ở phần kết quả trước khi gửi lại.</p>\n</section>\n<section id=\"quality\"><h2><span>Mã lỗi ảnh mờ, thiếu góc và sai mặt giấy tờ</span></h2>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Mã phản hồi</th><th scope=\"col\">Nguyên nhân mô phỏng</th><th scope=\"col\">Trường cần bổ sung</th></tr></thead><tbody>\n<tr><td><p>ID-01</p></td><td><p>Thiếu góc bên trái</p></td><td><p>Ảnh đầy đủ bốn góc</p></td></tr>\n<tr><td><p>ID-02</p></td><td><p>Hai tệp đều là mặt trước</p></td><td><p>Mặt sau thẻ mẫu</p></td></tr>\n<tr><td><p>ID-03</p></td><td><p>Dòng họ tên bị lóa</p></td><td><p>Mặt trước rõ phần họ tên</p></td></tr>\n</tbody></table></div>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Mã ID-02 mô tả thứ tự và nội dung hai tệp, không phải lỗi mật khẩu. Đặt lại mật khẩu không làm thay đổi kết quả kiểm tra ảnh.</aside>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "profile",
+            "name": "Phân biệt tên hiển thị và tên đã xác minh"
+          },
+          {
+            "id": "flow",
+            "name": "Các bước xác thực bằng dữ liệu minh họa"
+          },
+          {
+            "id": "review",
+            "name": "Vì sao thời gian chờ duyệt thay đổi sau khi bổ sung?"
+          },
+          {
+            "id": "quality",
+            "name": "Mã lỗi ảnh mờ, thiếu góc và sai mặt giấy tờ"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "verify",
+            "title": "Xác thực tài khoản FinMate",
+            "url": "/help/verify"
+          },
+          {
+            "articleId": "verify-time",
+            "title": "Thời gian xét duyệt định danh",
+            "url": "/help/verify-time"
+          },
+          {
+            "articleId": "rename",
+            "title": "Cập nhật tên hiển thị",
+            "url": "/help/rename"
+          },
+          {
+            "articleId": "reset",
+            "title": "Quên mật khẩu đăng nhập",
+            "url": "/help/reset"
+          }
+        ],
+        "seo": {
+          "title": "Hướng dẫn đọc kết quả đối chiếu hồ sơ và cập nhật thông tin ví | FinMate",
+          "description": "Tên hiển thị giúp phân biệt các ví khi tìm kiếm trong danh sách bạn bè. Tên đã xác minh là giá trị d…",
+          "image": null
+        },
+        "updatedAt": "2026-11-25T09:30:00+07:00"
+      },
+      {
+        "id": "KB-qr-v2",
+        "slug": "qr",
+        "title": "Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "qr",
+        "categoryId": "pay",
+        "service": {
+          "id": "qr",
+          "name": "Thanh toán QR"
+        },
+        "category": {
+          "id": "pay",
+          "name": "Thanh toán và hoàn tiền"
+        },
+        "excerpt": null,
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Thanh toán và hoàn tiền</nav>\n<h1>Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng</h1>\n<section id=\"dynamic\"><h2><span>Mã tĩnh và mã QR tạo riêng cho từng đơn</span></h2>\n<p>Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét. Mã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền. Nếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Loại mã</th><th scope=\"col\">Nhập số tiền</th><th scope=\"col\">Hiệu lực trong mô phỏng</th></tr></thead><tbody>\n<tr><td><p>Mã tĩnh tại quầy</p></td><td><p>Người mua nhập</p></td><td><p>Đến khi cửa hàng ngừng sử dụng</p></td></tr>\n<tr><td><p>Mã động theo đơn</p></td><td><p>Điền sẵn và khóa</p></td><td><p>5 phút từ lúc tạo</p></td></tr>\n<tr><td><p>Mã động đã thanh toán</p></td><td><p>Không nhập lại</p></td><td><p>Hết hiệu lực ngay khi thành công</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"expired\"><h2><span>Hết thời gian quét trước và sau khi xác nhận</span></h2>\n<p>Nếu mã hết hạn trước khi chọn Xác nhận, màn hình không tạo giao dịch và cửa hàng có thể cấp mã khác. Nếu đã xác nhận rồi mới thấy thông báo hết hạn, hãy đối chiếu lịch sử theo mã đơn. Một lệnh đã ghi nhận có thể vẫn đang xử lý dù màn hình bán hàng đã trở về trang ban đầu.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Thời hạn của mã QR và thời hạn của giao dịch đang xử lý là hai mốc khác nhau. Mã hết hạn không tự động làm lệnh đã gửi thất bại.</aside>\n</section>\n<section id=\"double\"><h2><span>Phân biệt hai lần trừ tiền và hai thông báo</span></h2>\n<p>Hai thông báo mang cùng mã FM chỉ phản ánh một giao dịch. Hai mã FM khác nhau cần được kiểm tra thêm theo mã đơn, tên cửa hàng, số tiền và kết quả cuối cùng. Trong tình huống hai lần thanh toán đều thành công nhưng chỉ có một đơn hàng, mở Chi tiết và chọn Báo giao dịch trùng.</p>\n<ol><li>Ghi nhận mã của lần thanh toán thứ nhất trong trường Giao dịch gốc.</li><li>Điền mã còn lại vào trường Giao dịch cần đối chiếu.</li><li>Kiểm tra mã đơn trên cả hai biên nhận rồi chọn Gửi yêu cầu.</li></ol>\n</section>\n<section id=\"counter\"><h2><span>Ví dụ một lần thành công và một lần thất bại</span></h2>\n<p>Một đơn hàng trị giá 85.000 đồng tạo ra hai mã giao dịch. Mã thứ nhất ghi Thất bại, mã thứ hai ghi Thành công. Chỉ lần thanh toán 85.000 đồng thành công mới có biên nhận hoàn tất. Nếu khoản trừ của lần thất bại chưa được hoàn, tra cứu theo chính mã thất bại và quy trình hoàn tiền, không tạo yêu cầu thanh toán trùng.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "dynamic",
+            "name": "Mã tĩnh và mã QR tạo riêng cho từng đơn"
+          },
+          {
+            "id": "expired",
+            "name": "Hết thời gian quét trước và sau khi xác nhận"
+          },
+          {
+            "id": "double",
+            "name": "Phân biệt hai lần trừ tiền và hai thông báo"
+          },
+          {
+            "id": "counter",
+            "name": "Ví dụ một lần thành công và một lần thất bại"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "qr",
+            "title": "Thanh toán bằng mã QR",
+            "url": "/help/qr"
+          },
+          {
+            "articleId": "qr-fail",
+            "title": "Không quét được mã QR",
+            "url": "/help/qr-fail"
+          },
+          {
+            "articleId": "qr-double",
+            "title": "Thanh toán trùng hai lần",
+            "url": "/help/qr-double"
+          },
+          {
+            "articleId": "refund",
+            "title": "Thời gian hoàn tiền khi thanh toán thất bại",
+            "url": "/help/refund"
+          }
+        ],
+        "seo": {
+          "title": "Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-11-26T09:30:00+07:00"
+      },
+      {
+        "id": "KB-refund-v2",
+        "slug": "refund",
+        "title": "Theo dõi khoản hoàn khi thanh toán thất bại hoặc cửa hàng hủy đơn",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "qr",
+        "categoryId": "pay",
+        "service": {
+          "id": "qr",
+          "name": "Thanh toán QR"
+        },
+        "category": {
+          "id": "pay",
+          "name": "Thanh toán và hoàn tiền"
+        },
+        "excerpt": "Một giao dịch thanh toán ghi Thất bại nhưng nguồn đã bị trừ sẽ đi theo luồng đối soát tự động. Một đơn hàng đã thanh toán thành công rồi bị hủy lại cần xác nhận của cửa hàng. Mốc tính thời gian chờ ở hai trường hợp khác nhau, dù trên lịch sử đều có nhãn Hoàn tiền.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Thanh toán và hoàn tiền</nav>\n<h1>Theo dõi khoản hoàn khi thanh toán thất bại hoặc cửa hàng hủy đơn</h1>\n<section id=\"distinguish\"><h2><span>Phân biệt hoàn tự động và hoàn theo yêu cầu cửa hàng</span></h2>\n<p>Một giao dịch thanh toán ghi Thất bại nhưng nguồn đã bị trừ sẽ đi theo luồng đối soát tự động. Một đơn hàng đã thanh toán thành công rồi bị hủy lại cần xác nhận của cửa hàng. Mốc tính thời gian chờ ở hai trường hợp khác nhau, dù trên lịch sử đều có nhãn Hoàn tiền.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Tình huống</th><th scope=\"col\">Mốc bắt đầu</th><th scope=\"col\">Thời gian trong mô phỏng</th></tr></thead><tbody>\n<tr><td><p>Thanh toán thất bại bị trừ tiền</p></td><td><p>Ngày ghi nhận thất bại</p></td><td><p>1 đến 3 ngày làm việc</p></td></tr>\n<tr><td><p>Hủy toàn bộ đơn đã thanh toán</p></td><td><p>Ngày cửa hàng xác nhận hoàn</p></td><td><p>2 đến 5 ngày làm việc</p></td></tr>\n<tr><td><p>Trả lại một phần đơn</p></td><td><p>Ngày xác nhận số tiền trả lại</p></td><td><p>2 đến 5 ngày làm việc</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"calendar\"><h2><span>Ngày cuối tuần có được tính vào thời hạn hoàn tiền?</span></h2>\n<p>Bộ dữ liệu minh họa dùng lịch làm việc từ thứ Hai đến thứ Sáu, bỏ qua thứ Bảy và Chủ nhật. Ngày xảy ra sự kiện là ngày 0. Ví dụ, nếu một giao dịch thanh toán thất bại vào thứ Sáu, ngày làm việc thứ nhất là thứ Hai kế tiếp và ngày làm việc thứ ba là thứ Tư.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Lịch mẫu chưa xử lý ngày lễ. Mốc chờ của yêu cầu tra soát được tính riêng và không thay đổi mốc hoàn tiền đã có.</aside>\n</section>\n<section id=\"destination\"><h2><span>Khoản hoàn về đâu khi đã đổi ngân hàng mặc định?</span></h2>\n<p>Tra cứu Nguồn thanh toán trên biên nhận gốc để xác định nơi nhận khoản hoàn. Khoản trả từ số dư ví quay về ví. Khoản trả trực tiếp qua tài khoản liên kết quay về tài khoản ban đầu. Đổi nguồn ưu tiên sau khi mua hàng không chuyển khoản hoàn sang nguồn mới.</p>\n<p>Nếu nguồn gốc đã bị gỡ liên kết, chọn Trợ giúp trong bản ghi Hoàn tiền để mở yêu cầu đối chiếu. Đính kèm mã đơn mẫu và mã giao dịch ban đầu trong hồ sơ mô phỏng.</p>\n</section>\n<section id=\"partial\"><h2><span>Đối chiếu nhiều khoản hoàn một phần</span></h2>\n<p>Ví dụ, một đơn hàng 250.000 đồng được hoàn hai lần tương ứng 40.000 đồng và 60.000 đồng. Tổng số tiền đã hoàn là 100.000 đồng và phần còn lại của đơn là 150.000 đồng. Khi kiểm tra, chỉ cộng các dòng có trạng thái Đã hoàn và cùng mã đơn gốc.</p>\n<p>Mỗi dòng hoàn có mã riêng. Nếu cùng một mã hoàn xuất hiện trong thông báo và trong lịch sử, chỉ ghi nhận mã đó một lần.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "distinguish",
+            "name": "Phân biệt hoàn tự động và hoàn theo yêu cầu cửa hàng"
+          },
+          {
+            "id": "calendar",
+            "name": "Ngày cuối tuần có được tính vào thời hạn hoàn tiền?"
+          },
+          {
+            "id": "destination",
+            "name": "Khoản hoàn về đâu khi đã đổi ngân hàng mặc định?"
+          },
+          {
+            "id": "partial",
+            "name": "Đối chiếu nhiều khoản hoàn một phần"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "refund",
+            "title": "Thời gian hoàn tiền khi thanh toán thất bại",
+            "url": "/help/refund"
+          },
+          {
+            "articleId": "qr-double",
+            "title": "Thanh toán trùng hai lần",
+            "url": "/help/qr-double"
+          },
+          {
+            "articleId": "history",
+            "title": "Xem lịch sử giao dịch",
+            "url": "/help/history"
+          }
+        ],
+        "seo": {
+          "title": "Theo dõi khoản hoàn khi thanh toán thất bại hoặc cửa hàng hủy đơn | FinMate",
+          "description": "Một giao dịch thanh toán ghi Thất bại nhưng nguồn đã bị trừ sẽ đi theo luồng đối soát tự động. Một đ…",
+          "image": null
+        },
+        "updatedAt": "2026-11-27T09:30:00+07:00"
+      },
+      {
+        "id": "KB-bills-v2",
+        "slug": "bills",
+        "title": "Đối soát hóa đơn định kỳ theo mã khách hàng, nhà cung cấp và kỳ thu",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "bills",
+        "categoryId": "pay",
+        "service": {
+          "id": "bills",
+          "name": "Thanh toán hóa đơn"
+        },
+        "category": {
+          "id": "pay",
+          "name": "Thanh toán và hoàn tiền"
+        },
+        "excerpt": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê. Danh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ. Tên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị. Đổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Thanh toán và hoàn tiền</nav>\n<h1>Đối soát hóa đơn định kỳ theo mã khách hàng, nhà cung cấp và kỳ thu</h1>\n<section id=\"identity\"><h2><span>Cùng địa chỉ nhưng có nhiều mã khách hàng</span></h2>\n<p>Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê. Danh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ. Tên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị. Đổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Dịch vụ</th><th scope=\"col\">Thông tin dùng tra cứu</th><th scope=\"col\">Thông tin cần đối chiếu trước khi trả</th></tr></thead><tbody>\n<tr><td><p>Điện</p></td><td><p>Mã khách hàng điện lực</p></td><td><p>Kỳ điện và địa chỉ sử dụng</p></td></tr>\n<tr><td><p>Nước</p></td><td><p>Mã danh bộ</p></td><td><p>Kỳ ghi chỉ số và điểm cấp nước</p></td></tr>\n<tr><td><p>Internet</p></td><td><p>Mã hợp đồng</p></td><td><p>Kỳ cước và gói dịch vụ</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"period\"><h2><span>Kỳ sử dụng khác tháng thanh toán</span></h2>\n<p>Hóa đơn sử dụng dịch vụ tháng 11 có thể được phát hành và thanh toán vào tháng 12. Trong danh sách công nợ, kỳ thu vẫn là tháng 11. Trong lịch sử ví, khoản thanh toán thuộc tháng 12 nếu giao dịch hoàn tất vào tháng 12. Hai màn hình trả lời hai câu hỏi khác nhau.</p>\n<p>Ví dụ, cước Internet 180.000 đồng cho kỳ tháng 11 được thanh toán thành công vào ngày 06/12. Khi lọc theo kỳ hóa đơn hãy chọn tháng 11, còn khi tìm giao dịch trong lịch sử hãy chọn tháng 12.</p>\n</section>\n<section id=\"remind\"><h2><span>Đặt lịch nhắc vào ngày không tồn tại trong tháng</span></h2>\n<p>Nếu chọn ngày 31 để nhận nhắc hằng tháng, lịch sử dụng ngày cuối cùng của tháng ngắn hơn. Tháng kế tiếp có ngày 31 sẽ tự trở về ngày đã chọn. Ví dụ, lịch nhắc ngày 31 sẽ chạy ngày 30/11, rồi ngày 31/12. Nhắc hạn không tự động xác nhận giao dịch.</p>\n<ol><li>Vào Hóa đơn đã lưu và chọn đúng nhà cung cấp.</li><li>Chọn Nhắc thanh toán rồi đặt ngày nhận thông báo.</li><li>Kiểm tra ngày nhắc tiếp theo trong trang chi tiết hợp đồng.</li></ol>\n</section>\n<section id=\"pending\"><h2><span>Ví đã trừ tiền nhưng nhà cung cấp vẫn hiển thị khoản phải trả</span></h2>\n<p>Trong thời gian đồng bộ, trạng thái trên cổng của nhà cung cấp có thể cập nhật sau lịch sử ví. Nếu giao dịch đã thành công, đối chiếu mã hợp đồng, kỳ thu và số tiền. Với ba giá trị đều khớp, chọn Kiểm tra đồng bộ trong giao dịch gốc sau 60 phút nếu công nợ vẫn chưa thay đổi.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Một kỳ thu khác còn mở không đồng nghĩa với việc thanh toán trước đó thất bại. Cần kiểm tra từng kỳ riêng trước khi lập yêu cầu đối chiếu.</aside>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "identity",
+            "name": "Cùng địa chỉ nhưng có nhiều mã khách hàng"
+          },
+          {
+            "id": "period",
+            "name": "Kỳ sử dụng khác tháng thanh toán"
+          },
+          {
+            "id": "remind",
+            "name": "Đặt lịch nhắc vào ngày không tồn tại trong tháng"
+          },
+          {
+            "id": "pending",
+            "name": "Ví đã trừ tiền nhưng nhà cung cấp vẫn hiển thị khoản phải trả"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "electric",
+            "title": "Thanh toán tiền điện",
+            "url": "/help/electric"
+          },
+          {
+            "articleId": "water",
+            "title": "Thanh toán tiền nước",
+            "url": "/help/water"
+          },
+          {
+            "articleId": "internet",
+            "title": "Thanh toán cước Internet",
+            "url": "/help/internet"
+          },
+          {
+            "articleId": "reminder",
+            "title": "Đặt lịch nhắc thanh toán hóa đơn",
+            "url": "/help/reminder"
+          }
+        ],
+        "seo": {
+          "title": "Đối soát hóa đơn định kỳ theo mã khách hàng, nhà cung cấp và kỳ thu | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-11-28T09:30:00+07:00"
+      },
+      {
+        "id": "KB-mobile-v2",
+        "slug": "mobile",
+        "title": "Nạp tiền thuê bao trả trước và theo dõi sai lệch giữa ví với nhà mạng",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "mobile",
+        "categoryId": "pay",
+        "service": {
+          "id": "mobile",
+          "name": "Nạp điện thoại"
+        },
+        "category": {
+          "id": "pay",
+          "name": "Thanh toán và hoàn tiền"
+        },
+        "excerpt": "Khi chọn Nạp điện thoại, màn hình đầu tiên hiển thị mệnh giá thuê bao sẽ nhận. Nếu trong kịch bản có mã giảm giá, số tiền bị trừ ở ví có thể thấp hơn mệnh giá. Không dùng số tiền đã trừ để suy ra thuê bao sẽ được cộng bao nhiêu.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Thanh toán và hoàn tiền</nav>\n<h1>Nạp tiền thuê bao trả trước và theo dõi sai lệch giữa ví với nhà mạng</h1>\n<section id=\"amount\"><h2><span>Phân biệt mệnh giá nạp và số tiền thanh toán</span></h2>\n<p>Khi chọn Nạp điện thoại, màn hình đầu tiên hiển thị mệnh giá thuê bao sẽ nhận. Nếu trong kịch bản có mã giảm giá, số tiền bị trừ ở ví có thể thấp hơn mệnh giá. Không dùng số tiền đã trừ để suy ra thuê bao sẽ được cộng bao nhiêu.</p>\n<p>Ví dụ, mệnh giá nạp là 100.000 đồng và mã ưu đãi mẫu giảm 5.000 đồng. Thuê bao nhận 100.000 đồng, còn lịch sử giao dịch ghi nhận 95.000 đồng nếu giao dịch hoàn tất. Ưu đãi không làm xuất hiện mệnh giá 95.000 đồng trong danh sách.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Mệnh giá được hỗ trợ</th><th scope=\"col\">Loại thuê bao</th><th scope=\"col\">Cách xác nhận</th></tr></thead><tbody>\n<tr><td><p>20.000 đồng</p></td><td><p>Trả trước</p></td><td><p>Xem lại số nhận</p></td></tr>\n<tr><td><p>50.000 đồng</p></td><td><p>Trả trước</p></td><td><p>Xem lại số nhận</p></td></tr>\n<tr><td><p>100.000 đồng</p></td><td><p>Trả trước</p></td><td><p>Xem lại số nhận</p></td></tr>\n<tr><td><p>200.000 đồng</p></td><td><p>Trả trước</p></td><td><p>Xem lại số nhận</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"number\"><h2><span>Chọn từ danh bạ khi một người có nhiều số liên hệ</span></h2>\n<p>Tên trong danh bạ giúp tìm số điện thoại nhưng không phải mã định danh thuê bao. Nếu một liên hệ có hai số, sau khi chọn tên cần chọn tiếp dòng số muốn nạp. Mở lại màn hình xác nhận để kiểm tra nhà mạng, đuôi số, mệnh giá và nguồn tiền.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Thay đổi thông tin danh bạ sau khi đã tạo giao dịch không thay đổi số thuê bao trên biên nhận cũ. Để đối chiếu, sử dụng số lưu ở thời điểm xác nhận.</aside>\n</section>\n<section id=\"timeout\"><h2><span>Trạng thái thành công nhưng thuê bao chưa nhận được tiền</span></h2>\n<p>Trước tiên kiểm tra lại số nhận đã chọn. Nếu số khớp, đối chiếu thông báo của nhà mạng với thời gian hoàn tất trên ví. Trong mô phỏng, sau 15 phút kể từ lúc giao dịch thành công, người dùng có thể mở Hỗ trợ giao dịch để kiểm tra kết quả cộng tiền.</p>\n<ol><li>Mở Lịch sử và lọc theo dịch vụ Nạp điện thoại.</li><li>Chọn giao dịch theo đúng mã FM và xem mệnh giá.</li><li>Chọn Hỗ trợ giao dịch rồi chọn Thuê bao chưa được cộng tiền.</li><li>Theo dõi phản hồi tại Yêu cầu của tôi.</li></ol>\n</section>\n<section id=\"repeat\"><h2><span>Nạp hai lần cùng mệnh giá trong thời gian ngắn</span></h2>\n<p>Hai khoản nạp có cùng số nhận và mệnh giá vẫn có thể là hai lệnh hợp lệ nếu chúng có mã giao dịch khác nhau. Khi phát hiện hai thông báo, cần so mã trước khi đề nghị kiểm tra. Hai bản tin của cùng mã chỉ tương ứng một lần nạp.</p>\n<p>Khác với tình huống quét mã QR trùng cho cùng đơn hàng, lệnh nạp điện thoại không có mã đơn tại quầy. Hồ sơ đối chiếu dựa trên mã giao dịch, đuôi số thuê bao, mệnh giá và thời gian hoàn tất từng lần.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "amount",
+            "name": "Phân biệt mệnh giá nạp và số tiền thanh toán"
+          },
+          {
+            "id": "number",
+            "name": "Chọn từ danh bạ khi một người có nhiều số liên hệ"
+          },
+          {
+            "id": "timeout",
+            "name": "Trạng thái thành công nhưng thuê bao chưa nhận được tiền"
+          },
+          {
+            "id": "repeat",
+            "name": "Nạp hai lần cùng mệnh giá trong thời gian ngắn"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "mobile",
+            "title": "Nạp tiền điện thoại trả trước",
+            "url": "/help/mobile"
+          },
+          {
+            "articleId": "mobile-delay",
+            "title": "Đã nạp nhưng điện thoại chưa có tiền",
+            "url": "/help/mobile-delay"
+          },
+          {
+            "articleId": "dispute",
+            "title": "Theo dõi yêu cầu tra soát",
+            "url": "/help/dispute"
+          }
+        ],
+        "seo": {
+          "title": "Nạp tiền thuê bao trả trước và theo dõi sai lệch giữa ví với nhà mạng | FinMate",
+          "description": "Khi chọn Nạp điện thoại, màn hình đầu tiên hiển thị mệnh giá thuê bao sẽ nhận. Nếu trong kịch bản có…",
+          "image": null
+        },
+        "updatedAt": "2026-11-22T09:30:00+07:00"
+      },
+      {
+        "id": "KB-profile-v2",
+        "slug": "profile",
+        "title": "Đăng nhập lại, thay đổi thông báo và đóng ví còn yêu cầu đang mở",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "wallet",
+        "categoryId": "account",
+        "service": {
+          "id": "wallet",
+          "name": "Quản lý ví"
+        },
+        "category": {
+          "id": "account",
+          "name": "Tài khoản và định danh"
+        },
+        "excerpt": null,
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Tài khoản và định danh</nav>\n<h1>Đăng nhập lại, thay đổi thông báo và đóng ví còn yêu cầu đang mở</h1>\n<section id=\"otp\"><h2><span>Thời gian chờ nhận mã đăng nhập mới</span></h2>\n<p>Nút Gửi lại mã trong mô phỏng được bật sau 60 giây kể từ lần gửi gần nhất. Nếu người dùng quay lại màn hình trước rồi mở lại phần xác minh, bộ đếm vẫn chạy từ thời điểm gửi mã, không bắt đầu lại từ lúc mở màn hình.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Trạng thái</th><th scope=\"col\">Thông tin trên màn hình</th><th scope=\"col\">Thao tác trong bản mẫu</th></tr></thead><tbody>\n<tr><td><p>Đang đếm ngược</p></td><td><p>Số giây còn lại</p></td><td><p>Chờ hết bộ đếm</p></td></tr>\n<tr><td><p>Đã hết thời gian chờ</p></td><td><p>Gửi lại mã</p></td><td><p>Yêu cầu tin nhắn mới</p></td></tr>\n<tr><td><p>Số điện thoại không khớp</p></td><td><p>Đuôi số đăng ký</p></td><td><p>Kiểm tra thông tin hồ sơ</p></td></tr>\n</tbody></table></div>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Chatbot không nhận hoặc xác minh mã đăng nhập. Hội thoại chỉ giải thích các trạng thái trên giao diện giả lập.</aside>\n</section>\n<section id=\"channels\"><h2><span>Tắt thông báo biến động số dư có làm mất lịch sử?</span></h2>\n<p>Thông báo và lịch sử giao dịch là hai chế độ xem riêng. Khi tắt thông báo biến động số dư, các lần thanh toán sau đó vẫn xuất hiện trong Lịch sử. Bật thông báo trở lại không gửi bù toàn bộ thông báo trong khoảng đã tắt.</p>\n<p>Ví dụ, nếu tắt thông báo lúc 08:00, thanh toán lúc 09:00 và bật lại lúc 10:00, giao dịch lúc 09:00 vẫn có thể được tìm bằng mã tham chiếu. Việc bật lại chỉ ảnh hưởng đến thông báo phát sinh sau 10:00.</p>\n</section>\n<section id=\"freeze\"><h2><span>Khác biệt giữa khóa ví tạm thời và đóng tài khoản</span></h2>\n<p>Khóa ví khẩn cấp trong tình huống mất máy nhằm tạm dừng giao dịch đi. Thao tác này không xóa lịch sử và không thay thế yêu cầu đóng tài khoản. Khi cần xem lại một giao dịch cũ trong thời gian khóa, sử dụng kênh hỗ trợ giả lập cùng mã hồ sơ.</p>\n<p>Đóng tài khoản là quy trình riêng trong Cài đặt tài khoản. Hệ thống kiểm tra số dư, lệnh chờ và yêu cầu tra soát đang mở trước khi hiển thị bước cuối.</p>\n</section>\n<section id=\"close\"><h2><span>Ví đã hết tiền nhưng chưa thể đóng tài khoản</span></h2>\n<ol><li>Kiểm tra số dư khả dụng và số tiền đang giữ chỗ trong các lệnh chưa hoàn tất.</li><li>Mở Lịch sử, lọc trạng thái Đang xử lý và kiểm tra từng lệnh.</li><li>Trong Trợ giúp, mở Yêu cầu của tôi để tìm hồ sơ tra soát chưa đóng.</li><li>Quay lại Cài đặt tài khoản sau khi các điều kiện đều được đáp ứng.</li></ol>\n<p>Một ví có số dư bằng 0 nhưng vẫn còn yêu cầu tra soát ở trạng thái Chờ bổ sung chưa đủ điều kiện đóng trong mô phỏng. Đóng hồ sơ hỗ trợ và đóng ví là hai thao tác riêng, có hai kết quả xác nhận khác nhau.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "otp",
+            "name": "Thời gian chờ nhận mã đăng nhập mới"
+          },
+          {
+            "id": "channels",
+            "name": "Tắt thông báo biến động số dư có làm mất lịch sử?"
+          },
+          {
+            "id": "freeze",
+            "name": "Khác biệt giữa khóa ví tạm thời và đóng tài khoản"
+          },
+          {
+            "id": "close",
+            "name": "Ví đã hết tiền nhưng chưa thể đóng tài khoản"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "otp",
+            "title": "Không nhận được OTP",
+            "url": "/help/otp"
+          },
+          {
+            "articleId": "reset",
+            "title": "Quên mật khẩu đăng nhập",
+            "url": "/help/reset"
+          },
+          {
+            "articleId": "alerts",
+            "title": "Bật thông báo biến động số dư",
+            "url": "/help/alerts"
+          },
+          {
+            "articleId": "close",
+            "title": "Đóng tài khoản ví",
+            "url": "/help/close"
+          },
+          {
+            "articleId": "lock",
+            "title": "Khóa ví khi mất điện thoại",
+            "url": "/help/lock"
+          }
+        ],
+        "seo": {
+          "title": "Đăng nhập lại, thay đổi thông báo và đóng ví còn yêu cầu đang mở | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-11-23T09:30:00+07:00"
+      },
+      {
+        "id": "KB-transfer-v1",
+        "slug": "transfer",
+        "title": "Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày",
+        "version": 1,
+        "status": "published",
+        "effectiveFrom": "2026-07-01",
+        "effectiveTo": "2026-11-30",
+        "serviceId": "transfer",
+        "categoryId": "sending",
+        "service": {
+          "id": "transfer",
+          "name": "Chuyển tiền"
+        },
+        "category": {
+          "id": "sending",
+          "name": "Chuyển tiền và tra soát"
+        },
+        "excerpt": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Chuyển tiền và tra soát</nav>\n<h1>Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày</h1>\n<section id=\"scope\"><h2><span>Phân biệt chuyển ví và chuyển liên ngân hàng</span></h2>\n<p>Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.</p>\n<p>Khi xem lại giao dịch đã lưu, mở Chi tiết và tìm dòng <strong>Kênh nhận</strong>. Không suy ra kênh từ tên người nhận, tên viết tắt của ngân hàng hoặc nội dung chuyển khoản do người gửi tự nhập.</p>\n</section>\n<section id=\"tiers\"><h2><span>Lượt chuyển khoản nào được miễn phí?</span></h2>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Kênh nhận</th><th scope=\"col\">Thứ tự giao dịch thành công trong tháng</th><th scope=\"col\">Phí mỗi giao dịch</th></tr></thead><tbody>\n<tr><td><p>Ví FinMate</p></td><td><p>Mọi lượt</p></td><td><p>0 đồng</p></td></tr>\n<tr><td><p>Tài khoản ngân hàng</p></td><td><p>Lượt 1 đến 5</p></td><td><p>0 đồng</p></td></tr>\n<tr><td><p>Tài khoản ngân hàng</p></td><td><p>Từ lượt thứ 6</p></td><td><p>3.000 đồng</p></td></tr>\n</tbody></table></div>\n<p>Chỉ giao dịch liên ngân hàng đã thành công mới làm giảm số lượt miễn phí. Lệnh nháp, lệnh thất bại và chuyển giữa hai ví không chiếm lượt. Một giao dịch đang xử lý chỉ được ghi nhận khi có kết quả cuối cùng.</p>\n</section>\n<section id=\"reset\"><h2><span>Lệnh chuyển tiền qua thời điểm chuyển tháng</span></h2>\n<p>Bộ đếm lượt được đặt lại lúc 00:00 ngày đầu tháng theo giờ Việt Nam. Nếu lệnh khởi tạo lúc 23:58 ngày 30/11 nhưng hoàn tất lúc 00:02 ngày 01/12, lệnh thuộc bộ đếm tháng 12. Thời điểm tạo lệnh chỉ dùng để tìm giao dịch trong lịch sử.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Lượt miễn phí chưa dùng hết trong tháng trước không được cộng dồn sang tháng sau. Đổi ngân hàng nhận cũng không tạo bộ đếm mới.</aside>\n</section>\n<section id=\"limits\"><h2><span>Hạn mức chuyển theo lần và theo ngày</span></h2>\n<p>Mỗi lệnh của ví đã xác thực được chuyển tối đa 10 triệu đồng. Tổng tiền gốc của các lệnh chuyển thành công trong ngày không vượt 30 triệu đồng. Hai kênh ví và ngân hàng dùng chung hạn mức ngày. Phí chuyển khoản được hạch toán riêng, không cộng vào tiền gốc khi xét hạn mức.</p>\n<p>Ví dụ, bạn đã chuyển 24 triệu đồng trong ngày. Một lệnh mới 7 triệu đồng thấp hơn trần từng lần nhưng làm tổng ngày thành 31 triệu đồng. Phần hạn mức còn dùng được chỉ là 6 triệu đồng.</p>\n</section>\n<section id=\"example\"><h2><span>Ví dụ tính phí khi xen kẽ giao dịch lỗi</span></h2>\n<p>Trong tháng, Lan chuyển liên ngân hàng thành công 4 lần, chuyển cho bạn cùng ví 2 lần và có 1 lệnh liên ngân hàng thất bại. Lần chuyển ngân hàng thành công kế tiếp vẫn là lượt thứ 5, nên không phát sinh phí. Nếu tiếp tục chuyển 100.000 đồng lần thứ 6, ví bị trừ 103.000 đồng và người nhận nhận 100.000 đồng.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "scope",
+            "name": "Phân biệt chuyển ví và chuyển liên ngân hàng"
+          },
+          {
+            "id": "tiers",
+            "name": "Lượt chuyển khoản nào được miễn phí?"
+          },
+          {
+            "id": "reset",
+            "name": "Lệnh chuyển tiền qua thời điểm chuyển tháng"
+          },
+          {
+            "id": "limits",
+            "name": "Hạn mức chuyển theo lần và theo ngày"
+          },
+          {
+            "id": "example",
+            "name": "Ví dụ tính phí khi xen kẽ giao dịch lỗi"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "transfer-fee",
+            "title": "Phí chuyển tiền",
+            "url": "/help/transfer-fee"
+          },
+          {
+            "articleId": "transfer-limit",
+            "title": "Hạn mức chuyển tiền",
+            "url": "/help/transfer-limit"
+          },
+          {
+            "articleId": "transfer-bank",
+            "title": "Cách chuyển tiền đến ngân hàng",
+            "url": "/help/transfer-bank"
+          }
+        ],
+        "seo": {
+          "title": "Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày | FinMate",
+          "description": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điể…",
+          "image": null
+        },
+        "updatedAt": "2026-06-25T01:00:00Z"
+      },
+      {
+        "id": "KB-qr-v1",
+        "slug": "qr",
+        "title": "Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng",
+        "version": 1,
+        "status": "published",
+        "effectiveFrom": "2026-07-01",
+        "effectiveTo": "2026-11-30",
+        "serviceId": "qr",
+        "categoryId": "pay",
+        "service": {
+          "id": "qr",
+          "name": "Thanh toán QR"
+        },
+        "category": {
+          "id": "pay",
+          "name": "Thanh toán và hoàn tiền"
+        },
+        "excerpt": null,
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Thanh toán và hoàn tiền</nav>\n<h1>Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng</h1>\n<section id=\"dynamic\"><h2><span>Mã tĩnh và mã QR tạo riêng cho từng đơn</span></h2>\n<p>Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét. Mã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền. Nếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Loại mã</th><th scope=\"col\">Nhập số tiền</th><th scope=\"col\">Hiệu lực trong mô phỏng</th></tr></thead><tbody>\n<tr><td><p>Mã tĩnh tại quầy</p></td><td><p>Người mua nhập</p></td><td><p>Đến khi cửa hàng ngừng sử dụng</p></td></tr>\n<tr><td><p>Mã động theo đơn</p></td><td><p>Điền sẵn và khóa</p></td><td><p>3 phút từ lúc tạo</p></td></tr>\n<tr><td><p>Mã động đã thanh toán</p></td><td><p>Không nhập lại</p></td><td><p>Hết hiệu lực ngay khi thành công</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"expired\"><h2><span>Hết thời gian quét trước và sau khi xác nhận</span></h2>\n<p>Nếu mã hết hạn trước khi chọn Xác nhận, màn hình không tạo giao dịch và cửa hàng có thể cấp mã khác. Nếu đã xác nhận rồi mới thấy thông báo hết hạn, hãy đối chiếu lịch sử theo mã đơn. Một lệnh đã ghi nhận có thể vẫn đang xử lý dù màn hình bán hàng đã trở về trang ban đầu.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Thời hạn của mã QR và thời hạn của giao dịch đang xử lý là hai mốc khác nhau. Mã hết hạn không tự động làm lệnh đã gửi thất bại.</aside>\n</section>\n<section id=\"double\"><h2><span>Phân biệt hai lần trừ tiền và hai thông báo</span></h2>\n<p>Hai thông báo mang cùng mã FM chỉ phản ánh một giao dịch. Hai mã FM khác nhau cần được kiểm tra thêm theo mã đơn, tên cửa hàng, số tiền và kết quả cuối cùng. Trong tình huống hai lần thanh toán đều thành công nhưng chỉ có một đơn hàng, mở Chi tiết và chọn Báo giao dịch trùng.</p>\n<ol><li>Ghi nhận mã của lần thanh toán thứ nhất trong trường Giao dịch gốc.</li><li>Điền mã còn lại vào trường Giao dịch cần đối chiếu.</li><li>Kiểm tra mã đơn trên cả hai biên nhận rồi chọn Gửi yêu cầu.</li></ol>\n</section>\n<section id=\"counter\"><h2><span>Ví dụ một lần thành công và một lần thất bại</span></h2>\n<p>Một đơn hàng trị giá 85.000 đồng tạo ra hai mã giao dịch. Mã thứ nhất ghi Thất bại, mã thứ hai ghi Thành công. Chỉ lần thanh toán 85.000 đồng thành công mới có biên nhận hoàn tất. Nếu khoản trừ của lần thất bại chưa được hoàn, tra cứu theo chính mã thất bại và quy trình hoàn tiền, không tạo yêu cầu thanh toán trùng.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "dynamic",
+            "name": "Mã tĩnh và mã QR tạo riêng cho từng đơn"
+          },
+          {
+            "id": "expired",
+            "name": "Hết thời gian quét trước và sau khi xác nhận"
+          },
+          {
+            "id": "double",
+            "name": "Phân biệt hai lần trừ tiền và hai thông báo"
+          },
+          {
+            "id": "counter",
+            "name": "Ví dụ một lần thành công và một lần thất bại"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "qr",
+            "title": "Thanh toán bằng mã QR",
+            "url": "/help/qr"
+          },
+          {
+            "articleId": "qr-fail",
+            "title": "Không quét được mã QR",
+            "url": "/help/qr-fail"
+          },
+          {
+            "articleId": "qr-double",
+            "title": "Thanh toán trùng hai lần",
+            "url": "/help/qr-double"
+          },
+          {
+            "articleId": "refund",
+            "title": "Thời gian hoàn tiền khi thanh toán thất bại",
+            "url": "/help/refund"
+          }
+        ],
+        "seo": {
+          "title": "Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-06-25T01:00:00Z"
+      },
+      {
+        "id": "KB-funding-v1",
+        "slug": "funding",
+        "title": "Nạp tiền và rút về ngân hàng theo từng nguồn liên kết",
+        "version": 1,
+        "status": "published",
+        "effectiveFrom": "2026-07-01",
+        "effectiveTo": "2026-11-30",
+        "serviceId": "cashin",
+        "categoryId": "funding",
+        "service": {
+          "id": "cashin",
+          "name": "Nạp tiền"
+        },
+        "category": {
+          "id": "funding",
+          "name": "Ngân hàng và nguồn tiền"
+        },
+        "excerpt": null,
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Ngân hàng và nguồn tiền</nav>\n<h1>Nạp tiền và rút về ngân hàng theo từng nguồn liên kết</h1>\n<section id=\"channels\"><h2><span>Điều kiện để một tài khoản xuất hiện trong danh sách rút</span></h2>\n<p>Danh sách Nguồn tiền hiển thị cả tài khoản vừa thêm và tài khoản đã xác minh. Màn hình Rút tiền chỉ liệt kê tài khoản cùng tên với chủ ví, có trạng thái Hoạt động và hỗ trợ nhận khoản rút. Vì thế, tài khoản hiện ở màn hình đầu chưa chắc đã xuất hiện ở màn hình sau.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Trong ví mô phỏng, nạp và rút có hai bộ đếm riêng. Rút một khoản vừa nạp không khôi phục phần hạn mức nạp đã sử dụng.</aside>\n</section>\n<section id=\"matrix\"><h2><span>Biểu phí và hạn mức nạp rút</span></h2>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Thao tác</th><th scope=\"col\">Hạn mức mỗi ngày</th><th scope=\"col\">Phí mỗi lần thành công</th></tr></thead><tbody>\n<tr><td><p>Nạp từ ngân hàng liên kết</p></td><td><p>20.000.000 đồng</p></td><td><p>Miễn phí</p></td></tr>\n<tr><td><p>Rút về tài khoản cùng tên</p></td><td><p>5.000.000 đồng</p></td><td><p>1.000 đồng</p></td></tr>\n</tbody></table></div>\n<p>Số tiền nạp tối thiểu mỗi lệnh là 10.000 đồng. Hạn mức ngày áp dụng trên toàn ví, cộng các tài khoản liên kết và đặt lại lúc 0 giờ theo giờ Việt Nam. Phí rút trừ từ ví ngoài khoản gốc chuyển về ngân hàng.</p>\n</section>\n<section id=\"split\"><h2><span>Cộng hạn mức nạp tiền từ hai ngân hàng</span></h2>\n<p>Giả sử sáng nay Mai nạp 12 triệu đồng từ ngân hàng A và 5 triệu đồng từ ngân hàng B. Tổng tiền nạp đã dùng là 17 triệu đồng. Dù ngân hàng B còn cho phép chuyển thêm, ví chỉ tiếp nhận tối đa 3 triệu đồng trong phần còn lại của ngày.</p>\n<p>Nếu lệnh nạp 3 triệu đồng đang xử lý, phần hạn mức này được giữ chỗ đến khi có kết quả. Lệnh thất bại sẽ giải phóng phần giữ chỗ, còn lệnh thành công sẽ chuyển phần đó sang số tiền đã sử dụng.</p>\n</section>\n<section id=\"balance\"><h2><span>Vì sao không rút hết số dư hiển thị?</span></h2>\n<p>Số dư khả dụng phải đủ cho cả tiền gốc và phí. Ví có 501.000 đồng khả dụng có thể rút 500.000 đồng với phí 1.000 đồng nếu chưa chạm hạn mức ngày. Một khoản đang chờ xử lý xuất hiện trong lịch sử nhưng chưa trở thành số dư khả dụng.</p>\n</section>\n<section id=\"delay\"><h2><span>Đã rút thành công nhưng tài khoản chưa ghi có</span></h2>\n<ol><li>Mở Chi tiết lệnh rút và xác nhận đúng tài khoản đích.</li><li>So sánh thời điểm ghi nhận lệnh với thời điểm kiểm tra.</li><li>Sau 45 phút, nếu tài khoản đích vẫn chưa nhận được tiền, chọn Tra soát trong chính lệnh rút.</li></ol>\n<p>Thời gian 45 phút chỉ áp dụng cho rút tiền về tài khoản liên kết. Khi gửi cho một người khác qua chức năng chuyển khoản, sử dụng quy trình tra soát chuyển tiền.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "channels",
+            "name": "Điều kiện để một tài khoản xuất hiện trong danh sách rút"
+          },
+          {
+            "id": "matrix",
+            "name": "Biểu phí và hạn mức nạp rút"
+          },
+          {
+            "id": "split",
+            "name": "Cộng hạn mức nạp tiền từ hai ngân hàng"
+          },
+          {
+            "id": "balance",
+            "name": "Vì sao không rút hết số dư hiển thị?"
+          },
+          {
+            "id": "delay",
+            "name": "Đã rút thành công nhưng tài khoản chưa ghi có"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "cashin",
+            "title": "Nạp tiền vào ví",
+            "url": "/help/cashin"
+          },
+          {
+            "articleId": "cashin-limit",
+            "title": "Hạn mức nạp tiền",
+            "url": "/help/cashin-limit"
+          },
+          {
+            "articleId": "cashout",
+            "title": "Rút tiền về ngân hàng",
+            "url": "/help/cashout"
+          },
+          {
+            "articleId": "cashout-time",
+            "title": "Rút tiền bao lâu thì tới ngân hàng?",
+            "url": "/help/cashout-time"
+          }
+        ],
+        "seo": {
+          "title": "Nạp tiền và rút về ngân hàng theo từng nguồn liên kết | FinMate",
+          "description": "Danh sách Nguồn tiền hiển thị cả tài khoản vừa thêm và tài khoản đã xác minh. Màn hình Rút tiền chỉ …",
+          "image": null
+        },
+        "updatedAt": "2026-06-25T01:00:00Z"
+      },
+      {
+        "id": "KB-profile-v1",
+        "slug": "profile",
+        "title": "Đăng nhập lại, thay đổi thông báo và đóng ví còn yêu cầu đang mở",
+        "version": 1,
+        "status": "published",
+        "effectiveFrom": "2026-07-01",
+        "effectiveTo": "2026-11-30",
+        "serviceId": "wallet",
+        "categoryId": "account",
+        "service": {
+          "id": "wallet",
+          "name": "Quản lý ví"
+        },
+        "category": {
+          "id": "account",
+          "name": "Tài khoản và định danh"
+        },
+        "excerpt": null,
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Tài khoản và định danh</nav>\n<h1>Đăng nhập lại, thay đổi thông báo và đóng ví còn yêu cầu đang mở</h1>\n<section id=\"otp\"><h2><span>Thời gian chờ nhận mã đăng nhập mới</span></h2>\n<p>Nút Gửi lại mã trong mô phỏng được bật sau 90 giây kể từ lần gửi gần nhất. Nếu người dùng quay lại màn hình trước rồi mở lại phần xác minh, bộ đếm vẫn chạy từ thời điểm gửi mã, không bắt đầu lại từ lúc mở màn hình.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Trạng thái</th><th scope=\"col\">Thông tin trên màn hình</th><th scope=\"col\">Thao tác trong bản mẫu</th></tr></thead><tbody>\n<tr><td><p>Đang đếm ngược</p></td><td><p>Số giây còn lại</p></td><td><p>Chờ hết bộ đếm</p></td></tr>\n<tr><td><p>Đã hết thời gian chờ</p></td><td><p>Gửi lại mã</p></td><td><p>Yêu cầu tin nhắn mới</p></td></tr>\n<tr><td><p>Số điện thoại không khớp</p></td><td><p>Đuôi số đăng ký</p></td><td><p>Kiểm tra thông tin hồ sơ</p></td></tr>\n</tbody></table></div>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Chatbot không nhận hoặc xác minh mã đăng nhập. Hội thoại chỉ giải thích các trạng thái trên giao diện giả lập.</aside>\n</section>\n<section id=\"channels\"><h2><span>Tắt thông báo biến động số dư có làm mất lịch sử?</span></h2>\n<p>Thông báo và lịch sử giao dịch là hai chế độ xem riêng. Khi tắt thông báo biến động số dư, các lần thanh toán sau đó vẫn xuất hiện trong Lịch sử. Bật thông báo trở lại không gửi bù toàn bộ thông báo trong khoảng đã tắt.</p>\n<p>Ví dụ, nếu tắt thông báo lúc 08:00, thanh toán lúc 09:00 và bật lại lúc 10:00, giao dịch lúc 09:00 vẫn có thể được tìm bằng mã tham chiếu. Việc bật lại chỉ ảnh hưởng đến thông báo phát sinh sau 10:00.</p>\n</section>\n<section id=\"freeze\"><h2><span>Khác biệt giữa khóa ví tạm thời và đóng tài khoản</span></h2>\n<p>Khóa ví khẩn cấp trong tình huống mất máy nhằm tạm dừng giao dịch đi. Thao tác này không xóa lịch sử và không thay thế yêu cầu đóng tài khoản. Khi cần xem lại một giao dịch cũ trong thời gian khóa, sử dụng kênh hỗ trợ giả lập cùng mã hồ sơ.</p>\n<p>Đóng tài khoản là quy trình riêng trong Cài đặt tài khoản. Hệ thống kiểm tra số dư, lệnh chờ và yêu cầu tra soát đang mở trước khi hiển thị bước cuối.</p>\n</section>\n<section id=\"close\"><h2><span>Ví đã hết tiền nhưng chưa thể đóng tài khoản</span></h2>\n<ol><li>Kiểm tra số dư khả dụng và số tiền đang giữ chỗ trong các lệnh chưa hoàn tất.</li><li>Mở Lịch sử, lọc trạng thái Đang xử lý và kiểm tra từng lệnh.</li><li>Trong Trợ giúp, mở Yêu cầu của tôi để tìm hồ sơ tra soát chưa đóng.</li><li>Quay lại Cài đặt tài khoản sau khi các điều kiện đều được đáp ứng.</li></ol>\n<p>Một ví có số dư bằng 0 nhưng vẫn còn yêu cầu tra soát ở trạng thái Chờ bổ sung chưa đủ điều kiện đóng trong mô phỏng. Đóng hồ sơ hỗ trợ và đóng ví là hai thao tác riêng, có hai kết quả xác nhận khác nhau.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "otp",
+            "name": "Thời gian chờ nhận mã đăng nhập mới"
+          },
+          {
+            "id": "channels",
+            "name": "Tắt thông báo biến động số dư có làm mất lịch sử?"
+          },
+          {
+            "id": "freeze",
+            "name": "Khác biệt giữa khóa ví tạm thời và đóng tài khoản"
+          },
+          {
+            "id": "close",
+            "name": "Ví đã hết tiền nhưng chưa thể đóng tài khoản"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "otp",
+            "title": "Không nhận được OTP",
+            "url": "/help/otp"
+          },
+          {
+            "articleId": "reset",
+            "title": "Quên mật khẩu đăng nhập",
+            "url": "/help/reset"
+          },
+          {
+            "articleId": "alerts",
+            "title": "Bật thông báo biến động số dư",
+            "url": "/help/alerts"
+          },
+          {
+            "articleId": "close",
+            "title": "Đóng tài khoản ví",
+            "url": "/help/close"
+          },
+          {
+            "articleId": "lock",
+            "title": "Khóa ví khi mất điện thoại",
+            "url": "/help/lock"
+          }
+        ],
+        "seo": {
+          "title": "Đăng nhập lại, thay đổi thông báo và đóng ví còn yêu cầu đang mở | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-06-25T01:00:00Z"
+      },
+      {
+        "id": "KB-trace-v1",
+        "slug": "trace",
+        "title": "Tra soát chuyển khoản khi hai bên thấy trạng thái khác nhau",
+        "version": 1,
+        "status": "published",
+        "effectiveFrom": "2026-07-01",
+        "effectiveTo": "2026-11-30",
+        "serviceId": "transfer",
+        "categoryId": "sending",
+        "service": {
+          "id": "transfer",
+          "name": "Chuyển tiền"
+        },
+        "category": {
+          "id": "sending",
+          "name": "Chuyển tiền và tra soát"
+        },
+        "excerpt": "Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có. Để đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo. Hai lệnh cùng số tiền trong một phút vẫn có hai mã giao dịch khác nhau.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Chuyển tiền và tra soát</nav>\n<h1>Tra soát chuyển khoản khi hai bên thấy trạng thái khác nhau</h1>\n<section id=\"evidence\"><h2><span>Thông tin cần đối chiếu khi bên nhận chưa thấy tiền</span></h2>\n<p>Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có. Để đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo. Hai lệnh cùng số tiền trong một phút vẫn có hai mã giao dịch khác nhau.</p>\n<ol><li>Mở Lịch sử ở ví gửi, chọn ngày và lọc Chuyển tiền.</li><li>Mở đúng dòng có mã tham chiếu trùng với biên nhận.</li><li>Đối chiếu Kênh nhận, thời gian ghi nhận và bốn số cuối tài khoản mẫu.</li><li>Đọc trạng thái trong màn hình Chi tiết rồi chọn hành động phù hợp.</li></ol>\n</section>\n<section id=\"states\"><h2><span>Bảng xử lý khi đã bị trừ tiền</span></h2>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Trạng thái</th><th scope=\"col\">Điều kiện</th><th scope=\"col\">Bước tiếp theo</th></tr></thead><tbody>\n<tr><td><p>Đang xử lý</p></td><td><p>Chưa đủ 30 phút</p></td><td><p>Theo dõi lệnh hiện tại</p></td></tr>\n<tr><td><p>Đang xử lý</p></td><td><p>Từ 30 phút và vẫn bị trừ tiền</p></td><td><p>Chọn Yêu cầu tra soát</p></td></tr>\n<tr><td><p>Thành công</p></td><td><p>Sau 30 phút bên nhận vẫn chưa thấy tiền</p></td><td><p>Gửi yêu cầu đối chiếu ghi có</p></td></tr>\n<tr><td><p>Thất bại</p></td><td><p>Số dư đã được khôi phục</p></td><td><p>Không cần tạo yêu cầu mới</p></td></tr>\n</tbody></table></div>\n<p>Mốc 30 phút tính từ lúc hệ thống ghi nhận lệnh, không tính từ lúc người dùng mở ứng dụng để kiểm tra. Nếu lệnh chuyển lúc 09:20, mốc bắt đầu tra soát là 09:50 cùng ngày.</p>\n</section>\n<section id=\"duplicate\"><h2><span>Hai lần báo lỗi cùng một giao dịch</span></h2>\n<p>Khi một yêu cầu đang mở, bấm Tra soát lần nữa sẽ đưa bạn về hồ sơ cũ. Hãy thêm thông tin bằng nút Bổ sung trong chính hồ sơ đó. Với hai giao dịch có mã khác nhau, cần giữ hai hồ sơ độc lập để đối chiếu được kết quả riêng.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Mã giao dịch bắt đầu bằng FM ghi nhận lần chuyển. Mã hồ sơ bắt đầu bằng TS đại diện cho quá trình tra soát. Hai mã không thay thế cho nhau.</aside>\n</section>\n<section id=\"wrong\"><h2><span>Báo chuyển nhầm khi giao dịch đã thành công</span></h2>\n<p>Nếu đuôi tài khoản trên biên nhận khác với tài khoản dự định gửi, dùng Báo chuyển nhầm trong Chi tiết. Quy trình này khác với báo chậm ghi có vì lệnh đã đến một tài khoản hợp lệ khác. FinMate chỉ ghi nhận và chuyển yêu cầu hỗ trợ, không tự động thu hồi khoản tiền đã chuyển.</p>\n</section>\n<section id=\"time\"><h2><span>Thời hạn phản hồi và cách đọc kết quả</span></h2>\n<p>Trong Trợ giúp, mở Yêu cầu của tôi và chọn mã TS tương ứng. Mốc 4 ngày làm việc là thời hạn phản hồi đầu tiên, không phải cam kết hoàn tất hoàn tiền. Khi trạng thái là Chờ bổ sung, mở phần Ghi chú để biết trường thông tin nào chưa khớp.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "evidence",
+            "name": "Thông tin cần đối chiếu khi bên nhận chưa thấy tiền"
+          },
+          {
+            "id": "states",
+            "name": "Bảng xử lý khi đã bị trừ tiền"
+          },
+          {
+            "id": "duplicate",
+            "name": "Hai lần báo lỗi cùng một giao dịch"
+          },
+          {
+            "id": "wrong",
+            "name": "Báo chuyển nhầm khi giao dịch đã thành công"
+          },
+          {
+            "id": "time",
+            "name": "Thời hạn phản hồi và cách đọc kết quả"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "transfer-pending",
+            "title": "Chuyển tiền nhưng người nhận chưa nhận được",
+            "url": "/help/transfer-pending"
+          },
+          {
+            "articleId": "transfer-wrong",
+            "title": "Chuyển tiền nhầm người",
+            "url": "/help/transfer-wrong"
+          },
+          {
+            "articleId": "dispute",
+            "title": "Theo dõi yêu cầu tra soát",
+            "url": "/help/dispute"
+          }
+        ],
+        "seo": {
+          "title": "Tra soát chuyển khoản khi hai bên thấy trạng thái khác nhau | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-06-25T01:00:00Z"
+      },
+      {
+        "id": "KB-bank-v1",
+        "slug": "bank",
+        "title": "Vòng đời tài khoản liên kết và cách thay đổi nguồn tiền ưu tiên",
+        "version": 1,
+        "status": "published",
+        "effectiveFrom": "2026-07-01",
+        "effectiveTo": "2026-11-30",
+        "serviceId": "bank",
+        "categoryId": "funding",
+        "service": {
+          "id": "bank",
+          "name": "Kết nối ngân hàng"
+        },
+        "category": {
+          "id": "funding",
+          "name": "Ngân hàng và nguồn tiền"
+        },
+        "excerpt": "Mỗi ví FinMate có tối đa 3 vị trí liên kết. Số vị trí đang dùng được tính theo tài khoản ngân hàng, không theo số ngân hàng khác nhau. Ví dụ, hai tài khoản thanh toán tại cùng một ngân hàng sẽ chiếm hai vị trí nếu cả hai đã được thêm thành công.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Ngân hàng và nguồn tiền</nav>\n<h1>Vòng đời tài khoản liên kết và cách thay đổi nguồn tiền ưu tiên</h1>\n<section id=\"slots\"><h2><span>Tài khoản chờ xác minh có chiếm một chỗ liên kết?</span></h2>\n<p>Mỗi ví FinMate có tối đa 2 vị trí liên kết. Số vị trí đang dùng được tính theo tài khoản ngân hàng, không theo số ngân hàng khác nhau. Ví dụ, hai tài khoản thanh toán tại cùng một ngân hàng sẽ chiếm hai vị trí nếu cả hai đã được thêm thành công.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Trạng thái liên kết</th><th scope=\"col\">Có chiếm vị trí?</th><th scope=\"col\">Có thể chọn để thanh toán?</th></tr></thead><tbody>\n<tr><td><p>Hoạt động</p></td><td><p>Có</p></td><td><p>Có</p></td></tr>\n<tr><td><p>Chờ xác minh</p></td><td><p>Có</p></td><td><p>Chưa thể</p></td></tr>\n<tr><td><p>Tạm ngưng</p></td><td><p>Có</p></td><td><p>Không</p></td></tr>\n<tr><td><p>Đã hủy</p></td><td><p>Không</p></td><td><p>Không</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"link\"><h2><span>Thêm tài khoản khi tên chủ ví có dấu hoặc khác thứ tự</span></h2>\n<p>Trong Nguồn tiền, chọn Thêm ngân hàng và chọn ngân hàng mẫu. Khi đối chiếu tên, hệ thống bỏ khoảng trắng lặp và không phân biệt chữ hoa chữ thường. Thứ tự họ tên vẫn phải khớp với hồ sơ đã xác thực. Tên hiển thị trên trang cá nhân không tham gia bước đối chiếu này.</p>\n<p>Nếu kết quả là Không khớp chủ tài khoản, mở Hồ sơ định danh để xem lại tên đã xác minh. Đổi biệt danh của ví không làm thay đổi kết quả kiểm tra chủ tài khoản.</p>\n</section>\n<section id=\"default\"><h2><span>Đổi nguồn mặc định khi có lệnh đang chờ</span></h2>\n<p>Nguồn ưu tiên được áp dụng cho lệnh mới sau lúc lưu thay đổi. Lệnh đã xác nhận vẫn tiếp tục dùng nguồn đã chọn ban đầu. Khi nguồn mặc định tạm ngưng, hệ thống yêu cầu chọn lại tại màn hình thanh toán thay vì tự động trừ tiền từ tài khoản còn lại.</p>\n<p>Ví dụ, bạn tạo lệnh lúc 10:00 từ tài khoản A và đổi mặc định sang B lúc 10:02. Nếu lệnh hoàn tất lúc 10:05, mục Nguồn thanh toán trên biên nhận vẫn hiển thị tài khoản A.</p>\n</section>\n<section id=\"unlink\"><h2><span>Gỡ liên kết khi còn giao dịch đang xử lý</span></h2>\n<ol><li>Mở Nguồn tiền và chọn đúng tài khoản theo đuôi số hiển thị.</li><li>Kiểm tra danh sách lệnh chưa hoàn tất của riêng nguồn đó.</li><li>Khi không còn lệnh chờ, chọn Hủy liên kết và xác nhận.</li><li>Nếu vừa gỡ nguồn mặc định, chọn lại tài khoản ưu tiên ở lần thanh toán kế tiếp.</li></ol>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Hủy liên kết giữ nguyên các biên nhận đã tạo. Lịch sử vẫn ghi tên nguồn ở thời điểm giao dịch, kể cả sau khi tài khoản được liên kết lại.</aside>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "slots",
+            "name": "Tài khoản chờ xác minh có chiếm một chỗ liên kết?"
+          },
+          {
+            "id": "link",
+            "name": "Thêm tài khoản khi tên chủ ví có dấu hoặc khác thứ tự"
+          },
+          {
+            "id": "default",
+            "name": "Đổi nguồn mặc định khi có lệnh đang chờ"
+          },
+          {
+            "id": "unlink",
+            "name": "Gỡ liên kết khi còn giao dịch đang xử lý"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "link",
+            "title": "Liên kết ngân hàng",
+            "url": "/help/link"
+          },
+          {
+            "articleId": "unlink",
+            "title": "Hủy liên kết ngân hàng",
+            "url": "/help/unlink"
+          },
+          {
+            "articleId": "bank-count",
+            "title": "Số ngân hàng có thể liên kết",
+            "url": "/help/bank-count"
+          },
+          {
+            "articleId": "bank-default",
+            "title": "Đổi nguồn tiền mặc định",
+            "url": "/help/bank-default"
+          }
+        ],
+        "seo": {
+          "title": "Vòng đời tài khoản liên kết và cách thay đổi nguồn tiền ưu tiên | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-06-25T01:00:00Z"
+      },
+      {
+        "id": "KB-transfer-v3",
+        "slug": "transfer",
+        "title": "Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày",
+        "version": 3,
+        "status": "draft",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "transfer",
+        "categoryId": "sending",
+        "service": {
+          "id": "transfer",
+          "name": "Chuyển tiền"
+        },
+        "category": {
+          "id": "sending",
+          "name": "Chuyển tiền và tra soát"
+        },
+        "excerpt": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Chuyển tiền và tra soát</nav>\n<h1>Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày</h1>\n<section id=\"scope\"><h2><span>Phân biệt chuyển ví và chuyển liên ngân hàng</span></h2>\n<p>Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.</p>\n<p>Khi xem lại giao dịch đã lưu, mở Chi tiết và tìm dòng <strong>Kênh nhận</strong>. Không suy ra kênh từ tên người nhận, tên viết tắt của ngân hàng hoặc nội dung chuyển khoản do người gửi tự nhập.</p>\n</section>\n<section id=\"tiers\"><h2><span>Lượt chuyển khoản nào được miễn phí?</span></h2>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Kênh nhận</th><th scope=\"col\">Thứ tự giao dịch thành công trong tháng</th><th scope=\"col\">Phí mỗi giao dịch</th></tr></thead><tbody>\n<tr><td><p>Ví FinMate</p></td><td><p>Mọi lượt</p></td><td><p>0 đồng</p></td></tr>\n<tr><td><p>Tài khoản ngân hàng</p></td><td><p>Lượt 1 đến 5</p></td><td><p>0 đồng</p></td></tr>\n<tr><td><p>Tài khoản ngân hàng</p></td><td><p>Từ lượt thứ 6</p></td><td><p>9.000 đồng</p></td></tr>\n</tbody></table></div>\n<p>Chỉ giao dịch liên ngân hàng đã thành công mới làm giảm số lượt miễn phí. Lệnh nháp, lệnh thất bại và chuyển giữa hai ví không chiếm lượt. Một giao dịch đang xử lý chỉ được ghi nhận khi có kết quả cuối cùng.</p>\n</section>\n<section id=\"reset\"><h2><span>Lệnh chuyển tiền qua thời điểm chuyển tháng</span></h2>\n<p>Bộ đếm lượt được đặt lại lúc 00:00 ngày đầu tháng theo giờ Việt Nam. Nếu lệnh khởi tạo lúc 23:58 ngày 30/11 nhưng hoàn tất lúc 00:02 ngày 01/12, lệnh thuộc bộ đếm tháng 12. Thời điểm tạo lệnh chỉ dùng để tìm giao dịch trong lịch sử.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Lượt miễn phí chưa dùng hết trong tháng trước không được cộng dồn sang tháng sau. Đổi ngân hàng nhận cũng không tạo bộ đếm mới.</aside>\n</section>\n<section id=\"limits\"><h2><span>Hạn mức chuyển theo lần và theo ngày</span></h2>\n<p>Mỗi lệnh của ví đã xác thực được chuyển tối đa 10 triệu đồng. Tổng tiền gốc của các lệnh chuyển thành công trong ngày không vượt 30 triệu đồng. Hai kênh ví và ngân hàng dùng chung hạn mức ngày. Phí chuyển khoản được hạch toán riêng, không cộng vào tiền gốc khi xét hạn mức.</p>\n<p>Ví dụ, bạn đã chuyển 24 triệu đồng trong ngày. Một lệnh mới 7 triệu đồng thấp hơn trần từng lần nhưng làm tổng ngày thành 31 triệu đồng. Phần hạn mức còn dùng được chỉ là 6 triệu đồng.</p>\n</section>\n<section id=\"example\"><h2><span>Ví dụ tính phí khi xen kẽ giao dịch lỗi</span></h2>\n<p>Trong tháng, Lan chuyển liên ngân hàng thành công 4 lần, chuyển cho bạn cùng ví 2 lần và có 1 lệnh liên ngân hàng thất bại. Lần chuyển ngân hàng thành công kế tiếp vẫn là lượt thứ 5, nên không phát sinh phí. Nếu tiếp tục chuyển 100.000 đồng lần thứ 6, ví bị trừ 109.000 đồng và người nhận nhận 100.000 đồng.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "scope",
+            "name": "Phân biệt chuyển ví và chuyển liên ngân hàng"
+          },
+          {
+            "id": "tiers",
+            "name": "Lượt chuyển khoản nào được miễn phí?"
+          },
+          {
+            "id": "reset",
+            "name": "Lệnh chuyển tiền qua thời điểm chuyển tháng"
+          },
+          {
+            "id": "limits",
+            "name": "Hạn mức chuyển theo lần và theo ngày"
+          },
+          {
+            "id": "example",
+            "name": "Ví dụ tính phí khi xen kẽ giao dịch lỗi"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "transfer-fee",
+            "title": "Phí chuyển tiền",
+            "url": "/help/transfer-fee"
+          },
+          {
+            "articleId": "transfer-limit",
+            "title": "Hạn mức chuyển tiền",
+            "url": "/help/transfer-limit"
+          },
+          {
+            "articleId": "transfer-bank",
+            "title": "Cách chuyển tiền đến ngân hàng",
+            "url": "/help/transfer-bank"
+          }
+        ],
+        "seo": {
+          "title": "Cách tính phí chuyển tiền, số lượt miễn phí và hạn mức trong ngày | FinMate",
+          "description": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điể…",
+          "image": null
+        },
+        "updatedAt": "2026-12-10T10:00:00Z"
+      },
+      {
+        "id": "KB-refund-v3",
+        "slug": "refund",
+        "title": "Theo dõi khoản hoàn khi thanh toán thất bại hoặc cửa hàng hủy đơn",
+        "version": 3,
+        "status": "published",
+        "effectiveFrom": "2027-01-01",
+        "effectiveTo": null,
+        "serviceId": "qr",
+        "categoryId": "pay",
+        "service": {
+          "id": "qr",
+          "name": "Thanh toán QR"
+        },
+        "category": {
+          "id": "pay",
+          "name": "Thanh toán và hoàn tiền"
+        },
+        "excerpt": "Một giao dịch thanh toán ghi Thất bại nhưng nguồn đã bị trừ sẽ đi theo luồng đối soát tự động. Một đơn hàng đã thanh toán thành công rồi bị hủy lại cần xác nhận của cửa hàng. Mốc tính thời gian chờ ở hai trường hợp khác nhau, dù trên lịch sử đều có nhãn Hoàn tiền.",
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Thanh toán và hoàn tiền</nav>\n<h1>Theo dõi khoản hoàn khi thanh toán thất bại hoặc cửa hàng hủy đơn</h1>\n<section id=\"distinguish\"><h2><span>Phân biệt hoàn tự động và hoàn theo yêu cầu cửa hàng</span></h2>\n<p>Một giao dịch thanh toán ghi Thất bại nhưng nguồn đã bị trừ sẽ đi theo luồng đối soát tự động. Một đơn hàng đã thanh toán thành công rồi bị hủy lại cần xác nhận của cửa hàng. Mốc tính thời gian chờ ở hai trường hợp khác nhau, dù trên lịch sử đều có nhãn Hoàn tiền.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Tình huống</th><th scope=\"col\">Mốc bắt đầu</th><th scope=\"col\">Thời gian trong mô phỏng</th></tr></thead><tbody>\n<tr><td><p>Thanh toán thất bại bị trừ tiền</p></td><td><p>Ngày ghi nhận thất bại</p></td><td><p>1 đến 3 ngày làm việc</p></td></tr>\n<tr><td><p>Hủy toàn bộ đơn đã thanh toán</p></td><td><p>Ngày cửa hàng xác nhận hoàn</p></td><td><p>3 đến 7 ngày làm việc</p></td></tr>\n<tr><td><p>Trả lại một phần đơn</p></td><td><p>Ngày xác nhận số tiền trả lại</p></td><td><p>3 đến 7 ngày làm việc</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"calendar\"><h2><span>Ngày cuối tuần có được tính vào thời hạn hoàn tiền?</span></h2>\n<p>Bộ dữ liệu minh họa dùng lịch làm việc từ thứ Hai đến thứ Sáu, bỏ qua thứ Bảy và Chủ nhật. Ngày xảy ra sự kiện là ngày 0. Ví dụ, nếu một giao dịch thanh toán thất bại vào thứ Sáu, ngày làm việc thứ nhất là thứ Hai kế tiếp và ngày làm việc thứ ba là thứ Tư.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Lịch mẫu chưa xử lý ngày lễ. Mốc chờ của yêu cầu tra soát được tính riêng và không thay đổi mốc hoàn tiền đã có.</aside>\n</section>\n<section id=\"destination\"><h2><span>Khoản hoàn về đâu khi đã đổi ngân hàng mặc định?</span></h2>\n<p>Tra cứu Nguồn thanh toán trên biên nhận gốc để xác định nơi nhận khoản hoàn. Khoản trả từ số dư ví quay về ví. Khoản trả trực tiếp qua tài khoản liên kết quay về tài khoản ban đầu. Đổi nguồn ưu tiên sau khi mua hàng không chuyển khoản hoàn sang nguồn mới.</p>\n<p>Nếu nguồn gốc đã bị gỡ liên kết, chọn Trợ giúp trong bản ghi Hoàn tiền để mở yêu cầu đối chiếu. Đính kèm mã đơn mẫu và mã giao dịch ban đầu trong hồ sơ mô phỏng.</p>\n</section>\n<section id=\"partial\"><h2><span>Đối chiếu nhiều khoản hoàn một phần</span></h2>\n<p>Ví dụ, một đơn hàng 250.000 đồng được hoàn hai lần tương ứng 40.000 đồng và 60.000 đồng. Tổng số tiền đã hoàn là 100.000 đồng và phần còn lại của đơn là 150.000 đồng. Khi kiểm tra, chỉ cộng các dòng có trạng thái Đã hoàn và cùng mã đơn gốc.</p>\n<p>Mỗi dòng hoàn có mã riêng. Nếu cùng một mã hoàn xuất hiện trong thông báo và trong lịch sử, chỉ ghi nhận mã đó một lần.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "distinguish",
+            "name": "Phân biệt hoàn tự động và hoàn theo yêu cầu cửa hàng"
+          },
+          {
+            "id": "calendar",
+            "name": "Ngày cuối tuần có được tính vào thời hạn hoàn tiền?"
+          },
+          {
+            "id": "destination",
+            "name": "Khoản hoàn về đâu khi đã đổi ngân hàng mặc định?"
+          },
+          {
+            "id": "partial",
+            "name": "Đối chiếu nhiều khoản hoàn một phần"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "refund",
+            "title": "Thời gian hoàn tiền khi thanh toán thất bại",
+            "url": "/help/refund"
+          },
+          {
+            "articleId": "qr-double",
+            "title": "Thanh toán trùng hai lần",
+            "url": "/help/qr-double"
+          },
+          {
+            "articleId": "history",
+            "title": "Xem lịch sử giao dịch",
+            "url": "/help/history"
+          }
+        ],
+        "seo": {
+          "title": "Theo dõi khoản hoàn khi thanh toán thất bại hoặc cửa hàng hủy đơn | FinMate",
+          "description": "Một giao dịch thanh toán ghi Thất bại nhưng nguồn đã bị trừ sẽ đi theo luồng đối soát tự động. Một đ…",
+          "image": null
+        },
+        "updatedAt": "2026-12-12T10:00:00Z"
+      },
+      {
+        "id": "KB-bank-empty",
+        "slug": "bank-missing",
+        "title": "Vòng đời tài khoản liên kết và cách thay đổi nguồn tiền ưu tiên",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "bank",
+        "categoryId": "funding",
+        "service": {
+          "id": "bank",
+          "name": "Kết nối ngân hàng"
+        },
+        "category": {
+          "id": "funding",
+          "name": "Ngân hàng và nguồn tiền"
+        },
+        "excerpt": null,
+        "content": null,
+        "tableOfContents": [],
+        "relatedArticles": [
+          {
+            "articleId": "link",
+            "title": "Liên kết ngân hàng",
+            "url": "/help/link"
+          },
+          {
+            "articleId": "unlink",
+            "title": "Hủy liên kết ngân hàng",
+            "url": "/help/unlink"
+          },
+          {
+            "articleId": "bank-count",
+            "title": "Số ngân hàng có thể liên kết",
+            "url": "/help/bank-count"
+          },
+          {
+            "articleId": "bank-default",
+            "title": "Đổi nguồn tiền mặc định",
+            "url": "/help/bank-default"
+          }
+        ],
+        "seo": {
+          "title": "Vòng đời tài khoản liên kết và cách thay đổi nguồn tiền ưu tiên | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-11-24T09:30:00+07:00"
+      },
+      {
+        "id": "KB-qr-import",
+        "slug": "qr-copy",
+        "title": "Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng",
+        "version": 2,
+        "status": "published",
+        "effectiveFrom": "2026-12-01",
+        "effectiveTo": null,
+        "serviceId": "qr",
+        "categoryId": "pay",
+        "service": {
+          "id": "qr",
+          "name": "Thanh toán QR"
+        },
+        "category": {
+          "id": "pay",
+          "name": "Thanh toán và hoàn tiền"
+        },
+        "excerpt": null,
+        "content": "<article class=\"kb-article\" lang=\"vi\"><nav aria-label=\"Breadcrumb\">Trợ giúp &gt; Thanh toán và hoàn tiền</nav>\n<h1>Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng</h1>\n<section id=\"dynamic\"><h2><span>Mã tĩnh và mã QR tạo riêng cho từng đơn</span></h2>\n<p class=\"imported\">Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét. Mã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền. Nếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.</p>\n<div class=\"table-responsive\"><table><thead><tr><th scope=\"col\">Loại mã</th><th scope=\"col\">Nhập số tiền</th><th scope=\"col\">Hiệu lực trong mô phỏng</th></tr></thead><tbody>\n<tr><td><p class=\"imported\">Mã tĩnh tại quầy</p></td><td><p class=\"imported\">Người mua nhập</p></td><td><p class=\"imported\">Đến khi cửa hàng ngừng sử dụng</p></td></tr>\n<tr><td><p class=\"imported\">Mã động theo đơn</p></td><td><p class=\"imported\">Điền sẵn và khóa</p></td><td><p class=\"imported\">5&nbsp;phút từ lúc tạo</p></td></tr>\n<tr><td><p class=\"imported\">Mã động đã thanh toán</p></td><td><p class=\"imported\">Không nhập lại</p></td><td><p class=\"imported\">Hết hiệu lực ngay khi thành công</p></td></tr>\n</tbody></table></div>\n</section>\n<section id=\"expired\"><h2><span>Hết thời gian quét trước và sau khi xác nhận</span></h2>\n<p class=\"imported\">Nếu mã hết hạn trước khi chọn Xác nhận, màn hình không tạo giao dịch và cửa hàng có thể cấp mã khác. Nếu đã xác nhận rồi mới thấy thông báo hết hạn, hãy đối chiếu lịch sử theo mã đơn. Một lệnh đã ghi nhận có thể vẫn đang xử lý dù màn hình bán hàng đã trở về trang ban đầu.</p>\n<aside class=\"note\"><strong>Lưu ý:</strong>&nbsp;Thời hạn của mã QR và thời hạn của giao dịch đang xử lý là hai mốc khác nhau. Mã hết hạn không tự động làm lệnh đã gửi thất bại.</aside>\n</section>\n<section id=\"double\"><h2><span>Phân biệt hai lần trừ tiền và hai thông báo</span></h2>\n<p class=\"imported\">Hai thông báo mang cùng mã FM chỉ phản ánh một giao dịch. Hai mã FM khác nhau cần được kiểm tra thêm theo mã đơn, tên cửa hàng, số tiền và kết quả cuối cùng. Trong tình huống hai lần thanh toán đều thành công nhưng chỉ có một đơn hàng, mở Chi tiết và chọn Báo giao dịch trùng.</p>\n<ol><li>Ghi nhận mã của lần thanh toán thứ nhất trong trường Giao dịch gốc.</li><li>Điền mã còn lại vào trường Giao dịch cần đối chiếu.</li><li>Kiểm tra mã đơn trên cả hai biên nhận rồi chọn Gửi yêu cầu.</li></ol>\n</section>\n<section id=\"counter\"><h2><span>Ví dụ một lần thành công và một lần thất bại</span></h2>\n<p class=\"imported\">Một đơn hàng trị giá 85.000 đồng tạo ra hai mã giao dịch. Mã thứ nhất ghi Thất bại, mã thứ hai ghi Thành công. Chỉ lần thanh toán 85.000 đồng thành công mới có biên nhận hoàn tất. Nếu khoản trừ của lần thất bại chưa được hoàn, tra cứu theo chính mã thất bại và quy trình hoàn tiền, không tạo yêu cầu thanh toán trùng.</p>\n</section>\n<footer>Đánh giá bài viết · Có / Không</footer></article>",
+        "tableOfContents": [
+          {
+            "id": "dynamic",
+            "name": "Mã tĩnh và mã QR tạo riêng cho từng đơn"
+          },
+          {
+            "id": "expired",
+            "name": "Hết thời gian quét trước và sau khi xác nhận"
+          },
+          {
+            "id": "double",
+            "name": "Phân biệt hai lần trừ tiền và hai thông báo"
+          },
+          {
+            "id": "counter",
+            "name": "Ví dụ một lần thành công và một lần thất bại"
+          }
+        ],
+        "relatedArticles": [
+          {
+            "articleId": "qr",
+            "title": "Thanh toán bằng mã QR",
+            "url": "/help/qr"
+          },
+          {
+            "articleId": "qr-fail",
+            "title": "Không quét được mã QR",
+            "url": "/help/qr-fail"
+          },
+          {
+            "articleId": "qr-double",
+            "title": "Thanh toán trùng hai lần",
+            "url": "/help/qr-double"
+          },
+          {
+            "articleId": "refund",
+            "title": "Thời gian hoàn tiền khi thanh toán thất bại",
+            "url": "/help/refund"
+          }
+        ],
+        "seo": {
+          "title": "Thanh toán tại quầy và xử lý hai biên nhận cho cùng đơn hàng | FinMate",
+          "description": null,
+          "image": null
+        },
+        "updatedAt": "2026-11-26T09:30:00+07:00"
+      }
+    ],
+    "settings": [
+      {
+        "id": "demo",
+        "synthetic": true,
+        "currency": "VND",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "referenceDate": "2026-12-14",
+        "schemaVersion": 1
+      }
+    ],
+    "companyInfo": [
+      {
+        "id": "finmate",
+        "companyName": "FinMate Demo",
+        "companyDescription": "Kho tài liệu tiếng Việt về ví điện tử giả lập dành cho thử nghiệm RAG. Mọi chính sách, mức phí và hạn mức đều hư cấu.",
+        "website": "https://finmate.example",
+        "emails": [
+          "support@finmate.example"
+        ],
+        "workingHours": "08:00–18:00 từ thứ Hai đến thứ Sáu (giờ Việt Nam)"
+      }
+    ],
+    "services": [
+      {
+        "id": "wallet",
+        "name": "Quản lý ví",
+        "description": "Theo dõi số dư, hồ sơ và lịch sử giao dịch.",
+        "isActive": true
+      },
+      {
+        "id": "bank",
+        "name": "Kết nối ngân hàng",
+        "description": "Liên kết và quản lý nguồn tiền của ví.",
+        "isActive": true
+      },
+      {
+        "id": "transfer",
+        "name": "Chuyển tiền",
+        "description": "Gửi tiền giữa hai ví hoặc chuyển đến ngân hàng.",
+        "isActive": true
+      },
+      {
+        "id": "cashin",
+        "name": "Nạp tiền",
+        "description": "Nạp tiền từ tài khoản đã liên kết.",
+        "isActive": true
+      },
+      {
+        "id": "cashout",
+        "name": "Rút tiền",
+        "description": "Rút từ số dư ví về ngân hàng.",
+        "isActive": true
+      },
+      {
+        "id": "qr",
+        "name": "Thanh toán QR",
+        "description": "Quét mã tại cửa hàng để thanh toán.",
+        "isActive": true
+      },
+      {
+        "id": "bills",
+        "name": "Thanh toán hóa đơn",
+        "description": "Quản lý hóa đơn điện, nước và Internet.",
+        "isActive": true
+      },
+      {
+        "id": "mobile",
+        "name": "Nạp điện thoại",
+        "description": "Nạp tiền thuê bao trả trước.",
+        "isActive": true
+      }
+    ],
+    "helpCategories": [
+      {
+        "id": "account",
+        "name": "Tài khoản và định danh",
+        "isActive": true
+      },
+      {
+        "id": "funding",
+        "name": "Ngân hàng và nguồn tiền",
+        "isActive": true
+      },
+      {
+        "id": "sending",
+        "name": "Chuyển tiền và tra soát",
+        "isActive": true
+      },
+      {
+        "id": "pay",
+        "name": "Thanh toán và hoàn tiền",
+        "isActive": true
+      }
+    ],
+    "helpArticles": [
+      {
+        "id": "about",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "FinMate là gì?",
+        "keywords": [
+          "ví giả lập",
+          "ứng dụng demo",
+          "dịch vụ FinMate"
+        ],
+        "content": "FinMate là chatbot hỏi đáp về các dịch vụ ví điện tử giả lập. Bạn có thể hỏi về chuyển tiền, thanh toán, hoàn tiền và xác thực tài khoản. Chatbot chỉ tra cứu tài liệu công khai trong bộ mẫu.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "verify",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Xác thực tài khoản FinMate",
+        "keywords": [
+          "định danh ví",
+          "xác minh danh tính",
+          "eKYC",
+          "CCCD",
+          "giấy tờ",
+          "xác thực ví"
+        ],
+        "content": "Trong mô phỏng, chọn Cá nhân rồi chọn Xác thực tài khoản. Quy trình minh họa gồm kiểm tra hai mặt căn cước và đối chiếu khuôn mặt. Bản demo không tiếp nhận giấy tờ thật.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "verify-time",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Thời gian xét duyệt định danh",
+        "keywords": [
+          "xác thực mất bao lâu",
+          "chờ duyệt hồ sơ",
+          "thời gian xác minh"
+        ],
+        "content": "Kết quả định danh giả lập xuất hiện trong mục Cá nhân sau tối đa 24 giờ. Nếu trạng thái vẫn là Chờ duyệt, mở Trợ giúp và chọn Kiểm tra hồ sơ.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "reset",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Quên mật khẩu đăng nhập",
+        "keywords": [
+          "đặt lại mật khẩu",
+          "quên mã PIN",
+          "khôi phục mật khẩu",
+          "mất mật khẩu"
+        ],
+        "content": "Tại màn hình đăng nhập FinMate, chọn Quên mật khẩu và làm theo bước xác minh tài khoản giả lập. Khi xác minh xong, bạn có thể đặt mật khẩu mới.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "otp",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Không nhận được OTP",
+        "keywords": [
+          "mã xác thực SMS không đến",
+          "gửi lại OTP",
+          "không có tin nhắn OTP"
+        ],
+        "content": "Bản mô phỏng cho phép chọn Gửi lại mã sau 60 giây. Nếu vẫn chưa nhận được OTP, kiểm tra số điện thoại đã đăng ký trong mục Cá nhân.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "lock",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Khóa ví khi mất điện thoại",
+        "keywords": [
+          "thất lạc điện thoại",
+          "khóa tài khoản khẩn cấp",
+          "mất máy",
+          "bị mất điện thoại"
+        ],
+        "content": "Trên trang hỗ trợ giả lập FinMate, chọn Khóa ví khẩn cấp rồi xác minh chủ tài khoản. Sau khi khóa, ví tạm dừng các giao dịch đi.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "close",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Đóng tài khoản ví",
+        "keywords": [
+          "xóa ví vĩnh viễn",
+          "hủy tài khoản",
+          "đóng ví",
+          "ngừng sử dụng"
+        ],
+        "content": "Để đóng ví giả lập, số dư cần bằng 0 và không còn giao dịch đang xử lý. Chọn Cá nhân, Cài đặt tài khoản rồi chọn Đóng ví.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "rename",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Cập nhật tên hiển thị",
+        "keywords": [
+          "đổi tên",
+          "chỉnh sửa hồ sơ",
+          "thay tên hiển thị"
+        ],
+        "content": "Vào Cá nhân, chọn Chỉnh sửa hồ sơ rồi nhập tên hiển thị mới. Thay đổi này chỉ áp dụng cho tên hiển thị trong ví giả lập.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "alerts",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Bật thông báo biến động số dư",
+        "keywords": [
+          "nhắc giao dịch",
+          "thông báo giao dịch",
+          "báo thay đổi số dư",
+          "tắt thông báo"
+        ],
+        "content": "Vào Cài đặt, chọn Thông báo rồi bật hoặc tắt Biến động số dư. Thay đổi áp dụng từ giao dịch tiếp theo.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "support",
+        "categoryId": "account",
+        "serviceId": "wallet",
+        "title": "Liên hệ bộ phận hỗ trợ",
+        "keywords": [
+          "giờ làm việc",
+          "chăm sóc khách hàng",
+          "email hỗ trợ",
+          "tổng đài"
+        ],
+        "content": "Kênh hỗ trợ mô phỏng hoạt động từ 08:00 đến 18:00 thứ Hai đến thứ Sáu theo giờ Việt Nam. Địa chỉ support@finmate.example chỉ dùng để minh họa và không nhận thư.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "link",
+        "categoryId": "funding",
+        "serviceId": "bank",
+        "title": "Liên kết ngân hàng",
+        "keywords": [
+          "kết nối tài khoản ngân hàng",
+          "thêm thẻ",
+          "liên kết thẻ",
+          "liên kết ví"
+        ],
+        "content": "Vào Nguồn tiền, chọn Thêm ngân hàng và chọn ngân hàng muốn liên kết. Hệ thống mô phỏng chỉ chấp nhận tài khoản cùng tên với chủ ví đã xác thực.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "unlink",
+        "categoryId": "funding",
+        "serviceId": "bank",
+        "title": "Hủy liên kết ngân hàng",
+        "keywords": [
+          "gỡ thẻ",
+          "xóa liên kết ngân hàng",
+          "ngắt kết nối",
+          "bỏ liên kết"
+        ],
+        "content": "Mở Nguồn tiền, chọn ngân hàng cần gỡ và chọn Hủy liên kết. Thao tác này không xóa lịch sử giao dịch đã ghi nhận.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "bank-count",
+        "categoryId": "funding",
+        "serviceId": "bank",
+        "title": "Số ngân hàng có thể liên kết",
+        "keywords": [
+          "liên kết nhiều thẻ",
+          "bao nhiêu ngân hàng",
+          "giới hạn liên kết"
+        ],
+        "content": "Mỗi ví giả lập liên kết được tối đa 3 tài khoản ngân hàng. Để thêm tài khoản thứ 4, hãy gỡ một liên kết cũ.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "bank-default",
+        "categoryId": "funding",
+        "serviceId": "bank",
+        "title": "Đổi nguồn tiền mặc định",
+        "keywords": [
+          "tài khoản ưu tiên",
+          "ngân hàng mặc định",
+          "chọn nguồn thanh toán"
+        ],
+        "content": "Trong Nguồn tiền, chọn tài khoản muốn ưu tiên rồi chọn Đặt làm mặc định. Bạn vẫn có thể đổi nguồn ở bước xác nhận mỗi lần thanh toán.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "cashin",
+        "categoryId": "funding",
+        "serviceId": "cashin",
+        "title": "Nạp tiền vào ví",
+        "keywords": [
+          "nạp ví",
+          "thêm tiền",
+          "nạp từ tài khoản ngân hàng",
+          "phí nạp tiền"
+        ],
+        "content": "Chọn Nạp tiền, chọn ngân hàng đã liên kết rồi nhập số tiền và xác nhận. Mỗi lần nạp tối thiểu 10.000 đồng và không mất phí trong bản mô phỏng.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "cashin-limit",
+        "categoryId": "funding",
+        "serviceId": "cashin",
+        "title": "Hạn mức nạp tiền",
+        "keywords": [
+          "nạp tối đa",
+          "giới hạn nạp",
+          "nạp trong ngày"
+        ],
+        "content": "Ví đã xác thực nạp được tối đa 20 triệu đồng mỗi ngày từ tất cả tài khoản liên kết cộng lại. Hạn mức nạp được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "cashout",
+        "categoryId": "funding",
+        "serviceId": "cashout",
+        "title": "Rút tiền về ngân hàng",
+        "keywords": [
+          "phí rút tiền",
+          "rút tối đa",
+          "rút về tài khoản liên kết",
+          "hạn mức rút"
+        ],
+        "content": "Chọn Rút tiền và chọn tài khoản ngân hàng liên kết cùng tên. Mỗi ngày ví giả lập cho phép rút tối đa 5 triệu đồng. Phí rút là 1.000 đồng mỗi lần.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "cashout-time",
+        "categoryId": "funding",
+        "serviceId": "cashout",
+        "title": "Rút tiền bao lâu thì tới ngân hàng?",
+        "keywords": [
+          "rút tiền chậm",
+          "thời gian rút tiền",
+          "đã rút chưa thấy tiền"
+        ],
+        "content": "Thời gian xử lý lệnh rút giả lập là 15 phút. Nếu sau 15 phút tài khoản chưa nhận tiền, mở chi tiết lệnh rút và chọn Tra soát.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "transfer-fee",
+        "categoryId": "sending",
+        "serviceId": "transfer",
+        "title": "Phí chuyển tiền",
+        "keywords": [
+          "chuyển khoản liên ngân hàng",
+          "chi phí giao dịch",
+          "phí chuyển khoản",
+          "miễn phí"
+        ],
+        "content": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "transfer-limit",
+        "categoryId": "sending",
+        "serviceId": "transfer",
+        "title": "Hạn mức chuyển tiền",
+        "keywords": [
+          "giới hạn giao dịch",
+          "chuyển khoản tối đa",
+          "hạn mức một ngày",
+          "chuyển được bao nhiêu"
+        ],
+        "content": "Ví FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "transfer-pending",
+        "categoryId": "sending",
+        "serviceId": "transfer",
+        "title": "Chuyển tiền nhưng người nhận chưa nhận được",
+        "keywords": [
+          "bị trừ tiền",
+          "chưa tới",
+          "chuyển khoản treo",
+          "đang xử lý",
+          "chưa nhận được tiền"
+        ],
+        "content": "Mở Lịch sử và chọn giao dịch chuyển tiền để xem trạng thái. Nếu ví đã bị trừ tiền nhưng người nhận chưa nhận được sau 30 phút, chọn Yêu cầu tra soát trong chi tiết giao dịch.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "transfer-wrong",
+        "categoryId": "sending",
+        "serviceId": "transfer",
+        "title": "Chuyển tiền nhầm người",
+        "keywords": [
+          "chuyển nhầm tài khoản",
+          "gửi sai người",
+          "chuyển sai số điện thoại"
+        ],
+        "content": "Mở giao dịch chuyển nhầm trong Lịch sử và chọn Báo chuyển nhầm. FinMate ghi nhận yêu cầu hỗ trợ nhưng không tự động thu hồi giao dịch đã thành công.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "transfer-wallet",
+        "categoryId": "sending",
+        "serviceId": "transfer",
+        "title": "Chuyển tiền giữa hai ví",
+        "keywords": [
+          "gửi tiền bằng số điện thoại",
+          "chuyển cho bạn bè",
+          "gửi tiền đến ví"
+        ],
+        "content": "Trong mô phỏng, chọn Chuyển đến ví và nhập số điện thoại giả lập của người nhận. Kiểm tra tên hiển thị và số tiền trước khi xác nhận.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "transfer-bank",
+        "categoryId": "sending",
+        "serviceId": "transfer",
+        "title": "Cách chuyển tiền đến ngân hàng",
+        "keywords": [
+          "gửi tiền tới số tài khoản",
+          "chuyển ra ngân hàng",
+          "chuyển khoản ngân hàng"
+        ],
+        "content": "Chọn Chuyển đến ngân hàng, chọn ngân hàng nhận và nhập số tài khoản giả lập. Khi tên người nhận xuất hiện, kiểm tra lại thông tin và xác nhận số tiền.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "history",
+        "categoryId": "sending",
+        "serviceId": "wallet",
+        "title": "Xem lịch sử giao dịch",
+        "keywords": [
+          "tra cứu giao dịch",
+          "xem lại giao dịch",
+          "tìm mã giao dịch",
+          "sao kê"
+        ],
+        "content": "Chọn Lịch sử trên màn hình chính rồi lọc theo tháng hoặc trạng thái. Chạm vào từng giao dịch để xem mã tham chiếu, số tiền và thời gian ghi nhận.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "dispute",
+        "categoryId": "sending",
+        "serviceId": "transfer",
+        "title": "Theo dõi yêu cầu tra soát",
+        "keywords": [
+          "kiểm tra tiến độ khiếu nại",
+          "mã yêu cầu",
+          "tra soát mất bao lâu"
+        ],
+        "content": "Mở Trợ giúp rồi chọn Yêu cầu của tôi để xem tiến độ tra soát. Trong mô phỏng, phản hồi đầu tiên được ghi nhận trong 2 ngày làm việc.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "qr",
+        "categoryId": "pay",
+        "serviceId": "qr",
+        "title": "Thanh toán bằng mã QR",
+        "keywords": [
+          "quét mã",
+          "trả tiền QR",
+          "quét QR tại cửa hàng"
+        ],
+        "content": "Chọn Quét QR, hướng camera vào mã tại quầy và nhập số tiền nếu ô này còn trống. Kiểm tra tên cửa hàng và số tiền trên màn hình trước khi xác nhận.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "qr-fail",
+        "categoryId": "pay",
+        "serviceId": "qr",
+        "title": "Không quét được mã QR",
+        "keywords": [
+          "camera bị mờ",
+          "mã hết hạn",
+          "lỗi quét mã"
+        ],
+        "content": "Kiểm tra quyền camera và đặt toàn bộ mã trong khung quét. Nếu màn hình báo mã hết hạn, yêu cầu cửa hàng tạo mã mới.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "qr-double",
+        "categoryId": "pay",
+        "serviceId": "qr",
+        "title": "Thanh toán trùng hai lần",
+        "keywords": [
+          "quét trùng",
+          "trừ tiền hai lần",
+          "giao dịch bị lặp"
+        ],
+        "content": "Trong Lịch sử, đối chiếu hai mã thanh toán cùng cửa hàng. Nếu cả hai đều thành công cho một đơn, chọn Báo giao dịch trùng và nhập mã còn lại.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "refund",
+        "categoryId": "pay",
+        "serviceId": "qr",
+        "title": "Thời gian hoàn tiền khi thanh toán thất bại",
+        "keywords": [
+          "bao lâu nhận lại tiền",
+          "hoàn trả",
+          "bị trừ tiền khi thanh toán lỗi",
+          "hoàn tiền chậm"
+        ],
+        "content": "Nếu thanh toán thất bại nhưng ví đã bị trừ tiền, FinMate mô phỏng hoàn tiền về nguồn ban đầu trong 1 đến 3 ngày làm việc. Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "electric",
+        "categoryId": "pay",
+        "serviceId": "bills",
+        "title": "Thanh toán tiền điện",
+        "keywords": [
+          "đóng tiền điện",
+          "mã khách hàng điện lực",
+          "tra cứu hóa đơn điện"
+        ],
+        "content": "Chọn Hóa đơn, chọn Điện và nhập mã khách hàng mẫu. Đối chiếu kỳ thanh toán và tổng tiền trước khi chọn Thanh toán.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "water",
+        "categoryId": "pay",
+        "serviceId": "bills",
+        "title": "Thanh toán tiền nước",
+        "keywords": [
+          "đóng tiền nước",
+          "mã danh bộ",
+          "hóa đơn nước"
+        ],
+        "content": "Mở Hóa đơn, chọn Nước rồi chọn nhà cung cấp mẫu. Nhập mã danh bộ để xem kỳ thu và số tiền cần trả.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "internet",
+        "categoryId": "pay",
+        "serviceId": "bills",
+        "title": "Thanh toán cước Internet",
+        "keywords": [
+          "đóng tiền mạng",
+          "hóa đơn wifi",
+          "mã hợp đồng internet"
+        ],
+        "content": "Trong Hóa đơn, chọn Internet và nhập mã hợp đồng mẫu. FinMate hiển thị các kỳ cước chưa thanh toán của hợp đồng đó.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "reminder",
+        "categoryId": "pay",
+        "serviceId": "bills",
+        "title": "Đặt lịch nhắc thanh toán hóa đơn",
+        "keywords": [
+          "nhắc hạn",
+          "sắp đến hạn",
+          "nhắc trả tiền điện"
+        ],
+        "content": "Khi lưu hóa đơn, bật Nhắc thanh toán và chọn ngày nhắc. Tính năng này chỉ tạo thông báo và không tự trừ tiền.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "mobile",
+        "categoryId": "pay",
+        "serviceId": "mobile",
+        "title": "Nạp tiền điện thoại trả trước",
+        "keywords": [
+          "mệnh giá thẻ điện thoại",
+          "nạp thuê bao",
+          "nạp di động"
+        ],
+        "content": "Chọn Nạp điện thoại và nhập số thuê bao mẫu. Các mệnh giá mô phỏng là 20.000, 50.000, 100.000 và 200.000 đồng.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      },
+      {
+        "id": "mobile-delay",
+        "categoryId": "pay",
+        "serviceId": "mobile",
+        "title": "Đã nạp nhưng điện thoại chưa có tiền",
+        "keywords": [
+          "nạp thẻ chậm",
+          "thuê bao chưa nhận tiền"
+        ],
+        "content": "Đối chiếu số thuê bao trong chi tiết lệnh nạp. Nếu trạng thái là Thành công nhưng sau 15 phút thuê bao mẫu chưa được cộng tiền, chọn Hỗ trợ giao dịch.",
+        "status": "published",
+        "updatedAt": "2026-12-01T00:00:00+07:00"
+      }
+    ]
+  }
+}

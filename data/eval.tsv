@@ -1,0 +1,66 @@
+transfer-fee	Phí chuyển tiền liên ngân hàng là bao nhiêu?
+transfer-fee	chuyen khoan mat phi ko
+transfer-limit	Một ngày tôi chuyển được tối đa bao nhiêu tiền?
+transfer-limit	han muc chuyen khoan trong ngay
+transfer-pending	Tôi đã bị trừ tiền mà người nhận chưa thấy tiền tới
+transfer-pending	chuyen khoan bi treo phai lam sao
+transfer-wrong	Tôi lỡ gửi tiền sai người thì xử lý sao?
+transfer-wrong	chuyen nham tai khoan roi
+cashin	Nạp ví tối thiểu bao nhiêu?
+cashin	lam sao nap tien tu ngan hang
+cashout	Rút tiền về ngân hàng có tốn phí không?
+cashout	rut ve tai khoan toi da bao nhieu
+refund	Thanh toán báo lỗi bao lâu thì nhận lại tiền?
+refund	thanh toan that bai bao gio hoan tien
+history	Làm sao tìm mã giao dịch cũ?
+history	xem lai lich su giao dich o dau
+qr	Trả tiền bằng QR tại quầy như thế nào?
+qr	cach quet ma khi di mua hang
+verify	Xác minh danh tính cần những giấy tờ nào?
+verify	dinh danh vi bang cccd
+link	Tôi cần làm gì để thêm ngân hàng vào ví?
+link	cach lien ket the
+unlink	Tôi muốn xóa liên kết với ngân hàng
+unlink	go the khoi vi
+reset	Tôi quên mã PIN phải làm thế nào?
+reset	mat mat khau dang nhap
+otp	Không thấy mã xác thực gửi qua SMS
+otp	gui lai otp sau bao lau
+lock	Tôi mất máy muốn khóa tài khoản gấp
+lock	that lac dien thoai lam sao khoa vi
+close	Muốn hủy tài khoản vĩnh viễn cần điều kiện gì?
+close	toi muon dong vi
+rename	Làm thế nào chỉnh sửa tên trên hồ sơ?
+rename	doi ten hien thi
+alerts	Cài đặt báo thay đổi số dư ở đâu?
+alerts	cach tat thong bao giao dich
+about	FinMate là ứng dụng gì?
+verify-time	Xét duyệt định danh mất mấy ngày?
+support	Chăm sóc khách hàng làm việc đến mấy giờ?
+bank-count	Liên kết tối đa mấy ngân hàng?
+bank-default	Đổi ngân hàng mặc định ở chỗ nào?
+cashin-limit	Giới hạn nạp tiền trong một ngày là bao nhiêu?
+cashout-time	Rút tiền mãi chưa tới ngân hàng
+transfer-wallet	Gửi tiền cho bạn bè bằng số điện thoại
+transfer-bank	Chuyển tiền tới số tài khoản ngân hàng thế nào?
+dispute	Làm thế nào kiểm tra tiến độ tra soát?
+qr-fail	Camera không quét được mã QR
+qr-double	Tôi bị trừ tiền hai lần ở cùng một cửa hàng
+electric	Tôi muốn đóng tiền điện qua ví
+water	Nhập mã danh bộ để trả tiền nước ở đâu?
+internet	Thanh toán tiền mạng Internet như thế nào?
+reminder	Có thể đặt nhắc hạn hóa đơn hàng tháng không?
+mobile	Nạp điện thoại có những mệnh giá nào?
+mobile-delay	Nạp thẻ rồi mà thuê bao chưa nhận được
+-	Thời tiết ngày mai ra sao?
+-	Giá vàng hôm nay là bao nhiêu?
+-	Viết cho tôi một bài thơ
+-	Lãi suất vay mua nhà là bao nhiêu?
+-	Tôi có thể nuôi mèo không?
+-	Cho tôi biết tỷ giá USD
+-	Đặt vé máy bay đi Hà Nội
+-	Gợi ý cổ phiếu nên mua
+-	Ngân hàng nào đang có lãi suất cao nhất?
+-	Mua bảo hiểm y tế ở đâu?
+-	Tháng này tôi chi bao nhiêu tiền ăn uống?
+-	Tra giúp tôi giao dịch FM2007

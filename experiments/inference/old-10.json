@@ -1,0 +1,150 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 29.229,
+    "p50_ms": 1499.72,
+    "p95_ms": 11308.01,
+    "qps": 0.342,
+    "cache": {
+      "disabled": 10
+    },
+    "direct": 0,
+    "fallback": 0,
+    "cpu_s": 117.125,
+    "peak_gib": 1.705,
+    "generation": 4,
+    "verification": 2,
+    "prompt_tokens": 1475,
+    "output_tokens": 54
+  },
+  "rows": [
+    {
+      "uid": "blind-7",
+      "ms": 11308.01,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "funding#matrix"
+      ],
+      "answer": "Thao tác: Nạp từ ngân hàng liên kết · Hạn mức mỗi ngày: 20.000.000 đồng · Phí mỗi lần thành công: Miễn phí\nThao tác: Rút về tài khoản cùng tên · Hạn mức mỗi ngày: 5.000.000 đồng · Phí mỗi lần thành công: 1.000 đồng",
+      "signature": "38665f9d706ad2d66cbbe2fde88e5017aa3b5779a28d7a8b4ac8a4a3dbd36583",
+      "ok": null
+    },
+    {
+      "uid": "blind-8",
+      "ms": 5244.558,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "qr#dynamic"
+      ],
+      "answer": "Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét.\nMã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền.\nNếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.\nLoại mã: Mã động đã thanh toán · Nhập số tiền: Không nhập lại · Hiệu lực trong mô phỏng: Hết hiệu lực ngay khi thành công",
+      "signature": "b8965163bde1c1dc84f0cd2c7313e6a1706837e292f4fdb50d1940e0a8b5ed2b",
+      "ok": null
+    },
+    {
+      "uid": "blind-9",
+      "ms": 166.188,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "blind-10",
+      "ms": 49.858,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "blind-11",
+      "ms": 5233.512,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "blind-12",
+      "ms": 138.765,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "blind-13",
+      "ms": 4077.351,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "transfer-fee"
+      ],
+      "answer": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+      "signature": "7a5f33dcc417b26db82d795800898ac5ee731ecce8057bae306550da45ea76f8",
+      "ok": null
+    },
+    {
+      "uid": "blind-14",
+      "ms": 2833.252,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "verify"
+      ],
+      "answer": "Trong mô phỏng, chọn Cá nhân rồi chọn Xác thực tài khoản. Quy trình minh họa gồm kiểm tra hai mặt căn cước và đối chiếu khuôn mặt. Bản demo không tiếp nhận giấy tờ thật.",
+      "signature": "9254631c5ab41eadc7b9ffa2377d6cd6992b7b2e051bdd076fc3ef1ccff15435",
+      "ok": null
+    },
+    {
+      "uid": "blind-15",
+      "ms": 97.57,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "blind-16",
+      "ms": 78.132,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "model": null,
+  "judge_model": null,
+  "checks_passed": 7,
+  "fallbacks": 0,
+  "judged": 0,
+  "p95_ms": 79.73,
+  "mean_ms": 13.38,
+  "records": [
+    {
+      "question": "Phí chuyển tiền liên ngân hàng là bao nhiêu?",
+      "answer": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+      "retrieved_contexts": [
+        "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí."
+      ],
+      "reference_contexts": [
+        "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí."
+      ],
+      "expected": [
+        "transfer-fee"
+      ],
+      "predicted": [
+        "transfer-fee"
+      ],
+      "checks_passed": true,
+      "engine": "extractive",
+      "fallback": null,
+      "ms": 79.73,
+      "judge": null,
+      "human_verdict": null,
+      "human_notes": ""
+    },
+    {
+      "question": "Hạn mức chuyển tiền mỗi ngày là bao nhiêu?",
+      "answer": "Ví FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+      "retrieved_contexts": [
+        "Ví FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam."
+      ],
+      "reference_contexts": [
+        "Ví FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam."
+      ],
+      "expected": [
+        "transfer-limit"
+      ],
+      "predicted": [
+        "transfer-limit"
+      ],
+      "checks_passed": true,
+      "engine": "extractive",
+      "fallback": null,
+      "ms": 2.86,
+      "judge": null,
+      "human_verdict": null,
+      "human_notes": ""
+    },
+    {
+      "question": "Thanh toán thất bại thì bao lâu được hoàn tiền?",
+      "answer": "Nếu thanh toán thất bại nhưng ví đã bị trừ tiền, FinMate mô phỏng hoàn tiền về nguồn ban đầu trong 1 đến 3 ngày làm việc. Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát.",
+      "retrieved_contexts": [
+        "Nếu thanh toán thất bại nhưng ví đã bị trừ tiền, FinMate mô phỏng hoàn tiền về nguồn ban đầu trong 1 đến 3 ngày làm việc. Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát."
+      ],
+      "reference_contexts": [
+        "Nếu thanh toán thất bại nhưng ví đã bị trừ tiền, FinMate mô phỏng hoàn tiền về nguồn ban đầu trong 1 đến 3 ngày làm việc. Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát."
+      ],
+      "expected": [
+        "refund"
+      ],
+      "predicted": [
+        "refund"
+      ],
+      "checks_passed": true,
+      "engine": "extractive",
+      "fallback": null,
+      "ms": 2.74,
+      "judge": null,
+      "human_verdict": null,
+      "human_notes": ""
+    },
+    {
+      "question": "Mã QR động theo đơn có hiệu lực bao lâu?",
+      "answer": "Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét. Mã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền. Nếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.\nLoại mã: Mã tĩnh tại quầy · Nhập số tiền: Người mua nhập · Hiệu lực trong mô phỏng: Đến khi cửa hàng ngừng sử dụng\nLoại mã: Mã động theo đơn · Nhập số tiền: Điền sẵn và khóa · Hiệu lực trong mô phỏng: 5 phút từ lúc tạo\nLoại mã: Mã động đã thanh toán · Nhập số tiền: Không nhập lại · Hiệu lực trong mô phỏng: Hết hiệu lực ngay khi thành công",
+      "retrieved_contexts": [
+        "Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét. Mã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền. Nếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.\nLoại mã: Mã tĩnh tại quầy · Nhập số tiền: Người mua nhập · Hiệu lực trong mô phỏng: Đến khi cửa hàng ngừng sử dụng\nLoại mã: Mã động theo đơn · Nhập số tiền: Điền sẵn và khóa · Hiệu lực trong mô phỏng: 5 phút từ lúc tạo\nLoại mã: Mã động đã thanh toán · Nhập số tiền: Không nhập lại · Hiệu lực trong mô phỏng: Hết hiệu lực ngay khi thành công"
+      ],
+      "reference_contexts": [
+        "Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét. Mã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền. Nếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.\nLoại mã: Mã tĩnh tại quầy · Nhập số tiền: Người mua nhập · Hiệu lực trong mô phỏng: Đến khi cửa hàng ngừng sử dụng\nLoại mã: Mã động theo đơn · Nhập số tiền: Điền sẵn và khóa · Hiệu lực trong mô phỏng: 5 phút từ lúc tạo\nLoại mã: Mã động đã thanh toán · Nhập số tiền: Không nhập lại · Hiệu lực trong mô phỏng: Hết hiệu lực ngay khi thành công"
+      ],
+      "expected": [
+        "qr#dynamic"
+      ],
+      "predicted": [
+        "qr#dynamic"
+      ],
+      "checks_passed": true,
+      "engine": "extractive",
+      "fallback": null,
+      "ms": 2.57,
+      "judge": null,
+      "human_verdict": null,
+      "human_notes": ""
+    },
+    {
+      "question": "Phí và hạn mức chuyển tiền?",
+      "answer": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.\n\nVí FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+      "retrieved_contexts": [
+        "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+        "Ví FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam."
+      ],
+      "reference_contexts": [
+        "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+        "Ví FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam."
+      ],
+      "expected": [
+        "transfer-fee",
+        "transfer-limit"
+      ],
+      "predicted": [
+        "transfer-fee",
+        "transfer-limit"
+      ],
+      "checks_passed": true,
+      "engine": "extractive",
+      "fallback": null,
+      "ms": 2.51,
+      "judge": null,
+      "human_verdict": null,
+      "human_notes": ""
+    },
+    {
+      "question": "Tỷ giá USD hôm nay?",
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "retrieved_contexts": [],
+      "reference_contexts": [],
+      "expected": [],
+      "predicted": [],
+      "checks_passed": true,
+      "engine": "abstain",
+      "fallback": null,
+      "ms": 1.64,
+      "judge": null,
+      "human_verdict": null,
+      "human_notes": ""
+    },
+    {
+      "question": "Tháng này tôi đã chi bao nhiêu?",
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "retrieved_contexts": [],
+      "reference_contexts": [],
+      "expected": [],
+      "predicted": [],
+      "checks_passed": true,
+      "engine": "abstain",
+      "fallback": null,
+      "ms": 1.62,
+      "judge": null,
+      "human_verdict": null,
+      "human_notes": ""
+    }
+  ]
+}

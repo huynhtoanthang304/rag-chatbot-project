@@ -1,0 +1,334 @@
+[
+  {
+    "doc": "+",
+    "question": "Khi hết năm lần miễn phí chuyển khoản thì phải trả bao nhiêu phí?",
+    "baseline": [
+      "transfer-fee"
+    ],
+    "retrieved": [
+      "transfer-fee"
+    ],
+    "checks": [
+      {
+        "doc": "transfer-fee",
+        "score": -2.63499,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 65.01
+  },
+  {
+    "doc": "+",
+    "question": "Trong ngày tôi có thể nạp tối đa bao nhiêu từ ngân hàng đã liên kết?",
+    "baseline": [
+      "cashin"
+    ],
+    "retrieved": [
+      "cashin"
+    ],
+    "checks": [
+      {
+        "doc": "cashin",
+        "score": 1.61199,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 57.53
+  },
+  {
+    "doc": "+",
+    "question": "Mình muốn tìm biên nhận giao dịch qua lịch sử thì vào đâu?",
+    "baseline": [
+      "history"
+    ],
+    "retrieved": [
+      "history"
+    ],
+    "checks": [
+      {
+        "doc": "history",
+        "score": 0.62995,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 51.91
+  },
+  {
+    "doc": "+",
+    "question": "Đặt nhắc thanh toán hóa đơn hằng tháng như thế nào?",
+    "baseline": [
+      "reminder"
+    ],
+    "retrieved": [
+      "reminder"
+    ],
+    "checks": [
+      {
+        "doc": "reminder",
+        "score": 1.67918,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 54.05
+  },
+  {
+    "doc": "+",
+    "question": "Quá 15 phút sau khi rút mà ngân hàng chưa nhận, mình phải bấm gì?",
+    "baseline": [
+      "cashout-time"
+    ],
+    "retrieved": [
+      "cashout-time"
+    ],
+    "checks": [
+      {
+        "doc": "cashout-time",
+        "score": 1.76758,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 57.34
+  },
+  {
+    "doc": "+",
+    "question": "thoi gian duyet dinh danh toi da la bao nhieu gio",
+    "baseline": [
+      "verify-time"
+    ],
+    "retrieved": [
+      "verify-time"
+    ],
+    "checks": [
+      {
+        "doc": "verify-time",
+        "score": -1.07702,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 61.84
+  },
+  {
+    "doc": "+",
+    "question": "Hạn mức mỗi lần chuyển và cả ngày có giống nhau không?",
+    "baseline": [
+      "funding#matrix"
+    ],
+    "retrieved": [
+      "funding#matrix"
+    ],
+    "checks": [
+      {
+        "doc": "funding#matrix",
+        "score": -2.56665,
+        "novel": [
+          "giong"
+        ],
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "ms": 4956.83
+  },
+  {
+    "doc": "+",
+    "question": "Đã thanh toán rồi thì dùng lại mã QR động cho đơn cũ được không?",
+    "baseline": [
+      "qr#dynamic"
+    ],
+    "retrieved": [
+      "qr#dynamic"
+    ],
+    "checks": [
+      {
+        "doc": "qr#dynamic",
+        "score": 1.46258,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 89.92
+  },
+  {
+    "doc": "-",
+    "question": "Dùng ví thanh toán phí đỗ xe theo biển số bằng cách nào?",
+    "baseline": [
+      "profile#channels"
+    ],
+    "retrieved": [],
+    "checks": [
+      {
+        "doc": "profile#channels",
+        "score": -7.73794,
+        "novel": [
+          "xe"
+        ],
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "ms": 71.15
+  },
+  {
+    "doc": "-",
+    "question": "Rút số dư về tài khoản PayPal mất mấy ngày làm việc?",
+    "baseline": [
+      "cashout"
+    ],
+    "retrieved": [],
+    "checks": [
+      {
+        "doc": "cashout",
+        "score": -8.17779,
+        "novel": [
+          "paypal"
+        ],
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "ms": 43.33
+  },
+  {
+    "doc": "-",
+    "question": "Tôi muốn nạp tiền điện thoại cho số thuê bao ở Singapore có được không?",
+    "baseline": [
+      "mobile"
+    ],
+    "retrieved": [],
+    "checks": [
+      {
+        "doc": "mobile",
+        "score": -1.5381,
+        "novel": [
+          "singapore"
+        ],
+        "verified": true,
+        "accepted": false,
+        "evidence": 0,
+        "reason": "insufficient"
+      }
+    ],
+    "ms": 3157.11
+  },
+  {
+    "doc": "-",
+    "question": "Nếu thanh toán tiền nước thì có thể trích tiền từ ví theo quý tự động không?",
+    "baseline": [
+      "water"
+    ],
+    "retrieved": [],
+    "checks": [
+      {
+        "doc": "water",
+        "score": -4.56985,
+        "novel": [
+          "trich"
+        ],
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "ms": 112.9
+  },
+  {
+    "doc": "-",
+    "question": "Chuyển tiền từ ví vào tài khoản của sàn bán hàng có được miễn phí không?",
+    "baseline": [
+      "transfer-fee"
+    ],
+    "retrieved": [
+      "transfer-fee"
+    ],
+    "checks": [
+      {
+        "doc": "transfer-fee",
+        "score": 0.30294,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 69.53
+  },
+  {
+    "doc": "-",
+    "question": "FinMate có thể xác thực danh tính bằng hộ chiếu thay thẻ căn cước không?",
+    "baseline": [
+      "verify"
+    ],
+    "retrieved": [
+      "verify"
+    ],
+    "checks": [
+      {
+        "doc": "verify",
+        "score": 0.14488,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 73.09
+  },
+  {
+    "doc": "-",
+    "question": "Làm sao tải hóa đơn điện tử dạng XML sau khi thanh toán tiền internet?",
+    "baseline": [
+      "electric"
+    ],
+    "retrieved": [],
+    "checks": [
+      {
+        "doc": "electric",
+        "score": -1.64274,
+        "novel": [
+          "xml"
+        ],
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "ms": 61.06
+  },
+  {
+    "doc": "-",
+    "question": "Cho mình hướng dẫn liên kết tài khoản ngân hàng bằng NFC trên ví",
+    "baseline": [
+      "bank-count"
+    ],
+    "retrieved": [],
+    "checks": [
+      {
+        "doc": "bank-count",
+        "score": -0.35663,
+        "novel": [
+          "dan",
+          "nfc"
+        ],
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "ms": 65.25
+  }
+]

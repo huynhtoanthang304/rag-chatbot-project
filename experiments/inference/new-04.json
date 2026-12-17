@@ -1,0 +1,142 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 0.089,
+    "p50_ms": 8.8525,
+    "p95_ms": 13.539,
+    "qps": 112.489,
+    "cache": {
+      "miss": 10
+    },
+    "direct": 0,
+    "fallback": 0,
+    "cpu_s": 0.047,
+    "peak_gib": 1.627,
+    "generation": 0,
+    "verification": 0,
+    "prompt_tokens": 0,
+    "output_tokens": 0
+  },
+  "rows": [
+    {
+      "uid": "test-41",
+      "ms": 12.109,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-42",
+      "ms": 8.359,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-43",
+      "ms": 9.346,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-44",
+      "ms": 11.27,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-45",
+      "ms": 10.295,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-46",
+      "ms": 6.929,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-47",
+      "ms": 4.723,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-48",
+      "ms": 6.146,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-49",
+      "ms": 4.786,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "test-50",
+      "ms": 13.539,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    }
+  ]
+}

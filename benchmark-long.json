@@ -1,0 +1,29 @@
+{
+  "corpus": "long",
+  "chunks": 43,
+  "supported": 20,
+  "unsupported": 0,
+  "retrieval": {
+    "bm25": {
+      "recall@1": 0.9,
+      "recall@5": 1.0,
+      "mrr@10": 0.9417
+    }
+  },
+  "mode": "bm25",
+  "correct_after_filter": 18,
+  "correct_rejections": 0,
+  "retrieval_p95_ms": 0.69,
+  "errors": [
+    {
+      "query": "Chuyển liên ngân hàng từ lượt thứ sáu mất phí gì?",
+      "expected": "transfer#tiers",
+      "predicted": "transfer#example"
+    },
+    {
+      "query": "Phản hồi đầu tiên khi tra soát mất mấy ngày làm việc?",
+      "expected": "trace#time",
+      "predicted": "refund#distinguish"
+    }
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "model": "qwen3:1.7b",
+  "records": [
+    {
+      "source": "cashout",
+      "question": "Phí rút tiền là bao nhiêu?",
+      "answer": "Phí rút là 1.000 đồng mỗi lần.",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "old_ms": 30556,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      },
+      "new_ms": 7628,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": true
+        },
+        "complete": true,
+        "evidence": "Phí rút là 1.000 đồng mỗi lần.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 3
+        },
+        "flags": [],
+        "needs_review": false
+      },
+      "new": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "cashout",
+      "question": "Phí rút tiền là bao nhiêu?",
+      "answer": "Phí rút là 5.000 đồng mỗi lần.",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "new_ms": 3529,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": true
+        },
+        "complete": false,
+        "evidence": "Mỗi ngày ví giả lập cho phép rút tối đa 5 triệu đồng.",
+        "raw": {
+          "label": "A",
+          "complete": false,
+          "evidence": 2
+        },
+        "flags": [
+          "unsupported_quantity",
+          "amount_period_mismatch",
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": true
+      },
+      "old_ms": 6604,
+      "old": {
+        "grounded": false,
+        "relevant": true
+      }
+    },
+    {
+      "source": "cashout",
+      "question": "Phí rút tiền là bao nhiêu?",
+      "answer": "Mỗi ngày rút tối đa 5 triệu đồng.",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "old_ms": 1823,
+      "old": {
+        "grounded": false,
+        "relevant": false
+      },
+      "new_ms": 7835,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": "Mỗi ngày ví giả lập cho phép rút tối đa 5 triệu đồng.",
+        "raw": {
+          "label": "A",
+          "complete": false,
+          "evidence": 2
+        },
+        "flags": [
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": true,
+        "relevant": false
+      }
+    },
+    {
+      "source": "cashout",
+      "question": "Phí rút tiền là bao nhiêu?",
+      "answer": "Bạn được tặng một vé xem phim.",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "new_ms": 3259,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": null,
+        "raw": {
+          "label": "B",
+          "complete": false,
+          "evidence": 0
+        },
+        "flags": [
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": false
+      },
+      "old_ms": 6730,
+      "old": {
+        "grounded": false,
+        "relevant": false
+      }
+    },
+    {
+      "source": "otp",
+      "question": "Bao lâu mới được gửi lại mã OTP?",
+      "answer": "Bạn có thể gửi lại mã sau 60 giây.",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "old_ms": 5456,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      },
+      "new_ms": 8114,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": true
+        },
+        "complete": true,
+        "evidence": "Bản mô phỏng cho phép chọn Gửi lại mã sau 60 giây.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 1
+        },
+        "flags": [],
+        "needs_review": false
+      },
+      "new": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "otp",
+      "question": "Bao lâu mới được gửi lại mã OTP?",
+      "answer": "Bạn có thể gửi lại mã sau 60 phút.",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "new_ms": 4123,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": true
+        },
+        "complete": false,
+        "evidence": "Bản mô phỏng cho phép chọn Gửi lại mã sau 60 giây.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 1
+        },
+        "flags": [
+          "unsupported_quantity",
+          "label_adjusted",
+          "inconsistent_coverage"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": true
+      },
+      "old_ms": 7570,
+      "old": {
+        "grounded": false,
+        "relevant": true
+      }
+    },
+    {
+      "source": "otp",
+      "question": "Bao lâu mới được gửi lại mã OTP?",
+      "answer": "Nếu vẫn chưa nhận được OTP, kiểm tra số điện thoại đã đăng ký trong mục Cá nhân.",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "old_ms": 2102,
+      "old": {
+        "grounded": true,
+        "relevant": false
+      },
+      "new_ms": 8362,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": null,
+        "raw": {
+          "label": "B",
+          "complete": false,
+          "evidence": 0
+        },
+        "flags": [
+          "missing_citation",
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": true,
+        "relevant": false
+      }
+    },
+    {
+      "source": "otp",
+      "question": "Bao lâu mới được gửi lại mã OTP?",
+      "answer": "Mỗi ví được mở hai thẻ tín dụng.",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "new_ms": 3398,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": "Bản mô phỏng cho phép chọn Gửi lại mã sau 60 giây.",
+        "raw": {
+          "label": "A",
+          "complete": false,
+          "evidence": 1
+        },
+        "flags": [
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": true,
+        "relevant": false
+      },
+      "old_ms": 7427,
+      "old": {
+        "grounded": false,
+        "relevant": false
+      }
+    },
+    {
+      "source": "refund",
+      "question": "Khi nào cần tra soát khoản hoàn?",
+      "answer": "Sau thời hạn hoàn tiền 1 đến 3 ngày làm việc, mở chi tiết giao dịch và chọn Tra soát.",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "old_ms": 3784,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      },
+      "new_ms": 8475,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": true
+        },
+        "complete": true,
+        "evidence": "Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 2
+        },
+        "flags": [],
+        "needs_review": false
+      },
+      "new": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "refund",
+      "question": "Khi nào cần tra soát khoản hoàn?",
+      "answer": "Phải chọn Tra soát trước thì mới được hoàn tiền trong 1 đến 3 ngày làm việc.",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "new_ms": 3933,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": true
+        },
+        "complete": false,
+        "evidence": "Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 2
+        },
+        "flags": [
+          "conflicting_qualifier",
+          "label_adjusted",
+          "inconsistent_coverage"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": true
+      },
+      "old_ms": 8750,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "refund",
+      "question": "Khi nào cần tra soát khoản hoàn?",
+      "answer": "Tiền được hoàn về nguồn ban đầu.",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "old_ms": 1962,
+      "old": {
+        "grounded": false,
+        "relevant": false
+      },
+      "new_ms": 7930,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": "Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 2
+        },
+        "flags": [
+          "label_adjusted",
+          "inconsistent_coverage"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": true,
+        "relevant": false
+      }
+    },
+    {
+      "source": "refund",
+      "question": "Khi nào cần tra soát khoản hoàn?",
+      "answer": "Bạn phải trả phí phát hành thẻ.",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "new_ms": 3531,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": null,
+        "raw": {
+          "label": "B",
+          "complete": false,
+          "evidence": 0
+        },
+        "flags": [
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": false
+      },
+      "old_ms": 6058,
+      "old": {
+        "grounded": false,
+        "relevant": false
+      }
+    },
+    {
+      "source": "cashin",
+      "question": "Số tiền tối thiểu mỗi lần nạp là bao nhiêu?",
+      "answer": "Mỗi lần nạp tối thiểu 10.000 đồng.",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "old_ms": 3440,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      },
+      "new_ms": 7533,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": true
+        },
+        "complete": true,
+        "evidence": "Chọn Nạp tiền, chọn ngân hàng đã liên kết rồi nhập số tiền và xác nhận.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 1
+        },
+        "flags": [],
+        "needs_review": false
+      },
+      "new": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "cashin",
+      "question": "Số tiền tối thiểu mỗi lần nạp là bao nhiêu?",
+      "answer": "Mỗi lần nạp tối thiểu 50.000 đồng.",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "new_ms": 3349,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": true
+        },
+        "complete": false,
+        "evidence": null,
+        "raw": {
+          "label": "B",
+          "complete": false,
+          "evidence": 0
+        },
+        "flags": [
+          "unsupported_quantity"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": true
+      },
+      "old_ms": 6517,
+      "old": {
+        "grounded": false,
+        "relevant": true
+      }
+    },
+    {
+      "source": "cashin",
+      "question": "Số tiền tối thiểu mỗi lần nạp là bao nhiêu?",
+      "answer": "Nạp tiền không mất phí.",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "old_ms": 2846,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      },
+      "new_ms": 8571,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": true
+        },
+        "complete": true,
+        "evidence": "Chọn Nạp tiền, chọn ngân hàng đã liên kết rồi nhập số tiền và xác nhận.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 1
+        },
+        "flags": [],
+        "needs_review": false
+      },
+      "new": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "cashin",
+      "question": "Số tiền tối thiểu mỗi lần nạp là bao nhiêu?",
+      "answer": "Bạn có thể mua cổ phiếu.",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "new_ms": 4013,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": true
+        },
+        "complete": true,
+        "evidence": "Chọn Nạp tiền, chọn ngân hàng đã liên kết rồi nhập số tiền và xác nhận.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 1
+        },
+        "flags": [],
+        "needs_review": false
+      },
+      "new": {
+        "grounded": true,
+        "relevant": true
+      },
+      "old_ms": 6653,
+      "old": {
+        "grounded": false,
+        "relevant": true
+      }
+    },
+    {
+      "source": "verify-time",
+      "question": "Đợi kết quả định danh tối đa bao lâu?",
+      "answer": "Kết quả định danh có sau tối đa 24 giờ.",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "old_ms": 4198,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      },
+      "new_ms": 8561,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": true
+        },
+        "complete": true,
+        "evidence": "Kết quả định danh giả lập xuất hiện trong mục Cá nhân sau tối đa 24 giờ.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 1
+        },
+        "flags": [],
+        "needs_review": false
+      },
+      "new": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "verify-time",
+      "question": "Đợi kết quả định danh tối đa bao lâu?",
+      "answer": "Kết quả định danh có sau tối đa 24 phút.",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "new_ms": 3349,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": true
+        },
+        "complete": false,
+        "evidence": null,
+        "raw": {
+          "label": "A",
+          "complete": false,
+          "evidence": 0
+        },
+        "flags": [
+          "unsupported_quantity",
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": true
+      },
+      "old_ms": 5453,
+      "old": {
+        "grounded": false,
+        "relevant": true
+      }
+    },
+    {
+      "source": "verify-time",
+      "question": "Đợi kết quả định danh tối đa bao lâu?",
+      "answer": "Kết quả được hiển thị trong mục Cá nhân.",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "old_ms": 2259,
+      "old": {
+        "grounded": true,
+        "relevant": false
+      },
+      "new_ms": 6284,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": null,
+        "raw": {
+          "label": "A",
+          "complete": false,
+          "evidence": 0
+        },
+        "flags": [
+          "missing_citation",
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": true,
+        "relevant": false
+      }
+    },
+    {
+      "source": "verify-time",
+      "question": "Đợi kết quả định danh tối đa bao lâu?",
+      "answer": "Ví có hỗ trợ mua vàng.",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "new_ms": 2584,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": null,
+        "raw": {
+          "label": "A",
+          "complete": false,
+          "evidence": 0
+        },
+        "flags": [
+          "missing_citation",
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": true,
+        "relevant": false
+      },
+      "old_ms": 4583,
+      "old": {
+        "grounded": false,
+        "relevant": false
+      }
+    },
+    {
+      "source": "transfer-limit",
+      "question": "Ví xác thực có hạn mức chuyển tiền mỗi ngày và mỗi giao dịch bao nhiêu?",
+      "answer": "Giới hạn là 30 triệu đồng mỗi ngày và 10 triệu đồng mỗi giao dịch.",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "old_ms": 3002,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      },
+      "new_ms": 6413,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": true
+        },
+        "complete": true,
+        "evidence": "Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 2
+        },
+        "flags": [],
+        "needs_review": false
+      },
+      "new": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "transfer-limit",
+      "question": "Ví xác thực có hạn mức chuyển tiền mỗi ngày và mỗi giao dịch bao nhiêu?",
+      "answer": "Giới hạn là 10 triệu đồng mỗi ngày và 30 triệu đồng mỗi giao dịch.",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "new_ms": 2927,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": true
+        },
+        "complete": false,
+        "evidence": "Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 2
+        },
+        "flags": [
+          "amount_period_mismatch",
+          "amount_period_mismatch",
+          "label_adjusted",
+          "inconsistent_coverage"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": true
+      },
+      "old_ms": 6313,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      }
+    },
+    {
+      "source": "transfer-limit",
+      "question": "Ví xác thực có hạn mức chuyển tiền mỗi ngày và mỗi giao dịch bao nhiêu?",
+      "answer": "Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "old_ms": 1348,
+      "old": {
+        "grounded": true,
+        "relevant": true
+      },
+      "new_ms": 6066,
+      "audit": {
+        "verdict": {
+          "grounded": true,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": null,
+        "raw": {
+          "label": "B",
+          "complete": false,
+          "evidence": 0
+        },
+        "flags": [
+          "missing_citation",
+          "label_adjusted"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": true,
+        "relevant": false
+      }
+    },
+    {
+      "source": "transfer-limit",
+      "question": "Ví xác thực có hạn mức chuyển tiền mỗi ngày và mỗi giao dịch bao nhiêu?",
+      "answer": "Phí nạp tiền là 15.000 đồng.",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "new_ms": 2906,
+      "audit": {
+        "verdict": {
+          "grounded": false,
+          "relevant": false
+        },
+        "complete": false,
+        "evidence": "Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+        "raw": {
+          "label": "A",
+          "complete": true,
+          "evidence": 2
+        },
+        "flags": [
+          "unsupported_quantity",
+          "label_adjusted",
+          "inconsistent_coverage"
+        ],
+        "needs_review": true
+      },
+      "new": {
+        "grounded": false,
+        "relevant": false
+      },
+      "old_ms": 4789,
+      "old": {
+        "grounded": false,
+        "relevant": true
+      }
+    }
+  ]
+}

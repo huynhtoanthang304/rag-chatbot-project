@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+.env
+.models/
+data/processed/
+*.sqlite*
+
+.archive/
+
+.venv-eval/
+
+# Personal documents
+docs/CV.md
+docs/HUONG_DAN_PHONG_VAN.md

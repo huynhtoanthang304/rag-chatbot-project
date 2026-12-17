@@ -1,0 +1,124 @@
+{
+  "corpus": "all",
+  "chunks": 79,
+  "supported": 133,
+  "unsupported": 17,
+  "retrieval": {
+    "bm25": {
+      "recall@1": 0.8872,
+      "recall@5": 1.0,
+      "mrr@10": 0.9373
+    }
+  },
+  "mode": "bm25",
+  "correct_after_filter": 117,
+  "correct_rejections": 12,
+  "retrieval_p95_ms": 1.55,
+  "errors": [
+    {
+      "query": "han muc chuyen khoan trong ngay",
+      "expected": "transfer-limit",
+      "predicted": "transfer#limits"
+    },
+    {
+      "query": "lam sao nap tien tu ngan hang",
+      "expected": "cashin",
+      "predicted": "funding#split"
+    },
+    {
+      "query": "cach quet ma khi di mua hang",
+      "expected": "qr",
+      "predicted": "qr-fail"
+    },
+    {
+      "query": "cach lien ket the",
+      "expected": "link",
+      "predicted": "bank-count"
+    },
+    {
+      "query": "Có thể đặt nhắc hạn hóa đơn hàng tháng không?",
+      "expected": "reminder",
+      "predicted": "bills#remind"
+    },
+    {
+      "query": "Chuyển liên ngân hàng từ lượt thứ sáu mất phí gì?",
+      "expected": "transfer#tiers",
+      "predicted": "transfer#example"
+    },
+    {
+      "query": "Phản hồi đầu tiên khi tra soát mất mấy ngày làm việc?",
+      "expected": "trace#time",
+      "predicted": "dispute"
+    },
+    {
+      "query": "muon thay biet danh trong ho so ca nhan",
+      "expected": "rename",
+      "predicted": "verify#profile"
+    },
+    {
+      "query": "Đang liên kết ba tài khoản mà muốn thêm cái thứ tư phải làm sao?",
+      "expected": "bank-count",
+      "predicted": "link"
+    },
+    {
+      "query": "Gửi tiền từ ví này sang ví FinMate khác có tính phí không?",
+      "expected": "transfer-fee",
+      "predicted": "transfer#scope"
+    },
+    {
+      "query": "Chuyển được nửa tiếng mà bên nhận chưa thấy tiền, yêu cầu tra soát ở đâu?",
+      "expected": "transfer-pending",
+      "predicted": "trace#states"
+    },
+    {
+      "query": "Thuê bao trả trước có nạp được 200 nghìn một lần không?",
+      "expected": "mobile",
+      "predicted": "mobile#amount"
+    },
+    {
+      "query": "Lệnh nạp di động thành công, sau bao nhiêu phút được yêu cầu hỗ trợ?",
+      "expected": "mobile-delay",
+      "predicted": "-"
+    },
+    {
+      "query": "Hai ngày phản hồi có đồng nghĩa mình sẽ được hoàn tiền trong hai ngày không?",
+      "expected": "trace#time",
+      "predicted": "refund#distinguish"
+    },
+    {
+      "query": "Mã TS khác mã FM chỗ nào?",
+      "expected": "trace#duplicate",
+      "predicted": "qr#double"
+    },
+    {
+      "query": "Hủy liên kết nguồn ban đầu rồi thì tra khoản hoàn ở đâu?",
+      "expected": "refund#destination",
+      "predicted": "bank#unlink"
+    },
+    {
+      "query": "Mở thẻ ghi nợ quốc tế thế nào?",
+      "expected": "-",
+      "predicted": "bills#pending"
+    },
+    {
+      "query": "cho xin du bao gia bitcoin tuan sau",
+      "expected": "-",
+      "predicted": "refund#calendar"
+    },
+    {
+      "query": "Viết một đoạn Python tính giai thừa",
+      "expected": "-",
+      "predicted": "transfer#scope"
+    },
+    {
+      "query": "Hạn mức vay tín chấp cho sinh viên là bao nhiêu?",
+      "expected": "-",
+      "predicted": "transfer-limit"
+    },
+    {
+      "query": "Cửa hàng gần tôi có bán thẻ game không?",
+      "expected": "-",
+      "predicted": "qr"
+    }
+  ]
+}

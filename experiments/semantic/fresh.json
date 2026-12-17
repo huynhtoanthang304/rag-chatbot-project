@@ -1,0 +1,409 @@
+[
+  {
+    "doc": "+",
+    "question": "Tôi quên mật khẩu đăng nhập FinMate, cần làm gì để khôi phục?",
+    "baseline": [
+      "reset"
+    ],
+    "retrieved": [
+      "reset"
+    ],
+    "checks": [
+      {
+        "doc": "reset",
+        "score": 3.00902,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 93.8
+  },
+  {
+    "doc": "+",
+    "question": "Có mấy vị trí để liên kết tài khoản ngân hàng với ví?",
+    "baseline": [
+      "bank#slots"
+    ],
+    "retrieved": [
+      "bank#slots"
+    ],
+    "checks": [
+      {
+        "doc": "bank#slots",
+        "score": 3.79686,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 197.6
+  },
+  {
+    "doc": "+",
+    "question": "Chuyển khoản liên ngân hàng lần thứ bảy trong tháng có mất phí không?",
+    "baseline": [
+      "transfer-fee"
+    ],
+    "retrieved": [
+      "transfer-fee"
+    ],
+    "checks": [
+      {
+        "doc": "transfer-fee",
+        "score": 1.36648,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 77.88
+  },
+  {
+    "doc": "+",
+    "question": "Đóng tiền nước bằng mã danh bộ như thế nào?",
+    "baseline": [
+      "water"
+    ],
+    "retrieved": [
+      "water"
+    ],
+    "checks": [
+      {
+        "doc": "water",
+        "score": 0.11703,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 80.72
+  },
+  {
+    "doc": "+",
+    "question": "Quét mã QR nhưng camera không nhận diện được thì xử lý thế nào?",
+    "baseline": [
+      "qr-fail"
+    ],
+    "retrieved": [
+      "qr-fail"
+    ],
+    "checks": [
+      {
+        "doc": "qr-fail",
+        "score": 4.22345,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 81.91
+  },
+  {
+    "doc": "+",
+    "question": "sau bao lau thi gui lai ma otp duoc",
+    "baseline": [
+      "otp"
+    ],
+    "retrieved": [
+      "otp"
+    ],
+    "checks": [
+      {
+        "doc": "otp",
+        "score": 0.53028,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 73.9
+  },
+  {
+    "doc": "+",
+    "question": "Muốn chuyển tiền vào ví khác bằng số điện thoại phải xác nhận gì?",
+    "baseline": [
+      "transfer-wallet"
+    ],
+    "retrieved": [
+      "transfer-wallet"
+    ],
+    "checks": [
+      {
+        "doc": "transfer-wallet",
+        "score": 2.77905,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 70.99
+  },
+  {
+    "doc": "+",
+    "question": "Khi rút về ngân hàng thì có phải dùng tài khoản trùng tên không?",
+    "baseline": [
+      "cashout"
+    ],
+    "retrieved": [
+      "cashout"
+    ],
+    "checks": [
+      {
+        "doc": "cashout",
+        "score": 0.59012,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 80.38
+  },
+  {
+    "doc": "+",
+    "question": "Mã QR động đã trả tiền có còn hiệu lực để dùng lần nữa không?",
+    "baseline": [
+      "qr#dynamic"
+    ],
+    "retrieved": [
+      "qr#dynamic"
+    ],
+    "checks": [
+      {
+        "doc": "qr#dynamic",
+        "score": -0.32533,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 143.6
+  },
+  {
+    "doc": "+",
+    "question": "Tôi đổi nguồn mặc định sau lúc đã xác nhận thanh toán thì lệnh cũ lấy tiền từ đâu?",
+    "baseline": [
+      "bank#default"
+    ],
+    "retrieved": [
+      "bank#default"
+    ],
+    "checks": [
+      {
+        "doc": "bank#default",
+        "score": 7.55301,
+        "novel": [
+          "lay"
+        ],
+        "verified": true,
+        "accepted": true,
+        "evidence": 4,
+        "reason": "supported"
+      }
+    ],
+    "ms": 5201.69
+  },
+  {
+    "doc": "-",
+    "question": "Thanh toán tiền điện bằng ví có được tặng phiếu mua sắm không?",
+    "baseline": [
+      "electric"
+    ],
+    "retrieved": [],
+    "checks": [
+      {
+        "doc": "electric",
+        "score": -4.80521,
+        "novel": [
+          "phieu",
+          "sam",
+          "tang"
+        ],
+        "verified": true,
+        "accepted": false,
+        "evidence": 0,
+        "reason": "insufficient"
+      }
+    ],
+    "ms": 2424.18
+  },
+  {
+    "doc": "-",
+    "question": "Tôi muốn rút tiền bằng mã QR tại cây ATM, các bước ra sao?",
+    "baseline": [
+      "qr"
+    ],
+    "retrieved": [
+      "qr"
+    ],
+    "checks": [
+      {
+        "doc": "qr",
+        "score": 0.95478,
+        "novel": [
+          "atm",
+          "cay"
+        ],
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "ms": 2477.2
+  },
+  {
+    "doc": "-",
+    "question": "Làm sao đổi số điện thoại đăng ký ví sang số nước ngoài?",
+    "baseline": [],
+    "retrieved": [],
+    "checks": [],
+    "ms": 3.28
+  },
+  {
+    "doc": "-",
+    "question": "Tôi muốn dùng số dư để mua bảo lãnh ngân hàng",
+    "baseline": [
+      "link"
+    ],
+    "retrieved": [
+      "link"
+    ],
+    "checks": [
+      {
+        "doc": "link",
+        "score": -6.08594,
+        "novel": [
+          "lanh"
+        ],
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "ms": 2461.6
+  },
+  {
+    "doc": "-",
+    "question": "Phí chuyển tiền đến ví khác bằng ngoại tệ được quy đổi thế nào?",
+    "baseline": [],
+    "retrieved": [],
+    "checks": [],
+    "ms": 1.65
+  },
+  {
+    "doc": "-",
+    "question": "Thanh toán hóa đơn internet có xuất hóa đơn VAT cho công ty được không?",
+    "baseline": [
+      "internet"
+    ],
+    "retrieved": [
+      "internet"
+    ],
+    "checks": [
+      {
+        "doc": "internet",
+        "score": -2.32867,
+        "novel": [
+          "ty",
+          "vat"
+        ],
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "ms": 2661.69
+  },
+  {
+    "doc": "-",
+    "question": "Có thể dùng hai ví FinMate trên cùng một điện thoại không?",
+    "baseline": [
+      "lock"
+    ],
+    "retrieved": [
+      "lock"
+    ],
+    "checks": [
+      {
+        "doc": "lock",
+        "score": -0.12659,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 136.92
+  },
+  {
+    "doc": "-",
+    "question": "Làm sao lấy mã OTP qua ứng dụng nhắn tin thay cho SMS?",
+    "baseline": [
+      "otp"
+    ],
+    "retrieved": [
+      "otp"
+    ],
+    "checks": [
+      {
+        "doc": "otp",
+        "score": -3.83155,
+        "novel": [
+          "lay"
+        ],
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "ms": 2478.71
+  },
+  {
+    "doc": "-",
+    "question": "Có thể dùng tài khoản ngân hàng của công ty để trả lương hàng loạt không?",
+    "baseline": [
+      "bank-count"
+    ],
+    "retrieved": [
+      "bank-count"
+    ],
+    "checks": [
+      {
+        "doc": "bank-count",
+        "score": -5.16443,
+        "novel": [
+          "loat",
+          "ty"
+        ],
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "ms": 2955.0
+  },
+  {
+    "doc": "-",
+    "question": "Gửi tiền theo lịch tự động vào ngày đầu tháng có mất phí chuyển tiền không?",
+    "baseline": [
+      "transfer-fee"
+    ],
+    "retrieved": [
+      "transfer-fee"
+    ],
+    "checks": [
+      {
+        "doc": "transfer-fee",
+        "score": -3.17193,
+        "novel": [],
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "ms": 105.44
+  }
+]

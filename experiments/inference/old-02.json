@@ -1,0 +1,160 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 53.601,
+    "p50_ms": 3949.7585,
+    "p95_ms": 13974.509,
+    "qps": 0.187,
+    "cache": {
+      "disabled": 10
+    },
+    "direct": 0,
+    "fallback": 0,
+    "cpu_s": 246.828,
+    "peak_gib": 1.678,
+    "generation": 9,
+    "verification": 3,
+    "prompt_tokens": 3178,
+    "output_tokens": 122
+  },
+  "rows": [
+    {
+      "uid": "test-21",
+      "ms": 13974.509,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "funding#matrix"
+      ],
+      "answer": "Thao tác: Rút về tài khoản cùng tên · Hạn mức mỗi ngày: 5.000.000 đồng · Phí mỗi lần thành công: 1.000 đồng\nSố tiền nạp tối thiểu mỗi lệnh là 10.000 đồng.\nHạn mức ngày áp dụng trên toàn ví, cộng các tài khoản liên kết và đặt lại lúc 0 giờ theo giờ Việt Nam.\nPhí rút trừ từ ví ngoài khoản gốc chuyển về ngân hàng.",
+      "signature": "2e46336b6f2b05ce26d2a8ad34648c054f7da84436f82ffe764328a59a55d564",
+      "ok": true
+    },
+    {
+      "uid": "test-22",
+      "ms": 4985.45,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "funding#matrix"
+      ],
+      "answer": "Thao tác: Nạp từ ngân hàng liên kết · Hạn mức mỗi ngày: 20.000.000 đồng · Phí mỗi lần thành công: Miễn phí\nThao tác: Rút về tài khoản cùng tên · Hạn mức mỗi ngày: 5.000.000 đồng · Phí mỗi lần thành công: 1.000 đồng\nSố tiền nạp tối thiểu mỗi lệnh là 10.000 đồng. Hạn mức ngày áp dụng trên toàn ví, cộng các tài khoản liên kết và đặt lại lúc 0 giờ theo giờ Việt Nam. Phí rút trừ từ ví ngoài khoản gốc chuyển về ngân hàng.",
+      "signature": "4f194d616df731264fcaadde62e8a17fdf80c444c247a310d3f25be3ee2ae07a",
+      "ok": true
+    },
+    {
+      "uid": "test-23",
+      "ms": 207.417,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": false
+    },
+    {
+      "uid": "test-24",
+      "ms": 5490.96,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "profile#otp"
+      ],
+      "answer": "Lưu ý: Chatbot không nhận hoặc xác minh mã đăng nhập.\nHội thoại chỉ giải thích các trạng thái trên giao diện giả lập.",
+      "signature": "9af18dcad05fe73b9776fdae1414f68fc0fb9e4c82716c9799362d2af68457e2",
+      "ok": true
+    },
+    {
+      "uid": "test-25",
+      "ms": 2914.067,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "profile#channels"
+      ],
+      "answer": "Thông báo và lịch sử giao dịch là hai chế độ xem riêng. Khi tắt thông báo biến động số dư, các lần thanh toán sau đó vẫn xuất hiện trong Lịch sử. Bật thông báo trở lại không gửi bù toàn bộ thông báo trong khoảng đã tắt.\nVí dụ, nếu tắt thông báo lúc 08:00, thanh toán lúc 09:00 và bật lại lúc 10:00, giao dịch lúc 09:00 vẫn có thể được tìm bằng mã tham chiếu. Việc bật lại chỉ ảnh hưởng đến thông báo phát sinh sau 10:00.",
+      "signature": "26c0a3cfbd68da90bd1237550d425ec9da7734eed4d920ec0b376aa4f1f38329",
+      "ok": true
+    },
+    {
+      "uid": "test-26",
+      "ms": 1597.431,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "alerts"
+      ],
+      "answer": "Vào Cài đặt, chọn Thông báo rồi bật hoặc tắt Biến động số dư. Thay đổi áp dụng từ giao dịch tiếp theo.",
+      "signature": "af3c37ed8d652e49bf4aab49518ace0b65ec7384ce1a0da335bb812e57324de4",
+      "ok": false
+    },
+    {
+      "uid": "test-27",
+      "ms": 1798.521,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "lock"
+      ],
+      "answer": "Trên trang hỗ trợ giả lập FinMate, chọn Khóa ví khẩn cấp rồi xác minh chủ tài khoản. Sau khi khóa, ví tạm dừng các giao dịch đi.",
+      "signature": "9482d860f5db50634b20400e1d4464b7184a897b06a8e1bdc9aa670b7fc4c4f1",
+      "ok": false
+    },
+    {
+      "uid": "test-28",
+      "ms": 2756.597,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "profile#freeze"
+      ],
+      "answer": "Khóa ví khẩn cấp trong tình huống mất máy nhằm tạm dừng giao dịch đi.\nThao tác này không xóa lịch sử và không thay thế yêu cầu đóng tài khoản.\nKhi cần xem lại một giao dịch cũ trong thời gian khóa, sử dụng kênh hỗ trợ giả lập cùng mã hồ sơ.",
+      "signature": "37cd1a92bafda4002437184357d5b11e7e36c4aea0ff4ee820d58eea9148eca9",
+      "ok": true
+    },
+    {
+      "uid": "test-29",
+      "ms": 10081.959,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "trace#evidence"
+      ],
+      "answer": "Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có.\nĐể đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo.\nHai lệnh cùng số tiền trong một phút vẫn có hai mã giao dịch khác nhau.\nMở Lịch sử ở ví gửi, chọn ngày và lọc Chuyển tiền.\nMở đúng dòng có mã tham chiếu trùng với biên nhận.\nĐối chiếu Kênh nhận, thời gian ghi nhận và bốn số cuối tài khoản mẫu.",
+      "signature": "504fc26eb37e32591703af753b8e5d07ba6d8123d20ced22f5109fcb15dcc3fd",
+      "ok": true
+    },
+    {
+      "uid": "test-30",
+      "ms": 9790.934,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "trace#evidence"
+      ],
+      "answer": "Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có.\nĐể đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo.\nHai lệnh cùng số tiền trong một phút vẫn có hai mã giao dịch khác nhau.\nĐối chiếu Kênh nhận, thời gian ghi nhận và bốn số cuối tài khoản mẫu.",
+      "signature": "345ec21b3c64b126d596c49d4e69832611a0b03fe980321f5a9a8bca95e175da",
+      "ok": true
+    }
+  ]
+}

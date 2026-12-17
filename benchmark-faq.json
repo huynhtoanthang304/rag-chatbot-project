@@ -1,0 +1,29 @@
+{
+  "corpus": "faq",
+  "chunks": 36,
+  "supported": 54,
+  "unsupported": 12,
+  "retrieval": {
+    "bm25": {
+      "recall@1": 0.963,
+      "recall@5": 1.0,
+      "mrr@10": 0.9815
+    }
+  },
+  "mode": "bm25",
+  "correct_after_filter": 52,
+  "correct_rejections": 12,
+  "retrieval_p95_ms": 0.29,
+  "errors": [
+    {
+      "query": "cach quet ma khi di mua hang",
+      "expected": "qr",
+      "predicted": "qr-fail"
+    },
+    {
+      "query": "cach lien ket the",
+      "expected": "link",
+      "predicted": "bank-count"
+    }
+  ]
+}

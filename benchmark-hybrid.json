@@ -1,0 +1,179 @@
+{
+  "corpus": "all",
+  "chunks": 79,
+  "supported": 74,
+  "unsupported": 12,
+  "retrieval": {
+    "bm25": {
+      "recall@1": 0.9054,
+      "recall@5": 1.0,
+      "mrr@10": 0.9482
+    },
+    "dense": {
+      "recall@1": 0.6757,
+      "recall@5": 0.7703,
+      "mrr@10": 0.7223
+    },
+    "hybrid": {
+      "recall@1": 0.7703,
+      "recall@5": 0.9865,
+      "mrr@10": 0.8552
+    },
+    "rerank": {
+      "recall@1": 0.9054,
+      "recall@5": 1.0,
+      "mrr@10": 0.9437
+    },
+    "cross": {
+      "recall@1": 0.6351,
+      "recall@5": 0.9865,
+      "mrr@10": 0.7775
+    }
+  },
+  "mode": "cross",
+  "correct_after_filter": 47,
+  "correct_rejections": 11,
+  "retrieval_p95_ms": 379.07,
+  "errors": [
+    {
+      "query": "chuyen khoan mat phi ko",
+      "expected": "transfer-fee",
+      "predicted": "transfer#tiers"
+    },
+    {
+      "query": "Một ngày tôi chuyển được tối đa bao nhiêu tiền?",
+      "expected": "transfer-limit",
+      "predicted": "transfer#limits"
+    },
+    {
+      "query": "chuyen khoan bi treo phai lam sao",
+      "expected": "transfer-pending",
+      "predicted": "transfer-fee"
+    },
+    {
+      "query": "chuyen nham tai khoan roi",
+      "expected": "transfer-wrong",
+      "predicted": "close"
+    },
+    {
+      "query": "Nạp ví tối thiểu bao nhiêu?",
+      "expected": "cashin",
+      "predicted": "-"
+    },
+    {
+      "query": "rut ve tai khoan toi da bao nhieu",
+      "expected": "cashout",
+      "predicted": "funding#matrix"
+    },
+    {
+      "query": "Thanh toán báo lỗi bao lâu thì nhận lại tiền?",
+      "expected": "refund",
+      "predicted": "refund#distinguish"
+    },
+    {
+      "query": "thanh toan that bai bao gio hoan tien",
+      "expected": "refund",
+      "predicted": "refund#distinguish"
+    },
+    {
+      "query": "Làm sao tìm mã giao dịch cũ?",
+      "expected": "history",
+      "predicted": "trace#duplicate"
+    },
+    {
+      "query": "cach quet ma khi di mua hang",
+      "expected": "qr",
+      "predicted": "qr#dynamic"
+    },
+    {
+      "query": "Xác minh danh tính cần những giấy tờ nào?",
+      "expected": "verify",
+      "predicted": "verify#flow"
+    },
+    {
+      "query": "dinh danh vi bang cccd",
+      "expected": "verify",
+      "predicted": "verify-time"
+    },
+    {
+      "query": "cach lien ket the",
+      "expected": "link",
+      "predicted": "bank#unlink"
+    },
+    {
+      "query": "go the khoi vi",
+      "expected": "unlink",
+      "predicted": "profile#freeze"
+    },
+    {
+      "query": "Tôi mất máy muốn khóa tài khoản gấp",
+      "expected": "lock",
+      "predicted": "profile#freeze"
+    },
+    {
+      "query": "that lac dien thoai lam sao khoa vi",
+      "expected": "lock",
+      "predicted": "-"
+    },
+    {
+      "query": "Muốn hủy tài khoản vĩnh viễn cần điều kiện gì?",
+      "expected": "close",
+      "predicted": "funding#channels"
+    },
+    {
+      "query": "doi ten hien thi",
+      "expected": "rename",
+      "predicted": "-"
+    },
+    {
+      "query": "cach tat thong bao giao dich",
+      "expected": "alerts",
+      "predicted": "mobile#timeout"
+    },
+    {
+      "query": "Đổi ngân hàng mặc định ở chỗ nào?",
+      "expected": "bank-default",
+      "predicted": "refund#destination"
+    },
+    {
+      "query": "Gửi tiền cho bạn bè bằng số điện thoại",
+      "expected": "transfer-wallet",
+      "predicted": "mobile"
+    },
+    {
+      "query": "Tôi bị trừ tiền hai lần ở cùng một cửa hàng",
+      "expected": "qr-double",
+      "predicted": "qr#double"
+    },
+    {
+      "query": "Tôi muốn đóng tiền điện qua ví",
+      "expected": "electric",
+      "predicted": "transfer-wallet"
+    },
+    {
+      "query": "Có thể đặt nhắc hạn hóa đơn hàng tháng không?",
+      "expected": "reminder",
+      "predicted": "bills#remind"
+    },
+    {
+      "query": "Nạp thẻ rồi mà thuê bao chưa nhận được",
+      "expected": "mobile-delay",
+      "predicted": "mobile#timeout"
+    },
+    {
+      "query": "Đặt vé máy bay đi Hà Nội",
+      "expected": "-",
+      "predicted": "funding#matrix"
+    },
+    {
+      "query": "Chuyển liên ngân hàng từ lượt thứ sáu mất phí gì?",
+      "expected": "transfer#tiers",
+      "predicted": "transfer-fee"
+    },
+    {
+      "query": "Phản hồi đầu tiên khi tra soát mất mấy ngày làm việc?",
+      "expected": "trace#time",
+      "predicted": "dispute"
+    }
+  ]
+}

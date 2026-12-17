@@ -1,0 +1,50 @@
+bills#identity	2	Hệ thống lưu hóa đơn dựa trên bộ ba thông tin nào?
+bills#identity	3,4	Đổi tên gợi nhớ Nhà cũ sang Nhà mới thì mã hợp đồng có đổi theo không?
+bills#pending	2,3	Đã thanh toán thành công, thông tin khớp nhưng vẫn báo nợ thì chờ mấy phút mới kiểm tra đồng bộ?
+bills#pending	4,5	Có kỳ thu khác còn mở, có thể kết luận lần trả trước thất bại không?
+refund#partial	1,2	Đơn 250.000 đồng được hoàn 40.000 rồi 60.000 thì còn lại bao nhiêu?
+refund#partial	3,5	Cùng mã hoàn xuất hiện cả ở lịch sử lẫn thông báo, phải cộng các dòng hoàn thế nào?
+qr#double	1	nhan 2 thong bao cung ma fm thi co phai tra tien hai lan khong
+qr#double	2	Hai mã FM khác nhau cần đối chiếu những trường nào để biết có trùng thanh toán?
+qr#counter	1,2,3	Đơn 85 nghìn có một lần lỗi một lần thành công thì lần nào có biên nhận hoàn tất?
+qr#counter	4	Lần đầu lỗi còn lần sau thành công, tiền lần lỗi chưa về thì tra cứu theo mã nào?
+verify#profile	2,3	Thay tên hiển thị có cần định danh lại hay thay đổi hạn mức ví không?
+verify#profile	6	Cập nhật ảnh đại diện có thay luôn ảnh đối chiếu không?
+verify#flow	3	mình gửi ảnh căn cước thật vào khung chat để xác thực thử đc ko
+verify#flow	6	Chọn Gửi hồ sơ xong mình cần lưu gì trên màn hình xác nhận?
+bank#link	2,3	ten chu tai khoan viet hoa va du khoang trang thi doi chieu the nao
+bank#link	5,6	Liên kết báo không khớp chủ tài khoản, sửa biệt danh có giải quyết được không?
+bank#unlink	2,3	Gỡ tài khoản liên kết khi còn lệnh đang chờ thì cần kiểm tra gì trước?
+bank#unlink	5,6	Liên kết lại tài khoản vừa gỡ thì biên nhận cũ còn ghi tên nguồn ban đầu không?
+funding#channels	1,2	Thấy tài khoản trong Nguồn tiền nhưng sang màn hình rút lại không thấy, cần điều kiện nào?
+funding#channels	4,5	Rút ngay khoản mới nạp có lấy lại được hạn mức nạp đã dùng hôm nay không?
+funding#matrix	5	Phí rút được lấy riêng từ ví hay khấu trừ vào tiền gốc gửi về ngân hàng?
+funding#matrix	4	Hạn mức nạp rút áp dụng từng tài khoản hay trên toàn ví và đặt lại lúc nào?
+profile#otp	2	thoat ra roi mo lai man hinh xac minh thi dong ho gui lai ma co dem lai tu dau ko
+profile#otp	6	Chatbot có xác minh hộ mình mã đăng nhập vừa nhận không?
+profile#channels	3	Bật lại thông báo có gửi bù những giao dịch lúc mình tắt không?
+profile#channels	2	Tắt báo biến động số dư rồi trả tiền thì lịch sử có ghi lại không?
+profile#freeze	1,2	Khóa khẩn cấp khi mất máy có xóa lịch sử và đóng hẳn ví không?
+profile#freeze	3	Trong lúc ví bị khóa, cần xem giao dịch cũ qua kênh nào và dùng mã gì?
+trace#evidence	1,2	Ảnh chụp báo chuyển khoản thành công có đủ để đối chiếu bên kia đã được ghi có chưa?
+trace#evidence	6	khi doi chieu chuyen khoan phai xem may so cuoi tai khoan
+trace#states	5,6	Lệnh chuyển ghi nhận lúc 09:20 thì mấy giờ bắt đầu tra soát được?
+trace#states	4	Chuyển thất bại, số dư khôi phục rồi thì có phải gửi thêm yêu cầu không?
+trace#wrong	1	Đuôi tài khoản trên biên nhận khác với số mình muốn gửi, nên chọn mục báo lỗi nào?
+trace#wrong	3	Báo nhầm người xong hệ thống có tự thu hồi khoản đã chuyển không?
+mobile#number	2	Trong danh bạ một người có hai số, chọn tên thôi có đủ để nạp đúng số không?
+mobile#number	4,5	Sửa số trong danh bạ có làm thay đổi số thuê bao trên biên nhận đã nạp không?
+mobile#repeat	2,3	cung mot ma ma nha mang bao nap hai lan thi tinh may lan nap
+mobile#repeat	4,5	Không có mã đơn tại quầy thì hồ sơ đối chiếu hai lần nạp điện thoại dựa vào đâu?
+transfer#scope	4	Người nhận có ví nhưng tôi gửi vào số tài khoản ngân hàng thì áp biểu phí nào?
+transfer#scope	5,6	Muốn biết kênh chuyển tiền có thể dựa vào tên viết tắt ngân hàng hay phải xem dòng nào?
+-	-	Cho mình xin số dư thực tế của tài khoản này
+-	-	FinMate có tích điểm đổi dặm bay không?
+-	-	làm sao mở sổ tiết kiệm kỳ hạn 9 tháng trên ví
+-	-	Tôi gọi xe bị hủy cuốc, mã giảm giá đặt xe có được cấp lại không?
+-	-	ví có hỗ trợ mua vé tàu tuyến Huế không
+-	-	Làm sao nộp thuế thu nhập cá nhân qua ví?
+-	-	Hôm nay một euro đổi được bao nhiêu đồng?
+-	-	Đăng ký trả góp điện thoại cần chứng minh thu nhập thế nào?
+-	-	FinMate có API tạo đường dẫn thanh toán cho website bán hàng không?
+-	-	Mình có thể mua chứng chỉ quỹ trên ứng dụng này chứ?

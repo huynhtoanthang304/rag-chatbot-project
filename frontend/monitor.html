@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giám sát · RAG Chatbot</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173a32;background:#f4f6f1;font:14px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+nav,main{width:min(1190px,94%);margin:auto}header,.panel,dialog{background:white;border:1px solid #e0e7de}nav,.line,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px}nav,.line{justify-content:space-between}nav{height:66px}a{color:#235b49;text-decoration:none;font-weight:600}
+.logo{display:flex;align-items:center;gap:10px;font-size:19px;letter-spacing:-.5px}.logo b{background:#184737;color:#dcffa0;padding:4px 10px;border-radius:10px}
+main{padding:27px 0 50px}h1,h2,p{margin:0}h1{font-size:28px;letter-spacing:-1px}h2{font-size:17px}
+small,.muted,label{color:#546d62;font-size:13px}button,select,input,textarea{font:inherit;border:1px solid #cad9ce;border-radius:9px;padding:8px 12px;color:inherit;background:white;max-width:100%}
+button,select{cursor:pointer}button:hover,tbody tr:hover{background:#ecf6e8}button.primary{background:#194c3d;color:white;border-color:#194c3d}button.primary:hover{background:#2d6a54}
+.panel{padding:19px;border-radius:16px;min-width:0}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}
+.kpi strong{display:block;font-size:27px;letter-spacing:-.7px;margin:5px 0}.grid .kpi:first-child{background:#164838;color:white}.kpi:first-child small{color:#d7e9cd}
+.pair{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;margin-bottom:16px}.chart{height:157px;display:flex;align-items:flex-end;gap:2px;margin:19px 0 8px;border-bottom:1px solid #cfdbcc;background:repeating-linear-gradient(to top,#edf2ee 0 1px,transparent 1px 25%)}
+.chart button{display:block;max-width:24px;padding:0;flex:1;border:none;background:#398268;border-radius:3px 3px 0 0;min-height:3px}.chart button.slow{background:#d67d29}.chart button:hover{background:#173c31}
+.track{height:7px;background:#edf2ec;border-radius:10px;margin:5px 0 9px;overflow:hidden}.bar{height:100%;background:#548d6d;border-radius:10px}
+.tablewrap{overflow:auto;max-height:490px}table{width:100%;text-align:left;border-collapse:collapse;white-space:nowrap;margin-top:14px}td,th{padding:11px 10px;border-bottom:1px solid #edf0ed}th{color:#547065;background:#f7faf5;position:sticky;top:0;font-size:12px}td button{padding:3px 7px;font-family:monospace}td:last-child{font-weight:600}.warn{color:#a34c19}
+dialog{width:min(650px,95%);border-radius:20px;padding:22px;color:inherit}dialog::backdrop{background:#122e275c}dialog p{margin:10px 0;overflow-wrap:anywhere;white-space:pre-wrap}dialog textarea{width:100%;margin:12px 0}#status{margin-top:8px}#auth{margin-top:14px}.empty{color:#62796c;margin:auto;padding:22px 0}#detail{margin:16px 0}#detail small{overflow-wrap:anywhere}#ops{margin-top:14px}
+@media(max-width:820px){.grid{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr}.panel{padding:13px}.kpi strong{font-size:21px}h1{font-size:23px}.controls{gap:6px}button,select{padding:7px}}
+</style>
+</head>
+<body>
+<header><nav><a class="logo" href="/"><b>R</b> RAG Chatbot</a><a href="/">← Trở về trò chuyện</a></nav></header>
+<main>
+<div class="line"><h1>Giám sát suy luận</h1><div class="controls">
+<select id="source" aria-label="Nguồn dữ liệu"><option value="live">Lượt hỏi thực tế</option><option value="old">Benchmark · Trước tối ưu</option><option value="new">Benchmark · Sau tối ưu</option></select>
+<select id="limit" aria-label="Số yêu cầu"><option value="50">50 lượt gần nhất</option><option selected value="200">200 lượt gần nhất</option><option value="1000">1.000 lượt gần nhất</option></select>
+<label><input id="auto" type="checkbox" checked> Tự cập nhật 15 giây</label><button id="reload" class="primary">Làm mới</button></div></div>
+<p class="muted" id="status" role="status">Đang tải dữ liệu…</p>
+<form id="auth" hidden><input id="key" type="password" placeholder="Khóa quản trị" aria-label="Khóa quản trị"><button>Truy cập</button></form>
+<div id="cards" class="grid"></div>
+<div class="pair">
+<section class="panel"><div class="line"><h2>Độ trễ theo lượt hỏi</h2><small id="peak"></small></div>
+<div class="chart" id="chart"></div><div class="line"><small>Cũ → mới · Chọn cột để xem chi tiết</small><small class="warn">Cam ≥ P95</small></div><p id="ops" class="muted"></p></section>
+<section class="panel"><div class="line"><h2>Thời gian từng bước</h2><small>P95 · khi có chạy</small></div><div id="stages"></div></section>
+</div>
+<section class="panel"><div class="line"><h2>Nhật ký yêu cầu</h2><div class="controls">
+<select id="filter" aria-label="Lọc nhật ký"><option value="all">Tất cả</option><option value="slow">Chạm P95</option><option value="review">Chờ duyệt</option><option value="down">Chưa đúng</option><option value="fail">Lỗi và dự phòng</option><option value="abstain">Từ chối</option></select>
+<input id="find" placeholder="Mã lượt hỏi hoặc ID nguồn" aria-label="Tìm theo mã"></div></div>
+<div class="tablewrap"><table><thead><tr><th>Thời gian</th><th>Mã lượt hỏi</th><th>Kết quả</th><th>Nguồn</th><th>Cache</th><th>Token vào / ra</th><th>Phản hồi</th><th>Độ trễ</th></tr></thead><tbody id="rows"></tbody></table></div><p class="muted" id="count"></p></section>
+</main>
+<dialog id="modal"><div class="line"><h2>Chi tiết lượt hỏi</h2><button id="close">Đóng ×</button></div><div id="detail"></div>
+<form id="review"><label for="note">Ghi chú đánh giá · Không nhập dữ liệu cá nhân</label><textarea id="note" maxlength="500" rows="2"></textarea>
+<div class="line"><select id="verdict"><option value="pending">Chờ duyệt</option><option value="pass">Đạt</option><option value="fail">Cần sửa</option></select><button class="primary">Lưu đánh giá</button></div><p id="reviewStatus" role="status"></p></form></dialog>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>Number(n).toLocaleString('vi-VN',{maximumFractionDigits:2}),ms=n=>n==null?'—':fmt(n)+' ms';
+const labels={queue:'Chờ xử lý',rewrite:'Viết lại',bm25:'BM25',dense:'Vector',rerank:'Xếp hạng',semantic:'Cross-encoder',verification:'Xác minh',generation:'Sinh câu trả lời',render:'Ghép bằng chứng',context:'Tạo ngữ cảnh',response_cache:'Cache trả lời',query_cache:'Cache truy vấn',join_wait:'Chờ kết quả chung'};
+let data,active,key='',busy=false,mode='live';
+const node=(p,tag,text,cls='')=>{const el=document.createElement(tag);el.textContent=text;el.className=cls;p.append(el);return el};
+const time=r=>new Date(r.timestamp*1000).toLocaleString('vi-VN');
+const tokens=(r,f)=>r.calls.reduce((n,c)=>n+c[f],0);
+const outcome=r=>r.error||r.fallback||(r.status!=='ok'?r.status:r.engine==='abstain'?'Từ chối':r.direct?'Trực tiếp':r.engine);
+const vote=r=>r.vote===1?'Hữu ích':r.vote===-1?'Chưa đúng':'—';
+const slow=r=>r.ms>=data.metrics.latency.p95;
+const pending=r=>!['pass','fail'].includes(r.reviewed)&&(r.vote===-1||r.fallback||r.status==='error'||r.reviewed==='pending');
+function bars(dest,entries){
+ dest.replaceChildren();const max=Math.max(.001,...entries.map(x=>x[1]));
+ for(const [name,value] of entries){const line=node(dest,'div','','line');node(line,'small',name);node(line,'b',ms(value));node(node(dest,'div','','track'),'div','','bar').style.width=100*value/max+'%'}
+}
+function paint(){
+ const m=data.metrics,n=m.latency.n,percent=k=>n?fmt(100*k/n)+'%':'—';
+ $('status').textContent=mode==='live'?'Cập nhật '+new Date().toLocaleTimeString('vi-VN')+' · '+(data.capture?'Đang lưu nội dung hội thoại':'Chỉ lưu thông số kỹ thuật'):'Đối chứng Qwen3 1.7B · Chỉ đọc · Độ trễ trước khi lưu nhật ký';
+ $('auto').disabled=mode!=='live';
+ $('cards').replaceChildren();
+ for(const [title,value,hint] of [['Lượt hỏi',fmt(n),m.errors+' lỗi · '+m.fallback+' dự phòng · '+m.abstained+' từ chối'],['Độ trễ P95',ms(m.latency.p95),'Trung vị '+ms(m.latency.p50)],['Trúng cache trả lời',percent(m.cache.hit||0),(m.cache.hit||0)+' lượt · '+(m.cache.joined||0)+' lượt gộp'],['Tổng token',fmt(m.prompt+m.output),fmt(m.prompt)+' vào · '+fmt(m.output)+' ra']]){
+  const panel=node($('cards'),'div','','panel kpi');node(panel,'small',title);node(panel,'strong',value);node(panel,'small',hint)
+ }
+ $('chart').replaceChildren();const recent=data.traces.slice(0,75).reverse(),max=Math.max(0,...recent.map(r=>r.ms));
+ $('peak').textContent='Cao nhất '+ms(max);
+ if(!recent.length)node($('chart'),'p','Gửi một câu hỏi để bắt đầu theo dõi.','empty');
+ for(const r of recent){const b=node($('chart'),'button','',slow(r)?'slow':'');b.style.height=100*r.ms/(max||1)+'%';b.title=(r.uid||time(r))+' · '+ms(r.ms);b.setAttribute('aria-label',b.title);b.onclick=()=>show(r)}
+ $('ops').textContent=(m.calls.generation||0)+' lượt sinh · '+(m.calls.verification||0)+' lượt xác minh · '+(m.votes['1']||0)+' hữu ích · '+(m.votes['-1']||0)+' chưa đúng';
+ bars($('stages'),Object.entries(m.stages).sort((a,b)=>b[1].p95-a[1].p95).slice(0,5).map(([k,v])=>[(labels[k]||k)+' · '+v.n+' lượt',v.p95]));table();
+}
+function table(){
+ if(!data)return;$('rows').replaceChildren();let count=0;
+ for(const r of data.traces){
+  const matches={all:true,slow:slow(r),review:pending(r),down:r.vote===-1,fail:r.fallback||r.status==='error',abstain:r.engine==='abstain'};
+  if(!matches[$('filter').value]||![r.id,r.uid,...(r.sources||[])].join(' ').includes($('find').value.trim()))continue;
+  const tr=node($('rows'),'tr','');count++;node(tr,'td',time(r));node(node(tr,'td',''),'button',r.uid||r.id.slice(0,9)).onclick=()=>show(r);
+  for(const val of [outcome(r),r.sources?.join(', ')||'—',r.cache||'—',tokens(r,'prompt')+' / '+tokens(r,'output'),vote(r)])node(tr,'td',val);
+  node(tr,'td',ms(r.ms),slow(r)?'warn':'')
+ }
+ $('count').textContent=count+' lượt hiển thị · Chọn mã để xem chi tiết';
+}
+function show(r){
+ active=r.id;$('review').hidden=mode!=='live';const el=$('detail');el.replaceChildren();node(el,'small',(r.uid||r.id)+' · '+time(r));node(el,'p',outcome(r)+' · '+ms(r.ms)+' · '+vote(r));
+ if(r.wall_ms)node(el,'p','Gồm ghi nhật ký · '+ms(r.wall_ms));
+ if(r.question)node(el,'p',r.question+'\n'+r.answer);
+ node(el,'p','Nguồn '+(r.sources?.join(', ')||'—')+' · BM25 '+(r.bm25_top??'—')+' · Rerank '+(r.rerank_top??'—'));
+ for(const c of r.checks||[])node(el,'p',c.doc+' · '+c.score+' · '+(c.accepted?'Chấp nhận':'Chặn'));
+ bars(node(el,'div',''),Object.entries(r.stages).map(([k,v])=>[labels[k]||k,v]));
+ for(const c of r.calls)node(el,'p',labels[c.stage]+' · '+c.prompt+' / '+c.output+' token\nNạp '+ms(c.load)+' · Đọc prompt '+ms(c.prefill)+' · Sinh '+ms(c.decode));
+ $('note').value=r.note||'';$('verdict').value=r.reviewed||'pending';$('reviewStatus').textContent='';$('modal').showModal()
+}
+async function refresh(){
+ if(busy)return;busy=true;$('source').disabled=true;$('limit').disabled=true;
+ try{
+  const res=await fetch('/api/monitoring?limit='+$('limit').value+'&source='+$('source').value,{headers:{Authorization:'Bearer '+key}});
+  $('auth').hidden=res.status!==401;
+  if(res.status===403&&$('source').value==='live'){
+    $('source').value='new';busy=false;return await refresh()
+  }
+  if(!res.ok)throw Error(res.status===401?'Nhập khóa quản trị để xem dữ liệu.':res.status===403?'Cần cấu hình khóa quản trị cho kết nối này.':'Không tải được nhật ký.');
+  data=await res.json();mode=$('source').value;paint()
+ }catch(e){$('source').value=mode;$('status').textContent=e.message}finally{busy=false;$('source').disabled=false;$('limit').disabled=false}
+}
+$('review').onsubmit=async e=>{
+ e.preventDefault();
+ try{const res=await fetch('/api/monitoring/review',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({request_id:active,verdict:$('verdict').value,note:$('note').value})});
+ if(!res.ok)throw Error();$('modal').close();await refresh()}catch{$('reviewStatus').textContent='Không lưu được. Hãy kiểm tra quyền truy cập hoặc tải lại trang.'}
+};
+$('close').onclick=()=>$('modal').close();$('auth').onsubmit=e=>{e.preventDefault();key=$('key').value;$('key').value='';refresh()};
+$('reload').onclick=refresh;$('limit').onchange=refresh;$('find').oninput=table;$('filter').onchange=table;
+$('source').onchange=()=>{$('filter').value='all';$('find').value='';refresh()};
+setInterval(()=>{if(mode==='live'&&$('auto').checked&&!document.hidden&&!$('modal').open&&$('auth').hidden)refresh()},15000);refresh();
+</script></body></html>

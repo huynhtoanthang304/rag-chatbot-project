@@ -1,0 +1,186 @@
+{
+  "cold": {
+    "old": {
+      "n": 110,
+      "seconds": 377.216,
+      "p50_ms": 3273.391,
+      "p95_ms": 11126.908,
+      "qps": 0.292,
+      "cache": {
+        "disabled": 110
+      },
+      "direct": 0,
+      "fallback": 0,
+      "cpu_s": 1600.673,
+      "peak_gib": 3.186,
+      "generation": 76,
+      "verification": 13,
+      "prompt_tokens": 21227,
+      "output_tokens": 850,
+      "passed": {
+        "test": 45,
+        "extra": 21
+      },
+      "rejected": 33,
+      "false_rejections": 1
+    },
+    "new": {
+      "n": 110,
+      "seconds": 295.058,
+      "p50_ms": 152.497,
+      "p95_ms": 11782.028,
+      "qps": 0.373,
+      "cache": {
+        "miss": 110
+      },
+      "direct": 31,
+      "fallback": 0,
+      "cpu_s": 1240.219,
+      "peak_gib": 3.065,
+      "generation": 45,
+      "verification": 13,
+      "prompt_tokens": 15735,
+      "output_tokens": 614,
+      "passed": {
+        "test": 45,
+        "extra": 21
+      },
+      "rejected": 33,
+      "false_rejections": 1
+    }
+  },
+  "burst": {
+    "old": {
+      "n": 8,
+      "seconds": 28.75,
+      "p50_ms": 9911.1345,
+      "p95_ms": 14479.168,
+      "qps": 0.278,
+      "cache": {
+        "disabled": 8
+      },
+      "direct": 0,
+      "fallback": 0,
+      "cpu_s": 123.156,
+      "peak_gib": 1.712,
+      "generation": 8,
+      "verification": 0,
+      "prompt_tokens": 2240,
+      "output_tokens": 92,
+      "changed": 0
+    },
+    "new": {
+      "n": 8,
+      "seconds": 15.138,
+      "p50_ms": 5631.829,
+      "p95_ms": 8559.827,
+      "qps": 0.528,
+      "cache": {
+        "miss": 4,
+        "joined": 4
+      },
+      "direct": 0,
+      "fallback": 0,
+      "cpu_s": 78.422,
+      "peak_gib": 1.731,
+      "generation": 4,
+      "verification": 0,
+      "prompt_tokens": 1120,
+      "output_tokens": 46,
+      "changed": 0
+    }
+  },
+  "repeat": {
+    "old": {
+      "n": 8,
+      "seconds": 22.157,
+      "p50_ms": 7649.364,
+      "p95_ms": 11178.999,
+      "qps": 0.361,
+      "cache": {
+        "disabled": 8
+      },
+      "direct": 0,
+      "fallback": 0,
+      "cpu_s": 113.641,
+      "peak_gib": 1.748,
+      "generation": 8,
+      "verification": 0,
+      "prompt_tokens": 2240,
+      "output_tokens": 92,
+      "changed": 0
+    },
+    "new": {
+      "n": 8,
+      "seconds": 18.694,
+      "p50_ms": 6655.01,
+      "p95_ms": 10499.972,
+      "qps": 0.428,
+      "cache": {
+        "miss": 4,
+        "joined": 4
+      },
+      "direct": 0,
+      "fallback": 0,
+      "cpu_s": 82.359,
+      "peak_gib": 1.723,
+      "generation": 4,
+      "verification": 0,
+      "prompt_tokens": 1120,
+      "output_tokens": 46,
+      "changed": 0
+    }
+  },
+  "warm": {
+    "n": 110,
+    "seconds": 272.831,
+    "p50_ms": 90.8885,
+    "p95_ms": 11806.129,
+    "qps": 0.403,
+    "cache": {
+      "hit": 4,
+      "miss": 106
+    },
+    "direct": 31,
+    "fallback": 0,
+    "cpu_s": 1131.172,
+    "peak_gib": 1.709,
+    "generation": 41,
+    "verification": 13,
+    "prompt_tokens": 14615,
+    "output_tokens": 568,
+    "changed": 0
+  },
+  "changes": [],
+  "direct_changes": [],
+  "subgroups": {
+    "answered": {
+      "n": 76,
+      "p50_ms": [
+        4231.559,
+        3853.531
+      ]
+    },
+    "direct": {
+      "n": 31,
+      "p50_ms": [
+        2833.252,
+        83.964
+      ]
+    },
+    "still_generated": {
+      "n": 45,
+      "p50_ms": [
+        4925.231,
+        4843.88
+      ]
+    },
+    "abstained": {
+      "n": 34,
+      "p50_ms": [
+        23.403,
+        12.824
+      ]
+    }
+  }
+}

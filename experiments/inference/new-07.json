@@ -1,0 +1,154 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 5.022,
+    "p50_ms": 79.715,
+    "p95_ms": 4315.754,
+    "qps": 1.991,
+    "cache": {
+      "miss": 10
+    },
+    "direct": 5,
+    "fallback": 0,
+    "cpu_s": 23.438,
+    "peak_gib": 1.706,
+    "generation": 1,
+    "verification": 0,
+    "prompt_tokens": 306,
+    "output_tokens": 10
+  },
+  "rows": [
+    {
+      "uid": "extra-21",
+      "ms": 5.209,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "extra-22",
+      "ms": 5.593,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "extra-23",
+      "ms": 101.474,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "extra-24",
+      "ms": 171.655,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "fresh-1",
+      "ms": 85.879,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "reset"
+      ],
+      "answer": "Tại màn hình đăng nhập FinMate, chọn Quên mật khẩu và làm theo bước xác minh tài khoản giả lập. Khi xác minh xong, bạn có thể đặt mật khẩu mới.",
+      "signature": "ecdbb85a0475c387b62cbb5ae54d9234e9b42316e0da9da055ec2779acd7f786",
+      "ok": null
+    },
+    {
+      "uid": "fresh-2",
+      "ms": 4315.754,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bank#slots"
+      ],
+      "answer": "Mỗi ví FinMate có tối đa 3 vị trí liên kết.\nSố vị trí đang dùng được tính theo tài khoản ngân hàng, không theo số ngân hàng khác nhau.\nVí dụ, hai tài khoản thanh toán tại cùng một ngân hàng sẽ chiếm hai vị trí nếu cả hai đã được thêm thành công.",
+      "signature": "63c57a6e0672446bfa389df8494b85794dcc5a404a937a5f181c7ab919ba849f",
+      "ok": null
+    },
+    {
+      "uid": "fresh-3",
+      "ms": 128.113,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "transfer-fee"
+      ],
+      "answer": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+      "signature": "7a5f33dcc417b26db82d795800898ac5ee731ecce8057bae306550da45ea76f8",
+      "ok": null
+    },
+    {
+      "uid": "fresh-4",
+      "ms": 67.701,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "water"
+      ],
+      "answer": "Mở Hóa đơn, chọn Nước rồi chọn nhà cung cấp mẫu. Nhập mã danh bộ để xem kỳ thu và số tiền cần trả.",
+      "signature": "8c6da1f4c4612af7197e4ed5c5eceec0bed2869490cd004c05eb70fe3a0bae42",
+      "ok": null
+    },
+    {
+      "uid": "fresh-5",
+      "ms": 73.551,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "qr-fail"
+      ],
+      "answer": "Kiểm tra quyền camera và đặt toàn bộ mã trong khung quét. Nếu màn hình báo mã hết hạn, yêu cầu cửa hàng tạo mã mới.",
+      "signature": "70f04770a23f0382b97ee1b1788f2830838c06764b62724ca6f27820e6ed5493",
+      "ok": null
+    },
+    {
+      "uid": "fresh-6",
+      "ms": 65.404,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "otp"
+      ],
+      "answer": "Bản mô phỏng cho phép chọn Gửi lại mã sau 60 giây. Nếu vẫn chưa nhận được OTP, kiểm tra số điện thoại đã đăng ký trong mục Cá nhân.",
+      "signature": "fba55b3cd58a65d14172ba32d979d7998e27d550401d73ca02619709961eceab",
+      "ok": null
+    }
+  ]
+}

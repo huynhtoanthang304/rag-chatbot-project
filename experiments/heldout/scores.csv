@@ -1,0 +1,121 @@
+﻿model,id,doc,question,matched,raw_full,raw_exact,raw_f1,raw_recall,raw_precision,final_full,final_exact,final_f1,final_recall,final_precision,adjusted,live_full
+llama3.2:1b,1,bills#identity,Hệ thống lưu hóa đơn dựa trên bộ ba thông tin nào?,True,1,0,0.6666666666666666,1.0,0.5,1,0,0.25,1.0,0.14285714285714285,True,True
+llama3.2:1b,2,bills#identity,Đổi tên gợi nhớ Nhà cũ sang Nhà mới thì mã hợp đồng có đổi theo không?,True,0,0,0.0,0.0,0.0,1,0,0.4444444444444444,1.0,0.2857142857142857,True,True
+llama3.2:1b,3,bills#pending,"Đã thanh toán thành công, thông tin khớp nhưng vẫn báo nợ thì chờ mấy phút mới kiểm tra đồng bộ?",True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5714285714285714,1.0,0.4,False,True
+llama3.2:1b,4,bills#pending,"Có kỳ thu khác còn mở, có thể kết luận lần trả trước thất bại không?",True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5714285714285714,1.0,0.4,False,True
+llama3.2:1b,5,refund#partial,Đơn 250.000 đồng được hoàn 40.000 rồi 60.000 thì còn lại bao nhiêu?,True,1,1,1.0,1.0,1.0,1,0,0.5714285714285714,1.0,0.4,True,True
+llama3.2:1b,6,refund#partial,"Cùng mã hoàn xuất hiện cả ở lịch sử lẫn thông báo, phải cộng các dòng hoàn thế nào?",True,0,0,0.0,0.0,0.0,1,0,0.5714285714285714,1.0,0.4,True,True
+llama3.2:1b,7,qr#double,nhan 2 thong bao cung ma fm thi co phai tra tien hai lan khong,True,1,0,0.6666666666666666,1.0,0.5,1,0,0.6666666666666666,1.0,0.5,False,True
+llama3.2:1b,8,qr#double,Hai mã FM khác nhau cần đối chiếu những trường nào để biết có trùng thanh toán?,True,1,0,0.6666666666666666,1.0,0.5,1,0,0.6666666666666666,1.0,0.5,False,True
+llama3.2:1b,9,qr#counter,Đơn 85 nghìn có một lần lỗi một lần thành công thì lần nào có biên nhận hoàn tất?,True,0,0,0.8,0.6666666666666666,1.0,1,0,0.8571428571428571,1.0,0.75,True,True
+llama3.2:1b,10,qr#counter,"Lần đầu lỗi còn lần sau thành công, tiền lần lỗi chưa về thì tra cứu theo mã nào?",True,0,0,0.0,0.0,0.0,1,0,0.4,1.0,0.25,True,True
+llama3.2:1b,11,verify#profile,Thay tên hiển thị có cần định danh lại hay thay đổi hạn mức ví không?,True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5,1.0,0.3333333333333333,True,True
+llama3.2:1b,12,verify#profile,Cập nhật ảnh đại diện có thay luôn ảnh đối chiếu không?,True,1,0,0.2857142857142857,1.0,0.16666666666666666,1,1,1.0,1.0,1.0,True,True
+llama3.2:1b,13,verify#flow,mình gửi ảnh căn cước thật vào khung chat để xác thực thử đc ko,True,1,0,0.2857142857142857,1.0,0.16666666666666666,1,0,0.2857142857142857,1.0,0.16666666666666666,False,True
+llama3.2:1b,14,verify#flow,Chọn Gửi hồ sơ xong mình cần lưu gì trên màn hình xác nhận?,True,0,0,0.0,0.0,0.0,1,0,0.2857142857142857,1.0,0.16666666666666666,True,True
+llama3.2:1b,15,bank#link,ten chu tai khoan viet hoa va du khoang trang thi doi chieu the nao,True,1,0,0.5,1.0,0.3333333333333333,1,0,0.5,1.0,0.3333333333333333,False,True
+llama3.2:1b,16,bank#link,"Liên kết báo không khớp chủ tài khoản, sửa biệt danh có giải quyết được không?",True,0,0,0.2857142857142857,0.5,0.2,1,0,0.5,1.0,0.3333333333333333,True,True
+llama3.2:1b,17,bank#unlink,Gỡ tài khoản liên kết khi còn lệnh đang chờ thì cần kiểm tra gì trước?,True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5,1.0,0.3333333333333333,True,True
+llama3.2:1b,18,bank#unlink,Liên kết lại tài khoản vừa gỡ thì biên nhận cũ còn ghi tên nguồn ban đầu không?,True,0,0,0.0,0.0,0.0,1,0,0.5,1.0,0.3333333333333333,True,True
+llama3.2:1b,19,funding#channels,"Thấy tài khoản trong Nguồn tiền nhưng sang màn hình rút lại không thấy, cần điều kiện nào?",True,1,1,1.0,1.0,1.0,1,1,1.0,1.0,1.0,False,True
+llama3.2:1b,20,funding#channels,Rút ngay khoản mới nạp có lấy lại được hạn mức nạp đã dùng hôm nay không?,False,0,0,0.0,0.0,0.0,0,0,0.4,0.5,0.3333333333333333,True,False
+llama3.2:1b,21,funding#matrix,Phí rút được lấy riêng từ ví hay khấu trừ vào tiền gốc gửi về ngân hàng?,True,0,0,0.0,0.0,0.0,1,0,0.3333333333333333,1.0,0.2,True,True
+llama3.2:1b,22,funding#matrix,Hạn mức nạp rút áp dụng từng tài khoản hay trên toàn ví và đặt lại lúc nào?,True,0,0,0.0,0.0,0.0,1,0,0.3333333333333333,1.0,0.2,True,True
+llama3.2:1b,23,profile#otp,thoat ra roi mo lai man hinh xac minh thi dong ho gui lai ma co dem lai tu dau ko,True,1,0,0.2857142857142857,1.0,0.16666666666666666,1,0,0.25,1.0,0.14285714285714285,True,True
+llama3.2:1b,24,profile#otp,Chatbot có xác minh hộ mình mã đăng nhập vừa nhận không?,True,0,0,0.0,0.0,0.0,1,0,0.25,1.0,0.14285714285714285,True,True
+llama3.2:1b,25,profile#channels,Bật lại thông báo có gửi bù những giao dịch lúc mình tắt không?,True,1,0,0.3333333333333333,1.0,0.2,1,0,0.3333333333333333,1.0,0.2,False,True
+llama3.2:1b,26,profile#channels,Tắt báo biến động số dư rồi trả tiền thì lịch sử có ghi lại không?,False,1,0,0.6666666666666666,1.0,0.5,1,0,0.3333333333333333,1.0,0.2,True,False
+llama3.2:1b,27,profile#freeze,Khóa khẩn cấp khi mất máy có xóa lịch sử và đóng hẳn ví không?,False,1,0,0.5714285714285714,1.0,0.4,1,0,0.5714285714285714,1.0,0.4,False,False
+llama3.2:1b,28,profile#freeze,"Trong lúc ví bị khóa, cần xem giao dịch cũ qua kênh nào và dùng mã gì?",True,0,0,0.0,0.0,0.0,1,0,0.3333333333333333,1.0,0.2,True,True
+llama3.2:1b,29,trace#evidence,Ảnh chụp báo chuyển khoản thành công có đủ để đối chiếu bên kia đã được ghi có chưa?,True,1,1,1.0,1.0,1.0,1,0,0.4444444444444444,1.0,0.2857142857142857,True,True
+llama3.2:1b,30,trace#evidence,khi doi chieu chuyen khoan phai xem may so cuoi tai khoan,True,1,0,0.25,1.0,0.14285714285714285,1,0,0.25,1.0,0.14285714285714285,False,True
+llama3.2:1b,31,trace#states,Lệnh chuyển ghi nhận lúc 09:20 thì mấy giờ bắt đầu tra soát được?,True,0,0,0.0,0.0,0.0,1,0,0.5,1.0,0.3333333333333333,True,True
+llama3.2:1b,32,trace#states,"Chuyển thất bại, số dư khôi phục rồi thì có phải gửi thêm yêu cầu không?",True,0,0,0.0,0.0,0.0,1,1,1.0,1.0,1.0,True,True
+llama3.2:1b,33,trace#wrong,"Đuôi tài khoản trên biên nhận khác với số mình muốn gửi, nên chọn mục báo lỗi nào?",True,1,0,0.6666666666666666,1.0,0.5,1,0,0.5,1.0,0.3333333333333333,True,True
+llama3.2:1b,34,trace#wrong,Báo nhầm người xong hệ thống có tự thu hồi khoản đã chuyển không?,False,0,0,0.0,0.0,0.0,1,0,0.5,1.0,0.3333333333333333,True,False
+llama3.2:1b,35,mobile#number,"Trong danh bạ một người có hai số, chọn tên thôi có đủ để nạp đúng số không?",True,1,0,0.6666666666666666,1.0,0.5,1,0,0.3333333333333333,1.0,0.2,True,True
+llama3.2:1b,36,mobile#number,Sửa số trong danh bạ có làm thay đổi số thuê bao trên biên nhận đã nạp không?,True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5714285714285714,1.0,0.4,False,True
+llama3.2:1b,37,mobile#repeat,cung mot ma ma nha mang bao nap hai lan thi tinh may lan nap,True,0,0,0.5,0.5,0.5,1,0,0.5714285714285714,1.0,0.4,True,True
+llama3.2:1b,38,mobile#repeat,Không có mã đơn tại quầy thì hồ sơ đối chiếu hai lần nạp điện thoại dựa vào đâu?,True,0,0,0.0,0.0,0.0,1,0,0.5714285714285714,1.0,0.4,True,True
+llama3.2:1b,39,transfer#scope,Người nhận có ví nhưng tôi gửi vào số tài khoản ngân hàng thì áp biểu phí nào?,True,1,0,0.3333333333333333,1.0,0.2,1,0,0.2857142857142857,1.0,0.16666666666666666,True,True
+llama3.2:1b,40,transfer#scope,Muốn biết kênh chuyển tiền có thể dựa vào tên viết tắt ngân hàng hay phải xem dòng nào?,True,0,0,0.0,0.0,0.0,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:1.7b,1,bills#identity,Hệ thống lưu hóa đơn dựa trên bộ ba thông tin nào?,True,1,1,1.0,1.0,1.0,1,0,0.25,1.0,0.14285714285714285,True,True
+qwen3:1.7b,2,bills#identity,Đổi tên gợi nhớ Nhà cũ sang Nhà mới thì mã hợp đồng có đổi theo không?,True,1,0,0.4444444444444444,1.0,0.2857142857142857,1,0,0.4444444444444444,1.0,0.2857142857142857,False,True
+qwen3:1.7b,3,bills#pending,"Đã thanh toán thành công, thông tin khớp nhưng vẫn báo nợ thì chờ mấy phút mới kiểm tra đồng bộ?",True,1,0,0.8,1.0,0.6666666666666666,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:1.7b,4,bills#pending,"Có kỳ thu khác còn mở, có thể kết luận lần trả trước thất bại không?",True,1,0,0.8,1.0,0.6666666666666666,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:1.7b,5,refund#partial,Đơn 250.000 đồng được hoàn 40.000 rồi 60.000 thì còn lại bao nhiêu?,True,1,1,1.0,1.0,1.0,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:1.7b,6,refund#partial,"Cùng mã hoàn xuất hiện cả ở lịch sử lẫn thông báo, phải cộng các dòng hoàn thế nào?",True,0,0,0.0,0.0,0.0,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:1.7b,7,qr#double,nhan 2 thong bao cung ma fm thi co phai tra tien hai lan khong,True,1,0,0.3333333333333333,1.0,0.2,1,0,0.2857142857142857,1.0,0.16666666666666666,True,True
+qwen3:1.7b,8,qr#double,Hai mã FM khác nhau cần đối chiếu những trường nào để biết có trùng thanh toán?,True,1,0,0.2857142857142857,1.0,0.16666666666666666,1,0,0.2857142857142857,1.0,0.16666666666666666,False,True
+qwen3:1.7b,9,qr#counter,Đơn 85 nghìn có một lần lỗi một lần thành công thì lần nào có biên nhận hoàn tất?,True,1,1,1.0,1.0,1.0,1,0,0.8571428571428571,1.0,0.75,True,True
+qwen3:1.7b,10,qr#counter,"Lần đầu lỗi còn lần sau thành công, tiền lần lỗi chưa về thì tra cứu theo mã nào?",True,0,0,0.0,0.0,0.0,1,0,0.4,1.0,0.25,True,True
+qwen3:1.7b,11,verify#profile,Thay tên hiển thị có cần định danh lại hay thay đổi hạn mức ví không?,True,0,0,0.5,0.5,0.5,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:1.7b,12,verify#profile,Cập nhật ảnh đại diện có thay luôn ảnh đối chiếu không?,True,1,1,1.0,1.0,1.0,1,1,1.0,1.0,1.0,False,True
+qwen3:1.7b,13,verify#flow,mình gửi ảnh căn cước thật vào khung chat để xác thực thử đc ko,True,1,0,0.6666666666666666,1.0,0.5,1,0,0.6666666666666666,1.0,0.5,False,True
+qwen3:1.7b,14,verify#flow,Chọn Gửi hồ sơ xong mình cần lưu gì trên màn hình xác nhận?,True,1,1,1.0,1.0,1.0,1,1,1.0,1.0,1.0,False,True
+qwen3:1.7b,15,bank#link,ten chu tai khoan viet hoa va du khoang trang thi doi chieu the nao,True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:1.7b,16,bank#link,"Liên kết báo không khớp chủ tài khoản, sửa biệt danh có giải quyết được không?",True,0,0,0.5,0.5,0.5,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:1.7b,17,bank#unlink,Gỡ tài khoản liên kết khi còn lệnh đang chờ thì cần kiểm tra gì trước?,True,0,0,0.3333333333333333,0.5,0.25,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:1.7b,18,bank#unlink,Liên kết lại tài khoản vừa gỡ thì biên nhận cũ còn ghi tên nguồn ban đầu không?,True,1,0,0.5,1.0,0.3333333333333333,1,0,0.5,1.0,0.3333333333333333,False,True
+qwen3:1.7b,19,funding#channels,"Thấy tài khoản trong Nguồn tiền nhưng sang màn hình rút lại không thấy, cần điều kiện nào?",True,1,0,0.8,1.0,0.6666666666666666,1,0,0.8,1.0,0.6666666666666666,False,True
+qwen3:1.7b,20,funding#channels,Rút ngay khoản mới nạp có lấy lại được hạn mức nạp đã dùng hôm nay không?,False,1,0,0.5714285714285714,1.0,0.4,1,0,0.5714285714285714,1.0,0.4,False,False
+qwen3:1.7b,21,funding#matrix,Phí rút được lấy riêng từ ví hay khấu trừ vào tiền gốc gửi về ngân hàng?,True,1,0,0.6666666666666666,1.0,0.5,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:1.7b,22,funding#matrix,Hạn mức nạp rút áp dụng từng tài khoản hay trên toàn ví và đặt lại lúc nào?,True,0,0,0.0,0.0,0.0,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:1.7b,23,profile#otp,thoat ra roi mo lai man hinh xac minh thi dong ho gui lai ma co dem lai tu dau ko,True,1,0,0.6666666666666666,1.0,0.5,1,0,0.25,1.0,0.14285714285714285,True,True
+qwen3:1.7b,24,profile#otp,Chatbot có xác minh hộ mình mã đăng nhập vừa nhận không?,True,1,0,0.25,1.0,0.14285714285714285,1,0,0.25,1.0,0.14285714285714285,False,True
+qwen3:1.7b,25,profile#channels,Bật lại thông báo có gửi bù những giao dịch lúc mình tắt không?,True,1,0,0.5,1.0,0.3333333333333333,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:1.7b,26,profile#channels,Tắt báo biến động số dư rồi trả tiền thì lịch sử có ghi lại không?,False,1,0,0.6666666666666666,1.0,0.5,1,0,0.3333333333333333,1.0,0.2,True,False
+qwen3:1.7b,27,profile#freeze,Khóa khẩn cấp khi mất máy có xóa lịch sử và đóng hẳn ví không?,False,1,1,1.0,1.0,1.0,1,0,0.5714285714285714,1.0,0.4,True,False
+qwen3:1.7b,28,profile#freeze,"Trong lúc ví bị khóa, cần xem giao dịch cũ qua kênh nào và dùng mã gì?",True,1,1,1.0,1.0,1.0,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:1.7b,29,trace#evidence,Ảnh chụp báo chuyển khoản thành công có đủ để đối chiếu bên kia đã được ghi có chưa?,True,1,0,0.5,1.0,0.3333333333333333,1,0,0.4444444444444444,1.0,0.2857142857142857,True,True
+qwen3:1.7b,30,trace#evidence,khi doi chieu chuyen khoan phai xem may so cuoi tai khoan,True,1,0,0.6666666666666666,1.0,0.5,1,0,0.25,1.0,0.14285714285714285,True,True
+qwen3:1.7b,31,trace#states,Lệnh chuyển ghi nhận lúc 09:20 thì mấy giờ bắt đầu tra soát được?,True,1,0,0.5,1.0,0.3333333333333333,1,0,0.5,1.0,0.3333333333333333,False,True
+qwen3:1.7b,32,trace#states,"Chuyển thất bại, số dư khôi phục rồi thì có phải gửi thêm yêu cầu không?",True,1,0,0.6666666666666666,1.0,0.5,1,1,1.0,1.0,1.0,True,True
+qwen3:1.7b,33,trace#wrong,"Đuôi tài khoản trên biên nhận khác với số mình muốn gửi, nên chọn mục báo lỗi nào?",True,1,1,1.0,1.0,1.0,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:1.7b,34,trace#wrong,Báo nhầm người xong hệ thống có tự thu hồi khoản đã chuyển không?,False,0,0,0.0,0.0,0.0,1,0,0.5,1.0,0.3333333333333333,True,False
+qwen3:1.7b,35,mobile#number,"Trong danh bạ một người có hai số, chọn tên thôi có đủ để nạp đúng số không?",True,1,0,0.6666666666666666,1.0,0.5,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:1.7b,36,mobile#number,Sửa số trong danh bạ có làm thay đổi số thuê bao trên biên nhận đã nạp không?,True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5714285714285714,1.0,0.4,False,True
+qwen3:1.7b,37,mobile#repeat,cung mot ma ma nha mang bao nap hai lan thi tinh may lan nap,True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5714285714285714,1.0,0.4,False,True
+qwen3:1.7b,38,mobile#repeat,Không có mã đơn tại quầy thì hồ sơ đối chiếu hai lần nạp điện thoại dựa vào đâu?,True,0,0,0.0,0.0,0.0,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:1.7b,39,transfer#scope,Người nhận có ví nhưng tôi gửi vào số tài khoản ngân hàng thì áp biểu phí nào?,True,1,0,0.6666666666666666,1.0,0.5,1,0,0.2857142857142857,1.0,0.16666666666666666,True,True
+qwen3:1.7b,40,transfer#scope,Muốn biết kênh chuyển tiền có thể dựa vào tên viết tắt ngân hàng hay phải xem dòng nào?,True,0,0,0.5,0.5,0.5,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:4b,1,bills#identity,Hệ thống lưu hóa đơn dựa trên bộ ba thông tin nào?,True,1,1,1.0,1.0,1.0,1,0,0.25,1.0,0.14285714285714285,True,True
+qwen3:4b,2,bills#identity,Đổi tên gợi nhớ Nhà cũ sang Nhà mới thì mã hợp đồng có đổi theo không?,True,0,0,0.6666666666666666,0.5,1.0,1,0,0.4444444444444444,1.0,0.2857142857142857,True,True
+qwen3:4b,3,bills#pending,"Đã thanh toán thành công, thông tin khớp nhưng vẫn báo nợ thì chờ mấy phút mới kiểm tra đồng bộ?",True,1,0,0.8,1.0,0.6666666666666666,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:4b,4,bills#pending,"Có kỳ thu khác còn mở, có thể kết luận lần trả trước thất bại không?",True,0,0,0.6666666666666666,0.5,1.0,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:4b,5,refund#partial,Đơn 250.000 đồng được hoàn 40.000 rồi 60.000 thì còn lại bao nhiêu?,True,1,1,1.0,1.0,1.0,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:4b,6,refund#partial,"Cùng mã hoàn xuất hiện cả ở lịch sử lẫn thông báo, phải cộng các dòng hoàn thế nào?",True,1,1,1.0,1.0,1.0,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:4b,7,qr#double,nhan 2 thong bao cung ma fm thi co phai tra tien hai lan khong,True,1,0,0.2857142857142857,1.0,0.16666666666666666,1,0,0.2857142857142857,1.0,0.16666666666666666,False,True
+qwen3:4b,8,qr#double,Hai mã FM khác nhau cần đối chiếu những trường nào để biết có trùng thanh toán?,True,1,0,0.3333333333333333,1.0,0.2,1,0,0.3333333333333333,1.0,0.2,False,True
+qwen3:4b,9,qr#counter,Đơn 85 nghìn có một lần lỗi một lần thành công thì lần nào có biên nhận hoàn tất?,True,0,0,0.5,0.3333333333333333,1.0,1,0,0.8571428571428571,1.0,0.75,True,True
+qwen3:4b,10,qr#counter,"Lần đầu lỗi còn lần sau thành công, tiền lần lỗi chưa về thì tra cứu theo mã nào?",True,1,0,0.4,1.0,0.25,1,0,0.4,1.0,0.25,False,True
+qwen3:4b,11,verify#profile,Thay tên hiển thị có cần định danh lại hay thay đổi hạn mức ví không?,True,0,0,0.6666666666666666,0.5,1.0,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:4b,12,verify#profile,Cập nhật ảnh đại diện có thay luôn ảnh đối chiếu không?,True,1,1,1.0,1.0,1.0,1,1,1.0,1.0,1.0,False,True
+qwen3:4b,13,verify#flow,mình gửi ảnh căn cước thật vào khung chat để xác thực thử đc ko,True,1,0,0.2857142857142857,1.0,0.16666666666666666,1,0,0.2857142857142857,1.0,0.16666666666666666,False,True
+qwen3:4b,14,verify#flow,Chọn Gửi hồ sơ xong mình cần lưu gì trên màn hình xác nhận?,True,1,1,1.0,1.0,1.0,1,1,1.0,1.0,1.0,False,True
+qwen3:4b,15,bank#link,ten chu tai khoan viet hoa va du khoang trang thi doi chieu the nao,True,1,0,0.8,1.0,0.6666666666666666,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:4b,16,bank#link,"Liên kết báo không khớp chủ tài khoản, sửa biệt danh có giải quyết được không?",True,0,0,0.4,0.5,0.3333333333333333,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:4b,17,bank#unlink,Gỡ tài khoản liên kết khi còn lệnh đang chờ thì cần kiểm tra gì trước?,True,0,0,0.6666666666666666,0.5,1.0,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:4b,18,bank#unlink,Liên kết lại tài khoản vừa gỡ thì biên nhận cũ còn ghi tên nguồn ban đầu không?,True,0,0,0.6666666666666666,0.5,1.0,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:4b,19,funding#channels,"Thấy tài khoản trong Nguồn tiền nhưng sang màn hình rút lại không thấy, cần điều kiện nào?",True,1,0,0.8,1.0,0.6666666666666666,1,0,0.8,1.0,0.6666666666666666,False,True
+qwen3:4b,20,funding#channels,Rút ngay khoản mới nạp có lấy lại được hạn mức nạp đã dùng hôm nay không?,False,0,0,0.6666666666666666,0.5,1.0,0,0,0.6666666666666666,0.5,1.0,False,False
+qwen3:4b,21,funding#matrix,Phí rút được lấy riêng từ ví hay khấu trừ vào tiền gốc gửi về ngân hàng?,True,1,1,1.0,1.0,1.0,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:4b,22,funding#matrix,Hạn mức nạp rút áp dụng từng tài khoản hay trên toàn ví và đặt lại lúc nào?,True,1,0,0.3333333333333333,1.0,0.2,1,0,0.3333333333333333,1.0,0.2,False,True
+qwen3:4b,23,profile#otp,thoat ra roi mo lai man hinh xac minh thi dong ho gui lai ma co dem lai tu dau ko,True,1,1,1.0,1.0,1.0,1,0,0.25,1.0,0.14285714285714285,True,True
+qwen3:4b,24,profile#otp,Chatbot có xác minh hộ mình mã đăng nhập vừa nhận không?,True,1,1,1.0,1.0,1.0,1,0,0.25,1.0,0.14285714285714285,True,True
+qwen3:4b,25,profile#channels,Bật lại thông báo có gửi bù những giao dịch lúc mình tắt không?,True,1,0,0.5,1.0,0.3333333333333333,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:4b,26,profile#channels,Tắt báo biến động số dư rồi trả tiền thì lịch sử có ghi lại không?,False,1,0,0.6666666666666666,1.0,0.5,1,0,0.3333333333333333,1.0,0.2,True,False
+qwen3:4b,27,profile#freeze,Khóa khẩn cấp khi mất máy có xóa lịch sử và đóng hẳn ví không?,False,0,0,0.6666666666666666,0.5,1.0,1,0,0.5714285714285714,1.0,0.4,True,False
+qwen3:4b,28,profile#freeze,"Trong lúc ví bị khóa, cần xem giao dịch cũ qua kênh nào và dùng mã gì?",True,1,1,1.0,1.0,1.0,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:4b,29,trace#evidence,Ảnh chụp báo chuyển khoản thành công có đủ để đối chiếu bên kia đã được ghi có chưa?,True,1,0,0.4444444444444444,1.0,0.2857142857142857,1,0,0.4444444444444444,1.0,0.2857142857142857,False,True
+qwen3:4b,30,trace#evidence,khi doi chieu chuyen khoan phai xem may so cuoi tai khoan,True,1,0,0.25,1.0,0.14285714285714285,1,0,0.25,1.0,0.14285714285714285,False,True
+qwen3:4b,31,trace#states,Lệnh chuyển ghi nhận lúc 09:20 thì mấy giờ bắt đầu tra soát được?,True,1,1,1.0,1.0,1.0,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:4b,32,trace#states,"Chuyển thất bại, số dư khôi phục rồi thì có phải gửi thêm yêu cầu không?",True,1,1,1.0,1.0,1.0,1,1,1.0,1.0,1.0,False,True
+qwen3:4b,33,trace#wrong,"Đuôi tài khoản trên biên nhận khác với số mình muốn gửi, nên chọn mục báo lỗi nào?",True,1,1,1.0,1.0,1.0,1,0,0.5,1.0,0.3333333333333333,True,True
+qwen3:4b,34,trace#wrong,Báo nhầm người xong hệ thống có tự thu hồi khoản đã chuyển không?,False,1,0,0.5,1.0,0.3333333333333333,1,0,0.5,1.0,0.3333333333333333,False,False
+qwen3:4b,35,mobile#number,"Trong danh bạ một người có hai số, chọn tên thôi có đủ để nạp đúng số không?",True,1,1,1.0,1.0,1.0,1,0,0.3333333333333333,1.0,0.2,True,True
+qwen3:4b,36,mobile#number,Sửa số trong danh bạ có làm thay đổi số thuê bao trên biên nhận đã nạp không?,True,0,0,0.6666666666666666,0.5,1.0,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:4b,37,mobile#repeat,cung mot ma ma nha mang bao nap hai lan thi tinh may lan nap,True,1,0,0.8,1.0,0.6666666666666666,1,0,0.5714285714285714,1.0,0.4,True,True
+qwen3:4b,38,mobile#repeat,Không có mã đơn tại quầy thì hồ sơ đối chiếu hai lần nạp điện thoại dựa vào đâu?,True,1,0,0.5714285714285714,1.0,0.4,1,0,0.5714285714285714,1.0,0.4,False,True
+qwen3:4b,39,transfer#scope,Người nhận có ví nhưng tôi gửi vào số tài khoản ngân hàng thì áp biểu phí nào?,True,1,1,1.0,1.0,1.0,1,0,0.2857142857142857,1.0,0.16666666666666666,True,True
+qwen3:4b,40,transfer#scope,Muốn biết kênh chuyển tiền có thể dựa vào tên viết tắt ngân hàng hay phải xem dòng nào?,True,1,0,0.5,1.0,0.3333333333333333,1,0,0.5,1.0,0.3333333333333333,False,True

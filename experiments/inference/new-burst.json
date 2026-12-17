@@ -1,0 +1,135 @@
+{
+  "stats": {
+    "n": 8,
+    "seconds": 15.138,
+    "p50_ms": 5631.829,
+    "p95_ms": 8559.827,
+    "qps": 0.528,
+    "cache": {
+      "miss": 4,
+      "joined": 4
+    },
+    "direct": 0,
+    "fallback": 0,
+    "cpu_s": 78.422,
+    "peak_gib": 1.731,
+    "generation": 4,
+    "verification": 0,
+    "prompt_tokens": 1120,
+    "output_tokens": 46
+  },
+  "rows": [
+    {
+      "uid": "test-1",
+      "ms": 4686.219,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bills#identity"
+      ],
+      "answer": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê.\nDanh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ.\nTên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị.\nĐổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.",
+      "signature": "ab617b3d0ba003968547c91f9edfdaf2bf12440c911d0e2c436e375ac9a18eab",
+      "ok": true
+    },
+    {
+      "uid": "test-1",
+      "ms": 4686.279,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "joined",
+      "fallback": null,
+      "sources": [
+        "bills#identity"
+      ],
+      "answer": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê.\nDanh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ.\nTên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị.\nĐổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.",
+      "signature": "ab617b3d0ba003968547c91f9edfdaf2bf12440c911d0e2c436e375ac9a18eab",
+      "ok": true
+    },
+    {
+      "uid": "test-2",
+      "ms": 8559.702,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bills#identity"
+      ],
+      "answer": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê.\nDanh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ.\nTên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị.\nĐổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.",
+      "signature": "ab617b3d0ba003968547c91f9edfdaf2bf12440c911d0e2c436e375ac9a18eab",
+      "ok": true
+    },
+    {
+      "uid": "test-2",
+      "ms": 8559.827,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "joined",
+      "fallback": null,
+      "sources": [
+        "bills#identity"
+      ],
+      "answer": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê.\nDanh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ.\nTên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị.\nĐổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.",
+      "signature": "ab617b3d0ba003968547c91f9edfdaf2bf12440c911d0e2c436e375ac9a18eab",
+      "ok": true
+    },
+    {
+      "uid": "extra-1",
+      "ms": 3320.361,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "refund#calendar"
+      ],
+      "answer": "Bộ dữ liệu minh họa dùng lịch làm việc từ thứ Hai đến thứ Sáu, bỏ qua thứ Bảy và Chủ nhật.\nNgày xảy ra sự kiện là ngày 0.\nVí dụ, nếu một giao dịch thanh toán thất bại vào thứ Sáu, ngày làm việc thứ nhất là thứ Hai kế tiếp và ngày làm việc thứ ba là thứ Tư.",
+      "signature": "8f0d3a800463e03859f7579ab7dc34dc92b78100ef17ae3a19813a22476fc5bc",
+      "ok": true
+    },
+    {
+      "uid": "extra-2",
+      "ms": 6577.379,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "refund#destination"
+      ],
+      "answer": "Tra cứu Nguồn thanh toán trên biên nhận gốc để xác định nơi nhận khoản hoàn. Khoản trả từ số dư ví quay về ví. Khoản trả trực tiếp qua tài khoản liên kết quay về tài khoản ban đầu. Đổi nguồn ưu tiên sau khi mua hàng không chuyển khoản hoàn sang nguồn mới.\nNếu nguồn gốc đã bị gỡ liên kết, chọn Trợ giúp trong bản ghi Hoàn tiền để mở yêu cầu đối chiếu. Đính kèm mã đơn mẫu và mã giao dịch ban đầu trong hồ sơ mô phỏng.",
+      "signature": "61b4dc82d30a34db4254e92ef18143e04579af72ab8187a63dbb4ceec2ab2a67",
+      "ok": true
+    },
+    {
+      "uid": "extra-1",
+      "ms": 3320.497,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "joined",
+      "fallback": null,
+      "sources": [
+        "refund#calendar"
+      ],
+      "answer": "Bộ dữ liệu minh họa dùng lịch làm việc từ thứ Hai đến thứ Sáu, bỏ qua thứ Bảy và Chủ nhật.\nNgày xảy ra sự kiện là ngày 0.\nVí dụ, nếu một giao dịch thanh toán thất bại vào thứ Sáu, ngày làm việc thứ nhất là thứ Hai kế tiếp và ngày làm việc thứ ba là thứ Tư.",
+      "signature": "8f0d3a800463e03859f7579ab7dc34dc92b78100ef17ae3a19813a22476fc5bc",
+      "ok": true
+    },
+    {
+      "uid": "extra-2",
+      "ms": 6577.535,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "joined",
+      "fallback": null,
+      "sources": [
+        "refund#destination"
+      ],
+      "answer": "Tra cứu Nguồn thanh toán trên biên nhận gốc để xác định nơi nhận khoản hoàn. Khoản trả từ số dư ví quay về ví. Khoản trả trực tiếp qua tài khoản liên kết quay về tài khoản ban đầu. Đổi nguồn ưu tiên sau khi mua hàng không chuyển khoản hoàn sang nguồn mới.\nNếu nguồn gốc đã bị gỡ liên kết, chọn Trợ giúp trong bản ghi Hoàn tiền để mở yêu cầu đối chiếu. Đính kèm mã đơn mẫu và mã giao dịch ban đầu trong hồ sơ mô phỏng.",
+      "signature": "61b4dc82d30a34db4254e92ef18143e04579af72ab8187a63dbb4ceec2ab2a67",
+      "ok": true
+    }
+  ]
+}

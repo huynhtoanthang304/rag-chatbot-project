@@ -1,0 +1,381 @@
+[
+  {
+    "id": "986c7f64658b4b769ebc2d82be945344",
+    "timestamp": 1797280461.0987177,
+    "stages": {
+      "response_cache": 0.01,
+      "queue": 0.007,
+      "rewrite": 0.236,
+      "query_cache": 0.007,
+      "bm25": 1.732,
+      "semantic": 127.889,
+      "context": 0.091,
+      "generation": 3758.973,
+      "render": 1.09
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 243,
+        "output": 8,
+        "load": 111.76,
+        "prefill": 2674.53,
+        "decode": 482.572,
+        "total": 3417.84
+      }
+    ],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 30.7118,
+    "checks": [
+      {
+        "doc": "transfer#reset",
+        "score": 7.08126,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "miss",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "transfer#reset"
+    ],
+    "ms": 3898.731,
+    "wall_ms": 3931.311,
+    "uid": "extra-11",
+    "signature": "ce8ecc44df191be89daaa9653151dd523730a3b4b8a6f0f11476048ecc9886ff",
+    "ok": true
+  },
+  {
+    "id": "0400b7356b254f3e8c8e22f7fb3d9c63",
+    "timestamp": 1797280465.0301194,
+    "stages": {
+      "response_cache": 0.01,
+      "queue": 0.01,
+      "rewrite": 0.095,
+      "query_cache": 0.006,
+      "bm25": 1.091,
+      "semantic": 89.317,
+      "context": 0.172,
+      "generation": 4274.229,
+      "render": 1.979
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 256,
+        "output": 16,
+        "load": 107.337,
+        "prefill": 2729.338,
+        "decode": 975.681,
+        "total": 3954.629
+      }
+    ],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 27.1187,
+    "checks": [
+      {
+        "doc": "transfer#limits",
+        "score": 8.49834,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "miss",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "transfer#limits"
+    ],
+    "ms": 4378.264,
+    "wall_ms": 4430.968,
+    "uid": "extra-12",
+    "signature": "4a28e78f4ae727dbe88994c82be3da9b97a0e1d8b66423a2a28d199d4d365c46",
+    "ok": true
+  },
+  {
+    "id": "96571cac717149c9ab9286ace19416c0",
+    "timestamp": 1797280469.4613888,
+    "stages": {
+      "response_cache": 0.007,
+      "queue": 0.006,
+      "rewrite": 0.458,
+      "query_cache": 0.007
+    },
+    "calls": [],
+    "status": "ok",
+    "query_cache": "miss",
+    "cache": "miss",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 11.676,
+    "wall_ms": 21.573,
+    "uid": "extra-13",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "1eb58246d5aa4841b320a094acdbc6d5",
+    "timestamp": 1797280469.4825232,
+    "stages": {
+      "response_cache": 0.009,
+      "queue": 0.009,
+      "rewrite": 0.043,
+      "query_cache": 0.004,
+      "bm25": 0.845
+    },
+    "calls": [],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 15.3231,
+    "cache": "miss",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 5.143,
+    "wall_ms": 13.421,
+    "uid": "extra-14",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "20bb165c16ff4b5289df6b46c5f5f574",
+    "timestamp": 1797280469.4960806,
+    "stages": {
+      "response_cache": 0.004,
+      "queue": 0.005,
+      "rewrite": 0.028,
+      "query_cache": 0.004,
+      "bm25": 0.623,
+      "semantic": 69.326,
+      "verification": 4496.543,
+      "context": 0.375
+    },
+    "calls": [
+      {
+        "stage": "verification",
+        "prompt": 213,
+        "output": 8,
+        "load": 108.142,
+        "prefill": 3078.736,
+        "decode": 543.164,
+        "total": 4183.638
+      }
+    ],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 25.7625,
+    "checks": [
+      {
+        "doc": "qr",
+        "score": -0.27921,
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "cache": "miss",
+    "engine": "extractive",
+    "fallback": null,
+    "direct": true,
+    "sources": [
+      "qr"
+    ],
+    "ms": 4571.937,
+    "wall_ms": 4619.224,
+    "uid": "extra-15",
+    "signature": "858ee11afbcaccc4d60193fb8836f8cf0b9ba4d5f0f459ab13c04d8046a06a9f",
+    "ok": false
+  },
+  {
+    "id": "8bdeff3732b34b61af288c88969c0c09",
+    "timestamp": 1797280474.1159046,
+    "stages": {
+      "response_cache": 0.008,
+      "queue": 0.008,
+      "rewrite": 0.048,
+      "query_cache": 0.007,
+      "bm25": 0.961,
+      "semantic": 118.327,
+      "verification": 4517.211,
+      "context": 0.116,
+      "generation": 5661.279,
+      "render": 0.766
+    },
+    "calls": [
+      {
+        "stage": "verification",
+        "prompt": 330,
+        "output": 8,
+        "load": 101.754,
+        "prefill": 3012.556,
+        "decode": 615.185,
+        "total": 4178.364
+      },
+      {
+        "stage": "generation",
+        "prompt": 266,
+        "output": 8,
+        "load": 133.839,
+        "prefill": 4272.525,
+        "decode": 668.721,
+        "total": 5246.222
+      }
+    ],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 13.8052,
+    "checks": [
+      {
+        "doc": "funding#matrix",
+        "score": -3.7288,
+        "verified": true,
+        "accepted": true,
+        "evidence": 1,
+        "reason": "supported"
+      }
+    ],
+    "cache": "miss",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "funding#matrix"
+    ],
+    "ms": 10317.862,
+    "wall_ms": 10370.187,
+    "uid": "extra-16",
+    "signature": "4f194d616df731264fcaadde62e8a17fdf80c444c247a310d3f25be3ee2ae07a",
+    "ok": false
+  },
+  {
+    "id": "2d0999398b3d43f7971496ca10b01766",
+    "timestamp": 1797280484.486458,
+    "stages": {
+      "response_cache": 0.008,
+      "queue": 0.006,
+      "rewrite": 0.053,
+      "query_cache": 0.005,
+      "bm25": 0.771,
+      "semantic": 165.382
+    },
+    "calls": [],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 8.3082,
+    "checks": [
+      {
+        "doc": "funding#matrix",
+        "score": -6.51659,
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "cache": "miss",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 171.415,
+    "wall_ms": 183.623,
+    "uid": "extra-17",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "8aafe9b5a75f43d7b99f213bf662f8a6",
+    "timestamp": 1797280484.669847,
+    "stages": {
+      "response_cache": 0.007,
+      "queue": 0.006,
+      "rewrite": 0.081,
+      "query_cache": 0.006,
+      "bm25": 0.67
+    },
+    "calls": [],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 9.4543,
+    "cache": "miss",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 8.929,
+    "wall_ms": 17.637,
+    "uid": "extra-18",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "52858d1c126944f08d797ab128a1b8ad",
+    "timestamp": 1797280484.6879091,
+    "stages": {
+      "response_cache": 0.006,
+      "queue": 0.008,
+      "rewrite": 0.044,
+      "query_cache": 0.005,
+      "bm25": 2.505
+    },
+    "calls": [],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 32.5686,
+    "cache": "miss",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 6.738,
+    "wall_ms": 15.965,
+    "uid": "extra-19",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": true
+  },
+  {
+    "id": "936a24cdb5b44c2bbd1d56d696d36dee",
+    "timestamp": 1797280484.7039278,
+    "stages": {
+      "response_cache": 0.007,
+      "queue": 0.006,
+      "rewrite": 0.037,
+      "query_cache": 0.004,
+      "bm25": 0.98,
+      "semantic": 57.345,
+      "context": 0.48
+    },
+    "calls": [],
+    "status": "ok",
+    "query_cache": "miss",
+    "bm25_top": 28.6802,
+    "checks": [
+      {
+        "doc": "water",
+        "score": -2.81555,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "miss",
+    "engine": "extractive",
+    "fallback": null,
+    "direct": true,
+    "sources": [
+      "water"
+    ],
+    "ms": 72.366,
+    "wall_ms": 82.738,
+    "uid": "extra-20",
+    "signature": "8c6da1f4c4612af7197e4ed5c5eceec0bed2869490cd004c05eb70fe3a0bae42",
+    "ok": false
+  }
+]

@@ -1,0 +1,652 @@
+{
+  "sha256": {
+    "finmate_export.json": "403f307016733d8a37cd32092d4e86e819c3ec84357aa171ff380d3255986d6a",
+    "eval.tsv": "79f63eb3a43f36e44adb6abc4a4f61abf7b9e40582e0986014bb81be693ef7ab",
+    "eval-long.tsv": "2e5153d9a114a0800e89213b869023ef7043b129b151d939add537b61b02d795",
+    "dev-extra.tsv": "718346c8e59c7da3251ba519e9ed737424e3d906d790f0fa4deb3d77be899000",
+    "test.tsv": "da11502110a0295ba1e41fedd37f92c5abd8fb1c3231aec571d8dc2255d5f942"
+  },
+  "rows": [
+    {
+      "id": 1,
+      "question": "Hệ thống lưu hóa đơn dựa trên bộ ba thông tin nào?",
+      "doc": "bills#identity",
+      "reference": [
+        "Danh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ."
+      ],
+      "context": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê. Danh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ. Tên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị. Đổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.\nDịch vụ: Điện · Thông tin dùng tra cứu: Mã khách hàng điện lực · Thông tin cần đối chiếu trước khi trả: Kỳ điện và địa chỉ sử dụng\nDịch vụ: Nước · Thông tin dùng tra cứu: Mã danh bộ · Thông tin cần đối chiếu trước khi trả: Kỳ ghi chỉ số và điểm cấp nước\nDịch vụ: Internet · Thông tin dùng tra cứu: Mã hợp đồng · Thông tin cần đối chiếu trước khi trả: Kỳ cước và gói dịch vụ",
+      "retrieved": [
+        "bills#identity"
+      ],
+      "max_dev_overlap": 0.516
+    },
+    {
+      "id": 2,
+      "question": "Đổi tên gợi nhớ Nhà cũ sang Nhà mới thì mã hợp đồng có đổi theo không?",
+      "doc": "bills#identity",
+      "reference": [
+        "Tên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị.",
+        "Đổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu."
+      ],
+      "context": "Một địa chỉ có thể có nhiều hợp đồng, chẳng hạn hợp đồng điện của chủ nhà và hợp đồng Internet của người thuê. Danh sách hóa đơn lưu theo bộ ba nhà cung cấp, mã khách hàng và loại dịch vụ. Tên gợi nhớ do người dùng đặt chỉ phục vụ hiển thị. Đổi tên “Nhà cũ” thành “Nhà mới” không cập nhật mã hợp đồng đang được tra cứu.\nDịch vụ: Điện · Thông tin dùng tra cứu: Mã khách hàng điện lực · Thông tin cần đối chiếu trước khi trả: Kỳ điện và địa chỉ sử dụng\nDịch vụ: Nước · Thông tin dùng tra cứu: Mã danh bộ · Thông tin cần đối chiếu trước khi trả: Kỳ ghi chỉ số và điểm cấp nước\nDịch vụ: Internet · Thông tin dùng tra cứu: Mã hợp đồng · Thông tin cần đối chiếu trước khi trả: Kỳ cước và gói dịch vụ",
+      "retrieved": [
+        "bills#identity"
+      ],
+      "max_dev_overlap": 0.508
+    },
+    {
+      "id": 3,
+      "question": "Đã thanh toán thành công, thông tin khớp nhưng vẫn báo nợ thì chờ mấy phút mới kiểm tra đồng bộ?",
+      "doc": "bills#pending",
+      "reference": [
+        "Nếu giao dịch đã thành công, đối chiếu mã hợp đồng, kỳ thu và số tiền.",
+        "Với ba giá trị đều khớp, chọn Kiểm tra đồng bộ trong giao dịch gốc sau 60 phút nếu công nợ vẫn chưa thay đổi."
+      ],
+      "context": "Trong thời gian đồng bộ, trạng thái trên cổng của nhà cung cấp có thể cập nhật sau lịch sử ví. Nếu giao dịch đã thành công, đối chiếu mã hợp đồng, kỳ thu và số tiền. Với ba giá trị đều khớp, chọn Kiểm tra đồng bộ trong giao dịch gốc sau 60 phút nếu công nợ vẫn chưa thay đổi.\nLưu ý: Một kỳ thu khác còn mở không đồng nghĩa với việc thanh toán trước đó thất bại. Cần kiểm tra từng kỳ riêng trước khi lập yêu cầu đối chiếu.",
+      "retrieved": [
+        "bills#pending"
+      ],
+      "max_dev_overlap": 0.487
+    },
+    {
+      "id": 4,
+      "question": "Có kỳ thu khác còn mở, có thể kết luận lần trả trước thất bại không?",
+      "doc": "bills#pending",
+      "reference": [
+        "Lưu ý: Một kỳ thu khác còn mở không đồng nghĩa với việc thanh toán trước đó thất bại.",
+        "Cần kiểm tra từng kỳ riêng trước khi lập yêu cầu đối chiếu."
+      ],
+      "context": "Trong thời gian đồng bộ, trạng thái trên cổng của nhà cung cấp có thể cập nhật sau lịch sử ví. Nếu giao dịch đã thành công, đối chiếu mã hợp đồng, kỳ thu và số tiền. Với ba giá trị đều khớp, chọn Kiểm tra đồng bộ trong giao dịch gốc sau 60 phút nếu công nợ vẫn chưa thay đổi.\nLưu ý: Một kỳ thu khác còn mở không đồng nghĩa với việc thanh toán trước đó thất bại. Cần kiểm tra từng kỳ riêng trước khi lập yêu cầu đối chiếu.",
+      "retrieved": [
+        "bills#pending"
+      ],
+      "max_dev_overlap": 0.523
+    },
+    {
+      "id": 5,
+      "question": "Đơn 250.000 đồng được hoàn 40.000 rồi 60.000 thì còn lại bao nhiêu?",
+      "doc": "refund#partial",
+      "reference": [
+        "Ví dụ, một đơn hàng 250.000 đồng được hoàn hai lần tương ứng 40.000 đồng và 60.000 đồng.",
+        "Tổng số tiền đã hoàn là 100.000 đồng và phần còn lại của đơn là 150.000 đồng."
+      ],
+      "context": "Ví dụ, một đơn hàng 250.000 đồng được hoàn hai lần tương ứng 40.000 đồng và 60.000 đồng. Tổng số tiền đã hoàn là 100.000 đồng và phần còn lại của đơn là 150.000 đồng. Khi kiểm tra, chỉ cộng các dòng có trạng thái Đã hoàn và cùng mã đơn gốc.\nMỗi dòng hoàn có mã riêng. Nếu cùng một mã hoàn xuất hiện trong thông báo và trong lịch sử, chỉ ghi nhận mã đó một lần.",
+      "retrieved": [
+        "refund#partial"
+      ],
+      "max_dev_overlap": 0.495
+    },
+    {
+      "id": 6,
+      "question": "Cùng mã hoàn xuất hiện cả ở lịch sử lẫn thông báo, phải cộng các dòng hoàn thế nào?",
+      "doc": "refund#partial",
+      "reference": [
+        "Khi kiểm tra, chỉ cộng các dòng có trạng thái Đã hoàn và cùng mã đơn gốc.",
+        "Nếu cùng một mã hoàn xuất hiện trong thông báo và trong lịch sử, chỉ ghi nhận mã đó một lần."
+      ],
+      "context": "Ví dụ, một đơn hàng 250.000 đồng được hoàn hai lần tương ứng 40.000 đồng và 60.000 đồng. Tổng số tiền đã hoàn là 100.000 đồng và phần còn lại của đơn là 150.000 đồng. Khi kiểm tra, chỉ cộng các dòng có trạng thái Đã hoàn và cùng mã đơn gốc.\nMỗi dòng hoàn có mã riêng. Nếu cùng một mã hoàn xuất hiện trong thông báo và trong lịch sử, chỉ ghi nhận mã đó một lần.",
+      "retrieved": [
+        "refund#partial"
+      ],
+      "max_dev_overlap": 0.489
+    },
+    {
+      "id": 7,
+      "question": "nhan 2 thong bao cung ma fm thi co phai tra tien hai lan khong",
+      "doc": "qr#double",
+      "reference": [
+        "Hai thông báo mang cùng mã FM chỉ phản ánh một giao dịch."
+      ],
+      "context": "Hai thông báo mang cùng mã FM chỉ phản ánh một giao dịch. Hai mã FM khác nhau cần được kiểm tra thêm theo mã đơn, tên cửa hàng, số tiền và kết quả cuối cùng. Trong tình huống hai lần thanh toán đều thành công nhưng chỉ có một đơn hàng, mở Chi tiết và chọn Báo giao dịch trùng.\nGhi nhận mã của lần thanh toán thứ nhất trong trường Giao dịch gốc.\nĐiền mã còn lại vào trường Giao dịch cần đối chiếu.\nKiểm tra mã đơn trên cả hai biên nhận rồi chọn Gửi yêu cầu.",
+      "retrieved": [
+        "qr#double"
+      ],
+      "max_dev_overlap": 0.585
+    },
+    {
+      "id": 8,
+      "question": "Hai mã FM khác nhau cần đối chiếu những trường nào để biết có trùng thanh toán?",
+      "doc": "qr#double",
+      "reference": [
+        "Hai mã FM khác nhau cần được kiểm tra thêm theo mã đơn, tên cửa hàng, số tiền và kết quả cuối cùng."
+      ],
+      "context": "Hai thông báo mang cùng mã FM chỉ phản ánh một giao dịch. Hai mã FM khác nhau cần được kiểm tra thêm theo mã đơn, tên cửa hàng, số tiền và kết quả cuối cùng. Trong tình huống hai lần thanh toán đều thành công nhưng chỉ có một đơn hàng, mở Chi tiết và chọn Báo giao dịch trùng.\nGhi nhận mã của lần thanh toán thứ nhất trong trường Giao dịch gốc.\nĐiền mã còn lại vào trường Giao dịch cần đối chiếu.\nKiểm tra mã đơn trên cả hai biên nhận rồi chọn Gửi yêu cầu.",
+      "retrieved": [
+        "qr#double"
+      ],
+      "max_dev_overlap": 0.514
+    },
+    {
+      "id": 9,
+      "question": "Đơn 85 nghìn có một lần lỗi một lần thành công thì lần nào có biên nhận hoàn tất?",
+      "doc": "qr#counter",
+      "reference": [
+        "Một đơn hàng trị giá 85.000 đồng tạo ra hai mã giao dịch.",
+        "Mã thứ nhất ghi Thất bại, mã thứ hai ghi Thành công.",
+        "Chỉ lần thanh toán 85.000 đồng thành công mới có biên nhận hoàn tất."
+      ],
+      "context": "Một đơn hàng trị giá 85.000 đồng tạo ra hai mã giao dịch. Mã thứ nhất ghi Thất bại, mã thứ hai ghi Thành công. Chỉ lần thanh toán 85.000 đồng thành công mới có biên nhận hoàn tất. Nếu khoản trừ của lần thất bại chưa được hoàn, tra cứu theo chính mã thất bại và quy trình hoàn tiền, không tạo yêu cầu thanh toán trùng.",
+      "retrieved": [
+        "qr#counter"
+      ],
+      "max_dev_overlap": 0.471
+    },
+    {
+      "id": 10,
+      "question": "Lần đầu lỗi còn lần sau thành công, tiền lần lỗi chưa về thì tra cứu theo mã nào?",
+      "doc": "qr#counter",
+      "reference": [
+        "Nếu khoản trừ của lần thất bại chưa được hoàn, tra cứu theo chính mã thất bại và quy trình hoàn tiền, không tạo yêu cầu thanh toán trùng."
+      ],
+      "context": "Một đơn hàng trị giá 85.000 đồng tạo ra hai mã giao dịch. Mã thứ nhất ghi Thất bại, mã thứ hai ghi Thành công. Chỉ lần thanh toán 85.000 đồng thành công mới có biên nhận hoàn tất. Nếu khoản trừ của lần thất bại chưa được hoàn, tra cứu theo chính mã thất bại và quy trình hoàn tiền, không tạo yêu cầu thanh toán trùng.",
+      "retrieved": [
+        "qr#counter"
+      ],
+      "max_dev_overlap": 0.507
+    },
+    {
+      "id": 11,
+      "question": "Thay tên hiển thị có cần định danh lại hay thay đổi hạn mức ví không?",
+      "doc": "verify#profile",
+      "reference": [
+        "Tên đã xác minh là giá trị dùng để đối chiếu chủ tài khoản ngân hàng trong bản mô phỏng.",
+        "Chỉnh sửa tên hiển thị không gửi lại hồ sơ định danh và không thay đổi hạn mức của ví."
+      ],
+      "context": "Tên hiển thị giúp phân biệt các ví khi tìm kiếm trong danh sách bạn bè. Tên đã xác minh là giá trị dùng để đối chiếu chủ tài khoản ngân hàng trong bản mô phỏng. Chỉnh sửa tên hiển thị không gửi lại hồ sơ định danh và không thay đổi hạn mức của ví.\nTrường thông tin: Biệt danh · Nơi cập nhật: Chỉnh sửa hồ sơ · Tác động đến hồ sơ: Chỉ đổi tên hiển thị\nTrường thông tin: Họ tên đã xác minh · Nơi cập nhật: Điều chỉnh thông tin định danh · Tác động đến hồ sơ: Cần xét duyệt lại\nTrường thông tin: Ảnh đại diện · Nơi cập nhật: Trang Cá nhân · Tác động đến hồ sơ: Không thay ảnh đối chiếu",
+      "retrieved": [
+        "verify#profile"
+      ],
+      "max_dev_overlap": 0.517
+    },
+    {
+      "id": 12,
+      "question": "Cập nhật ảnh đại diện có thay luôn ảnh đối chiếu không?",
+      "doc": "verify#profile",
+      "reference": [
+        "Trường thông tin: Ảnh đại diện · Nơi cập nhật: Trang Cá nhân · Tác động đến hồ sơ: Không thay ảnh đối chiếu"
+      ],
+      "context": "Tên hiển thị giúp phân biệt các ví khi tìm kiếm trong danh sách bạn bè. Tên đã xác minh là giá trị dùng để đối chiếu chủ tài khoản ngân hàng trong bản mô phỏng. Chỉnh sửa tên hiển thị không gửi lại hồ sơ định danh và không thay đổi hạn mức của ví.\nTrường thông tin: Biệt danh · Nơi cập nhật: Chỉnh sửa hồ sơ · Tác động đến hồ sơ: Chỉ đổi tên hiển thị\nTrường thông tin: Họ tên đã xác minh · Nơi cập nhật: Điều chỉnh thông tin định danh · Tác động đến hồ sơ: Cần xét duyệt lại\nTrường thông tin: Ảnh đại diện · Nơi cập nhật: Trang Cá nhân · Tác động đến hồ sơ: Không thay ảnh đối chiếu",
+      "retrieved": [
+        "verify#profile"
+      ],
+      "max_dev_overlap": 0.522
+    },
+    {
+      "id": 13,
+      "question": "mình gửi ảnh căn cước thật vào khung chat để xác thực thử đc ko",
+      "doc": "verify#flow",
+      "reference": [
+        "Không nhập dữ liệu cá nhân hoặc gửi ảnh giấy tờ thật vào chatbot."
+      ],
+      "context": "Để thử quy trình xác thực, mở Cá nhân và chọn Xác thực tài khoản. Dùng thẻ mẫu mặt trước, mặt sau và kết quả đối chiếu khuôn mặt do kịch bản cung cấp. Không nhập dữ liệu cá nhân hoặc gửi ảnh giấy tờ thật vào chatbot.\nKiểm tra các trường đọc từ thẻ mẫu và trạng thái của từng mặt.\nĐối chiếu giá trị hiển thị với bộ dữ liệu mẫu, đánh dấu trường bị đọc sai.\nChọn Gửi hồ sơ và lưu mã hồ sơ trên màn hình xác nhận.",
+      "retrieved": [
+        "verify#flow"
+      ],
+      "max_dev_overlap": 0.468
+    },
+    {
+      "id": 14,
+      "question": "Chọn Gửi hồ sơ xong mình cần lưu gì trên màn hình xác nhận?",
+      "doc": "verify#flow",
+      "reference": [
+        "Chọn Gửi hồ sơ và lưu mã hồ sơ trên màn hình xác nhận."
+      ],
+      "context": "Để thử quy trình xác thực, mở Cá nhân và chọn Xác thực tài khoản. Dùng thẻ mẫu mặt trước, mặt sau và kết quả đối chiếu khuôn mặt do kịch bản cung cấp. Không nhập dữ liệu cá nhân hoặc gửi ảnh giấy tờ thật vào chatbot.\nKiểm tra các trường đọc từ thẻ mẫu và trạng thái của từng mặt.\nĐối chiếu giá trị hiển thị với bộ dữ liệu mẫu, đánh dấu trường bị đọc sai.\nChọn Gửi hồ sơ và lưu mã hồ sơ trên màn hình xác nhận.",
+      "retrieved": [
+        "verify#flow"
+      ],
+      "max_dev_overlap": 0.511
+    },
+    {
+      "id": 15,
+      "question": "ten chu tai khoan viet hoa va du khoang trang thi doi chieu the nao",
+      "doc": "bank#link",
+      "reference": [
+        "Khi đối chiếu tên, hệ thống bỏ khoảng trắng lặp và không phân biệt chữ hoa chữ thường.",
+        "Thứ tự họ tên vẫn phải khớp với hồ sơ đã xác thực."
+      ],
+      "context": "Trong Nguồn tiền, chọn Thêm ngân hàng và chọn ngân hàng mẫu. Khi đối chiếu tên, hệ thống bỏ khoảng trắng lặp và không phân biệt chữ hoa chữ thường. Thứ tự họ tên vẫn phải khớp với hồ sơ đã xác thực. Tên hiển thị trên trang cá nhân không tham gia bước đối chiếu này.\nNếu kết quả là Không khớp chủ tài khoản, mở Hồ sơ định danh để xem lại tên đã xác minh. Đổi biệt danh của ví không làm thay đổi kết quả kiểm tra chủ tài khoản.",
+      "retrieved": [
+        "bank#link"
+      ],
+      "max_dev_overlap": 0.556
+    },
+    {
+      "id": 16,
+      "question": "Liên kết báo không khớp chủ tài khoản, sửa biệt danh có giải quyết được không?",
+      "doc": "bank#link",
+      "reference": [
+        "Nếu kết quả là Không khớp chủ tài khoản, mở Hồ sơ định danh để xem lại tên đã xác minh.",
+        "Đổi biệt danh của ví không làm thay đổi kết quả kiểm tra chủ tài khoản."
+      ],
+      "context": "Trong Nguồn tiền, chọn Thêm ngân hàng và chọn ngân hàng mẫu. Khi đối chiếu tên, hệ thống bỏ khoảng trắng lặp và không phân biệt chữ hoa chữ thường. Thứ tự họ tên vẫn phải khớp với hồ sơ đã xác thực. Tên hiển thị trên trang cá nhân không tham gia bước đối chiếu này.\nNếu kết quả là Không khớp chủ tài khoản, mở Hồ sơ định danh để xem lại tên đã xác minh. Đổi biệt danh của ví không làm thay đổi kết quả kiểm tra chủ tài khoản.",
+      "retrieved": [
+        "bank#link"
+      ],
+      "max_dev_overlap": 0.521
+    },
+    {
+      "id": 17,
+      "question": "Gỡ tài khoản liên kết khi còn lệnh đang chờ thì cần kiểm tra gì trước?",
+      "doc": "bank#unlink",
+      "reference": [
+        "Kiểm tra danh sách lệnh chưa hoàn tất của riêng nguồn đó.",
+        "Khi không còn lệnh chờ, chọn Hủy liên kết và xác nhận."
+      ],
+      "context": "Mở Nguồn tiền và chọn đúng tài khoản theo đuôi số hiển thị.\nKiểm tra danh sách lệnh chưa hoàn tất của riêng nguồn đó.\nKhi không còn lệnh chờ, chọn Hủy liên kết và xác nhận.\nNếu vừa gỡ nguồn mặc định, chọn lại tài khoản ưu tiên ở lần thanh toán kế tiếp.\nLưu ý: Hủy liên kết giữ nguyên các biên nhận đã tạo. Lịch sử vẫn ghi tên nguồn ở thời điểm giao dịch, kể cả sau khi tài khoản được liên kết lại.",
+      "retrieved": [
+        "bank#unlink"
+      ],
+      "max_dev_overlap": 0.512
+    },
+    {
+      "id": 18,
+      "question": "Liên kết lại tài khoản vừa gỡ thì biên nhận cũ còn ghi tên nguồn ban đầu không?",
+      "doc": "bank#unlink",
+      "reference": [
+        "Lưu ý: Hủy liên kết giữ nguyên các biên nhận đã tạo.",
+        "Lịch sử vẫn ghi tên nguồn ở thời điểm giao dịch, kể cả sau khi tài khoản được liên kết lại."
+      ],
+      "context": "Mở Nguồn tiền và chọn đúng tài khoản theo đuôi số hiển thị.\nKiểm tra danh sách lệnh chưa hoàn tất của riêng nguồn đó.\nKhi không còn lệnh chờ, chọn Hủy liên kết và xác nhận.\nNếu vừa gỡ nguồn mặc định, chọn lại tài khoản ưu tiên ở lần thanh toán kế tiếp.\nLưu ý: Hủy liên kết giữ nguyên các biên nhận đã tạo. Lịch sử vẫn ghi tên nguồn ở thời điểm giao dịch, kể cả sau khi tài khoản được liên kết lại.",
+      "retrieved": [
+        "bank#unlink"
+      ],
+      "max_dev_overlap": 0.583
+    },
+    {
+      "id": 19,
+      "question": "Thấy tài khoản trong Nguồn tiền nhưng sang màn hình rút lại không thấy, cần điều kiện nào?",
+      "doc": "funding#channels",
+      "reference": [
+        "Danh sách Nguồn tiền hiển thị cả tài khoản vừa thêm và tài khoản đã xác minh.",
+        "Màn hình Rút tiền chỉ liệt kê tài khoản cùng tên với chủ ví, có trạng thái Hoạt động và hỗ trợ nhận khoản rút."
+      ],
+      "context": "Danh sách Nguồn tiền hiển thị cả tài khoản vừa thêm và tài khoản đã xác minh. Màn hình Rút tiền chỉ liệt kê tài khoản cùng tên với chủ ví, có trạng thái Hoạt động và hỗ trợ nhận khoản rút. Vì thế, tài khoản hiện ở màn hình đầu chưa chắc đã xuất hiện ở màn hình sau.\nLưu ý: Trong ví mô phỏng, nạp và rút có hai bộ đếm riêng. Rút một khoản vừa nạp không khôi phục phần hạn mức nạp đã sử dụng.",
+      "retrieved": [
+        "funding#channels"
+      ],
+      "max_dev_overlap": 0.511
+    },
+    {
+      "id": 20,
+      "question": "Rút ngay khoản mới nạp có lấy lại được hạn mức nạp đã dùng hôm nay không?",
+      "doc": "funding#channels",
+      "reference": [
+        "Lưu ý: Trong ví mô phỏng, nạp và rút có hai bộ đếm riêng.",
+        "Rút một khoản vừa nạp không khôi phục phần hạn mức nạp đã sử dụng."
+      ],
+      "context": "Danh sách Nguồn tiền hiển thị cả tài khoản vừa thêm và tài khoản đã xác minh. Màn hình Rút tiền chỉ liệt kê tài khoản cùng tên với chủ ví, có trạng thái Hoạt động và hỗ trợ nhận khoản rút. Vì thế, tài khoản hiện ở màn hình đầu chưa chắc đã xuất hiện ở màn hình sau.\nLưu ý: Trong ví mô phỏng, nạp và rút có hai bộ đếm riêng. Rút một khoản vừa nạp không khôi phục phần hạn mức nạp đã sử dụng.",
+      "retrieved": [
+        "cashin-limit"
+      ],
+      "max_dev_overlap": 0.489
+    },
+    {
+      "id": 21,
+      "question": "Phí rút được lấy riêng từ ví hay khấu trừ vào tiền gốc gửi về ngân hàng?",
+      "doc": "funding#matrix",
+      "reference": [
+        "Phí rút trừ từ ví ngoài khoản gốc chuyển về ngân hàng."
+      ],
+      "context": "Thao tác: Nạp từ ngân hàng liên kết · Hạn mức mỗi ngày: 20.000.000 đồng · Phí mỗi lần thành công: Miễn phí\nThao tác: Rút về tài khoản cùng tên · Hạn mức mỗi ngày: 5.000.000 đồng · Phí mỗi lần thành công: 1.000 đồng\nSố tiền nạp tối thiểu mỗi lệnh là 10.000 đồng. Hạn mức ngày áp dụng trên toàn ví, cộng các tài khoản liên kết và đặt lại lúc 0 giờ theo giờ Việt Nam. Phí rút trừ từ ví ngoài khoản gốc chuyển về ngân hàng.",
+      "retrieved": [
+        "funding#matrix"
+      ],
+      "max_dev_overlap": 0.515
+    },
+    {
+      "id": 22,
+      "question": "Hạn mức nạp rút áp dụng từng tài khoản hay trên toàn ví và đặt lại lúc nào?",
+      "doc": "funding#matrix",
+      "reference": [
+        "Hạn mức ngày áp dụng trên toàn ví, cộng các tài khoản liên kết và đặt lại lúc 0 giờ theo giờ Việt Nam."
+      ],
+      "context": "Thao tác: Nạp từ ngân hàng liên kết · Hạn mức mỗi ngày: 20.000.000 đồng · Phí mỗi lần thành công: Miễn phí\nThao tác: Rút về tài khoản cùng tên · Hạn mức mỗi ngày: 5.000.000 đồng · Phí mỗi lần thành công: 1.000 đồng\nSố tiền nạp tối thiểu mỗi lệnh là 10.000 đồng. Hạn mức ngày áp dụng trên toàn ví, cộng các tài khoản liên kết và đặt lại lúc 0 giờ theo giờ Việt Nam. Phí rút trừ từ ví ngoài khoản gốc chuyển về ngân hàng.",
+      "retrieved": [
+        "funding#matrix"
+      ],
+      "max_dev_overlap": 0.496
+    },
+    {
+      "id": 23,
+      "question": "thoat ra roi mo lai man hinh xac minh thi dong ho gui lai ma co dem lai tu dau ko",
+      "doc": "profile#otp",
+      "reference": [
+        "Nếu người dùng quay lại màn hình trước rồi mở lại phần xác minh, bộ đếm vẫn chạy từ thời điểm gửi mã, không bắt đầu lại từ lúc mở màn hình."
+      ],
+      "context": "Nút Gửi lại mã trong mô phỏng được bật sau 60 giây kể từ lần gửi gần nhất. Nếu người dùng quay lại màn hình trước rồi mở lại phần xác minh, bộ đếm vẫn chạy từ thời điểm gửi mã, không bắt đầu lại từ lúc mở màn hình.\nTrạng thái: Đang đếm ngược · Thông tin trên màn hình: Số giây còn lại · Thao tác trong bản mẫu: Chờ hết bộ đếm\nTrạng thái: Đã hết thời gian chờ · Thông tin trên màn hình: Gửi lại mã · Thao tác trong bản mẫu: Yêu cầu tin nhắn mới\nTrạng thái: Số điện thoại không khớp · Thông tin trên màn hình: Đuôi số đăng ký · Thao tác trong bản mẫu: Kiểm tra thông tin hồ sơ\nLưu ý: Chatbot không nhận hoặc xác minh mã đăng nhập. Hội thoại chỉ giải thích các trạng thái trên giao diện giả lập.",
+      "retrieved": [
+        "profile#otp"
+      ],
+      "max_dev_overlap": 0.533
+    },
+    {
+      "id": 24,
+      "question": "Chatbot có xác minh hộ mình mã đăng nhập vừa nhận không?",
+      "doc": "profile#otp",
+      "reference": [
+        "Lưu ý: Chatbot không nhận hoặc xác minh mã đăng nhập."
+      ],
+      "context": "Nút Gửi lại mã trong mô phỏng được bật sau 60 giây kể từ lần gửi gần nhất. Nếu người dùng quay lại màn hình trước rồi mở lại phần xác minh, bộ đếm vẫn chạy từ thời điểm gửi mã, không bắt đầu lại từ lúc mở màn hình.\nTrạng thái: Đang đếm ngược · Thông tin trên màn hình: Số giây còn lại · Thao tác trong bản mẫu: Chờ hết bộ đếm\nTrạng thái: Đã hết thời gian chờ · Thông tin trên màn hình: Gửi lại mã · Thao tác trong bản mẫu: Yêu cầu tin nhắn mới\nTrạng thái: Số điện thoại không khớp · Thông tin trên màn hình: Đuôi số đăng ký · Thao tác trong bản mẫu: Kiểm tra thông tin hồ sơ\nLưu ý: Chatbot không nhận hoặc xác minh mã đăng nhập. Hội thoại chỉ giải thích các trạng thái trên giao diện giả lập.",
+      "retrieved": [
+        "profile#otp"
+      ],
+      "max_dev_overlap": 0.547
+    },
+    {
+      "id": 25,
+      "question": "Bật lại thông báo có gửi bù những giao dịch lúc mình tắt không?",
+      "doc": "profile#channels",
+      "reference": [
+        "Bật thông báo trở lại không gửi bù toàn bộ thông báo trong khoảng đã tắt."
+      ],
+      "context": "Thông báo và lịch sử giao dịch là hai chế độ xem riêng. Khi tắt thông báo biến động số dư, các lần thanh toán sau đó vẫn xuất hiện trong Lịch sử. Bật thông báo trở lại không gửi bù toàn bộ thông báo trong khoảng đã tắt.\nVí dụ, nếu tắt thông báo lúc 08:00, thanh toán lúc 09:00 và bật lại lúc 10:00, giao dịch lúc 09:00 vẫn có thể được tìm bằng mã tham chiếu. Việc bật lại chỉ ảnh hưởng đến thông báo phát sinh sau 10:00.",
+      "retrieved": [
+        "profile#channels"
+      ],
+      "max_dev_overlap": 0.517
+    },
+    {
+      "id": 26,
+      "question": "Tắt báo biến động số dư rồi trả tiền thì lịch sử có ghi lại không?",
+      "doc": "profile#channels",
+      "reference": [
+        "Khi tắt thông báo biến động số dư, các lần thanh toán sau đó vẫn xuất hiện trong Lịch sử."
+      ],
+      "context": "Thông báo và lịch sử giao dịch là hai chế độ xem riêng. Khi tắt thông báo biến động số dư, các lần thanh toán sau đó vẫn xuất hiện trong Lịch sử. Bật thông báo trở lại không gửi bù toàn bộ thông báo trong khoảng đã tắt.\nVí dụ, nếu tắt thông báo lúc 08:00, thanh toán lúc 09:00 và bật lại lúc 10:00, giao dịch lúc 09:00 vẫn có thể được tìm bằng mã tham chiếu. Việc bật lại chỉ ảnh hưởng đến thông báo phát sinh sau 10:00.",
+      "retrieved": [
+        "alerts"
+      ],
+      "max_dev_overlap": 0.514
+    },
+    {
+      "id": 27,
+      "question": "Khóa khẩn cấp khi mất máy có xóa lịch sử và đóng hẳn ví không?",
+      "doc": "profile#freeze",
+      "reference": [
+        "Khóa ví khẩn cấp trong tình huống mất máy nhằm tạm dừng giao dịch đi.",
+        "Thao tác này không xóa lịch sử và không thay thế yêu cầu đóng tài khoản."
+      ],
+      "context": "Khóa ví khẩn cấp trong tình huống mất máy nhằm tạm dừng giao dịch đi. Thao tác này không xóa lịch sử và không thay thế yêu cầu đóng tài khoản. Khi cần xem lại một giao dịch cũ trong thời gian khóa, sử dụng kênh hỗ trợ giả lập cùng mã hồ sơ.\nĐóng tài khoản là quy trình riêng trong Cài đặt tài khoản. Hệ thống kiểm tra số dư, lệnh chờ và yêu cầu tra soát đang mở trước khi hiển thị bước cuối.",
+      "retrieved": [
+        "lock"
+      ],
+      "max_dev_overlap": 0.585
+    },
+    {
+      "id": 28,
+      "question": "Trong lúc ví bị khóa, cần xem giao dịch cũ qua kênh nào và dùng mã gì?",
+      "doc": "profile#freeze",
+      "reference": [
+        "Khi cần xem lại một giao dịch cũ trong thời gian khóa, sử dụng kênh hỗ trợ giả lập cùng mã hồ sơ."
+      ],
+      "context": "Khóa ví khẩn cấp trong tình huống mất máy nhằm tạm dừng giao dịch đi. Thao tác này không xóa lịch sử và không thay thế yêu cầu đóng tài khoản. Khi cần xem lại một giao dịch cũ trong thời gian khóa, sử dụng kênh hỗ trợ giả lập cùng mã hồ sơ.\nĐóng tài khoản là quy trình riêng trong Cài đặt tài khoản. Hệ thống kiểm tra số dư, lệnh chờ và yêu cầu tra soát đang mở trước khi hiển thị bước cuối.",
+      "retrieved": [
+        "profile#freeze"
+      ],
+      "max_dev_overlap": 0.444
+    },
+    {
+      "id": 29,
+      "question": "Ảnh chụp báo chuyển khoản thành công có đủ để đối chiếu bên kia đã được ghi có chưa?",
+      "doc": "trace#evidence",
+      "reference": [
+        "Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có.",
+        "Để đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo."
+      ],
+      "context": "Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có. Để đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo. Hai lệnh cùng số tiền trong một phút vẫn có hai mã giao dịch khác nhau.\nMở Lịch sử ở ví gửi, chọn ngày và lọc Chuyển tiền.\nMở đúng dòng có mã tham chiếu trùng với biên nhận.\nĐối chiếu Kênh nhận, thời gian ghi nhận và bốn số cuối tài khoản mẫu.\nĐọc trạng thái trong màn hình Chi tiết rồi chọn hành động phù hợp.",
+      "retrieved": [
+        "trace#evidence"
+      ],
+      "max_dev_overlap": 0.497
+    },
+    {
+      "id": 30,
+      "question": "khi doi chieu chuyen khoan phai xem may so cuoi tai khoan",
+      "doc": "trace#evidence",
+      "reference": [
+        "Đối chiếu Kênh nhận, thời gian ghi nhận và bốn số cuối tài khoản mẫu."
+      ],
+      "context": "Một ảnh chụp thông báo có thể được tạo trước khi ngân hàng đích ghi có. Để đối chiếu trong mô phỏng, dùng bản ghi trong Lịch sử thay vì chỉ đọc thông báo. Hai lệnh cùng số tiền trong một phút vẫn có hai mã giao dịch khác nhau.\nMở Lịch sử ở ví gửi, chọn ngày và lọc Chuyển tiền.\nMở đúng dòng có mã tham chiếu trùng với biên nhận.\nĐối chiếu Kênh nhận, thời gian ghi nhận và bốn số cuối tài khoản mẫu.\nĐọc trạng thái trong màn hình Chi tiết rồi chọn hành động phù hợp.",
+      "retrieved": [
+        "trace#evidence"
+      ],
+      "max_dev_overlap": 0.514
+    },
+    {
+      "id": 31,
+      "question": "Lệnh chuyển ghi nhận lúc 09:20 thì mấy giờ bắt đầu tra soát được?",
+      "doc": "trace#states",
+      "reference": [
+        "Mốc 30 phút tính từ lúc hệ thống ghi nhận lệnh, không tính từ lúc người dùng mở ứng dụng để kiểm tra.",
+        "Nếu lệnh chuyển lúc 09:20, mốc bắt đầu tra soát là 09:50 cùng ngày."
+      ],
+      "context": "Trạng thái: Đang xử lý · Điều kiện: Chưa đủ 30 phút · Bước tiếp theo: Theo dõi lệnh hiện tại\nTrạng thái: Đang xử lý · Điều kiện: Từ 30 phút và vẫn bị trừ tiền · Bước tiếp theo: Chọn Yêu cầu tra soát\nTrạng thái: Thành công · Điều kiện: Sau 30 phút bên nhận vẫn chưa thấy tiền · Bước tiếp theo: Gửi yêu cầu đối chiếu ghi có\nTrạng thái: Thất bại · Điều kiện: Số dư đã được khôi phục · Bước tiếp theo: Không cần tạo yêu cầu mới\nMốc 30 phút tính từ lúc hệ thống ghi nhận lệnh, không tính từ lúc người dùng mở ứng dụng để kiểm tra. Nếu lệnh chuyển lúc 09:20, mốc bắt đầu tra soát là 09:50 cùng ngày.",
+      "retrieved": [
+        "trace#states"
+      ],
+      "max_dev_overlap": 0.563
+    },
+    {
+      "id": 32,
+      "question": "Chuyển thất bại, số dư khôi phục rồi thì có phải gửi thêm yêu cầu không?",
+      "doc": "trace#states",
+      "reference": [
+        "Trạng thái: Thất bại · Điều kiện: Số dư đã được khôi phục · Bước tiếp theo: Không cần tạo yêu cầu mới"
+      ],
+      "context": "Trạng thái: Đang xử lý · Điều kiện: Chưa đủ 30 phút · Bước tiếp theo: Theo dõi lệnh hiện tại\nTrạng thái: Đang xử lý · Điều kiện: Từ 30 phút và vẫn bị trừ tiền · Bước tiếp theo: Chọn Yêu cầu tra soát\nTrạng thái: Thành công · Điều kiện: Sau 30 phút bên nhận vẫn chưa thấy tiền · Bước tiếp theo: Gửi yêu cầu đối chiếu ghi có\nTrạng thái: Thất bại · Điều kiện: Số dư đã được khôi phục · Bước tiếp theo: Không cần tạo yêu cầu mới\nMốc 30 phút tính từ lúc hệ thống ghi nhận lệnh, không tính từ lúc người dùng mở ứng dụng để kiểm tra. Nếu lệnh chuyển lúc 09:20, mốc bắt đầu tra soát là 09:50 cùng ngày.",
+      "retrieved": [
+        "trace#states"
+      ],
+      "max_dev_overlap": 0.517
+    },
+    {
+      "id": 33,
+      "question": "Đuôi tài khoản trên biên nhận khác với số mình muốn gửi, nên chọn mục báo lỗi nào?",
+      "doc": "trace#wrong",
+      "reference": [
+        "Nếu đuôi tài khoản trên biên nhận khác với tài khoản dự định gửi, dùng Báo chuyển nhầm trong Chi tiết."
+      ],
+      "context": "Nếu đuôi tài khoản trên biên nhận khác với tài khoản dự định gửi, dùng Báo chuyển nhầm trong Chi tiết. Quy trình này khác với báo chậm ghi có vì lệnh đã đến một tài khoản hợp lệ khác. FinMate chỉ ghi nhận và chuyển yêu cầu hỗ trợ, không tự động thu hồi khoản tiền đã chuyển.",
+      "retrieved": [
+        "trace#wrong"
+      ],
+      "max_dev_overlap": 0.548
+    },
+    {
+      "id": 34,
+      "question": "Báo nhầm người xong hệ thống có tự thu hồi khoản đã chuyển không?",
+      "doc": "trace#wrong",
+      "reference": [
+        "FinMate chỉ ghi nhận và chuyển yêu cầu hỗ trợ, không tự động thu hồi khoản tiền đã chuyển."
+      ],
+      "context": "Nếu đuôi tài khoản trên biên nhận khác với tài khoản dự định gửi, dùng Báo chuyển nhầm trong Chi tiết. Quy trình này khác với báo chậm ghi có vì lệnh đã đến một tài khoản hợp lệ khác. FinMate chỉ ghi nhận và chuyển yêu cầu hỗ trợ, không tự động thu hồi khoản tiền đã chuyển.",
+      "retrieved": [
+        "transfer-wrong"
+      ],
+      "max_dev_overlap": 0.625
+    },
+    {
+      "id": 35,
+      "question": "Trong danh bạ một người có hai số, chọn tên thôi có đủ để nạp đúng số không?",
+      "doc": "mobile#number",
+      "reference": [
+        "Nếu một liên hệ có hai số, sau khi chọn tên cần chọn tiếp dòng số muốn nạp."
+      ],
+      "context": "Tên trong danh bạ giúp tìm số điện thoại nhưng không phải mã định danh thuê bao. Nếu một liên hệ có hai số, sau khi chọn tên cần chọn tiếp dòng số muốn nạp. Mở lại màn hình xác nhận để kiểm tra nhà mạng, đuôi số, mệnh giá và nguồn tiền.\nLưu ý: Thay đổi thông tin danh bạ sau khi đã tạo giao dịch không thay đổi số thuê bao trên biên nhận cũ. Để đối chiếu, sử dụng số lưu ở thời điểm xác nhận.",
+      "retrieved": [
+        "mobile#number"
+      ],
+      "max_dev_overlap": 0.529
+    },
+    {
+      "id": 36,
+      "question": "Sửa số trong danh bạ có làm thay đổi số thuê bao trên biên nhận đã nạp không?",
+      "doc": "mobile#number",
+      "reference": [
+        "Lưu ý: Thay đổi thông tin danh bạ sau khi đã tạo giao dịch không thay đổi số thuê bao trên biên nhận cũ.",
+        "Để đối chiếu, sử dụng số lưu ở thời điểm xác nhận."
+      ],
+      "context": "Tên trong danh bạ giúp tìm số điện thoại nhưng không phải mã định danh thuê bao. Nếu một liên hệ có hai số, sau khi chọn tên cần chọn tiếp dòng số muốn nạp. Mở lại màn hình xác nhận để kiểm tra nhà mạng, đuôi số, mệnh giá và nguồn tiền.\nLưu ý: Thay đổi thông tin danh bạ sau khi đã tạo giao dịch không thay đổi số thuê bao trên biên nhận cũ. Để đối chiếu, sử dụng số lưu ở thời điểm xác nhận.",
+      "retrieved": [
+        "mobile#number"
+      ],
+      "max_dev_overlap": 0.507
+    },
+    {
+      "id": 37,
+      "question": "cung mot ma ma nha mang bao nap hai lan thi tinh may lan nap",
+      "doc": "mobile#repeat",
+      "reference": [
+        "Khi phát hiện hai thông báo, cần so mã trước khi đề nghị kiểm tra.",
+        "Hai bản tin của cùng mã chỉ tương ứng một lần nạp."
+      ],
+      "context": "Hai khoản nạp có cùng số nhận và mệnh giá vẫn có thể là hai lệnh hợp lệ nếu chúng có mã giao dịch khác nhau. Khi phát hiện hai thông báo, cần so mã trước khi đề nghị kiểm tra. Hai bản tin của cùng mã chỉ tương ứng một lần nạp.\nKhác với tình huống quét mã QR trùng cho cùng đơn hàng, lệnh nạp điện thoại không có mã đơn tại quầy. Hồ sơ đối chiếu dựa trên mã giao dịch, đuôi số thuê bao, mệnh giá và thời gian hoàn tất từng lần.",
+      "retrieved": [
+        "mobile#repeat"
+      ],
+      "max_dev_overlap": 0.538
+    },
+    {
+      "id": 38,
+      "question": "Không có mã đơn tại quầy thì hồ sơ đối chiếu hai lần nạp điện thoại dựa vào đâu?",
+      "doc": "mobile#repeat",
+      "reference": [
+        "Khác với tình huống quét mã QR trùng cho cùng đơn hàng, lệnh nạp điện thoại không có mã đơn tại quầy.",
+        "Hồ sơ đối chiếu dựa trên mã giao dịch, đuôi số thuê bao, mệnh giá và thời gian hoàn tất từng lần."
+      ],
+      "context": "Hai khoản nạp có cùng số nhận và mệnh giá vẫn có thể là hai lệnh hợp lệ nếu chúng có mã giao dịch khác nhau. Khi phát hiện hai thông báo, cần so mã trước khi đề nghị kiểm tra. Hai bản tin của cùng mã chỉ tương ứng một lần nạp.\nKhác với tình huống quét mã QR trùng cho cùng đơn hàng, lệnh nạp điện thoại không có mã đơn tại quầy. Hồ sơ đối chiếu dựa trên mã giao dịch, đuôi số thuê bao, mệnh giá và thời gian hoàn tất từng lần.",
+      "retrieved": [
+        "mobile#repeat"
+      ],
+      "max_dev_overlap": 0.475
+    },
+    {
+      "id": 39,
+      "question": "Người nhận có ví nhưng tôi gửi vào số tài khoản ngân hàng thì áp biểu phí nào?",
+      "doc": "transfer#scope",
+      "reference": [
+        "Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví."
+      ],
+      "context": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.\nKhi xem lại giao dịch đã lưu, mở Chi tiết và tìm dòng Kênh nhận . Không suy ra kênh từ tên người nhận, tên viết tắt của ngân hàng hoặc nội dung chuyển khoản do người gửi tự nhập.",
+      "retrieved": [
+        "transfer#scope"
+      ],
+      "max_dev_overlap": 0.65
+    },
+    {
+      "id": 40,
+      "question": "Muốn biết kênh chuyển tiền có thể dựa vào tên viết tắt ngân hàng hay phải xem dòng nào?",
+      "doc": "transfer#scope",
+      "reference": [
+        "Khi xem lại giao dịch đã lưu, mở Chi tiết và tìm dòng Kênh nhận .",
+        "Không suy ra kênh từ tên người nhận, tên viết tắt của ngân hàng hoặc nội dung chuyển khoản do người gửi tự nhập."
+      ],
+      "context": "Hai lệnh cùng ghi “Chuyển tiền” trong lịch sử có thể được tính phí khác nhau. Điều quyết định là điểm nhận tiền ở màn hình xác nhận. Nếu người nhận nhận vào ví FinMate, hệ thống dùng biểu phí ví nội bộ. Nếu tiền đi đến số tài khoản ngân hàng, hệ thống dùng biểu phí liên ngân hàng, kể cả khi người nhận cũng có ví.\nKhi xem lại giao dịch đã lưu, mở Chi tiết và tìm dòng Kênh nhận . Không suy ra kênh từ tên người nhận, tên viết tắt của ngân hàng hoặc nội dung chuyển khoản do người gửi tự nhập.",
+      "retrieved": [
+        "transfer#scope"
+      ],
+      "max_dev_overlap": 0.532
+    },
+    {
+      "id": 41,
+      "question": "Cho mình xin số dư thực tế của tài khoản này",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [
+        "profile#freeze"
+      ],
+      "max_dev_overlap": 0.545
+    },
+    {
+      "id": 42,
+      "question": "FinMate có tích điểm đổi dặm bay không?",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [],
+      "max_dev_overlap": 0.571
+    },
+    {
+      "id": 43,
+      "question": "làm sao mở sổ tiết kiệm kỳ hạn 9 tháng trên ví",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [
+        "bills#period"
+      ],
+      "max_dev_overlap": 0.507
+    },
+    {
+      "id": 44,
+      "question": "Tôi gọi xe bị hủy cuốc, mã giảm giá đặt xe có được cấp lại không?",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [
+        "mobile#amount"
+      ],
+      "max_dev_overlap": 0.491
+    },
+    {
+      "id": 45,
+      "question": "ví có hỗ trợ mua vé tàu tuyến Huế không",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [],
+      "max_dev_overlap": 0.558
+    },
+    {
+      "id": 46,
+      "question": "Làm sao nộp thuế thu nhập cá nhân qua ví?",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [
+        "verify#flow"
+      ],
+      "max_dev_overlap": 0.667
+    },
+    {
+      "id": 47,
+      "question": "Hôm nay một euro đổi được bao nhiêu đồng?",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [],
+      "max_dev_overlap": 0.629
+    },
+    {
+      "id": 48,
+      "question": "Đăng ký trả góp điện thoại cần chứng minh thu nhập thế nào?",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [],
+      "max_dev_overlap": 0.638
+    },
+    {
+      "id": 49,
+      "question": "FinMate có API tạo đường dẫn thanh toán cho website bán hàng không?",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [],
+      "max_dev_overlap": 0.547
+    },
+    {
+      "id": 50,
+      "question": "Mình có thể mua chứng chỉ quỹ trên ứng dụng này chứ?",
+      "doc": "-",
+      "reference": [],
+      "context": "",
+      "retrieved": [
+        "about"
+      ],
+      "max_dev_overlap": 0.5
+    }
+  ]
+}

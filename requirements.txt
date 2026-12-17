@@ -1,0 +1,8 @@
+fastapi==0.136.1
+uvicorn==0.32.1
+langgraph==0.2.65
+langchain-core==0.3.63
+httpx==0.28.1
+pydantic==2.13.5
+pytest==9.2.0
+beautifulsoup4==4.12.3

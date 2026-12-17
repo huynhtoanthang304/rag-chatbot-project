@@ -1,0 +1,162 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 30.262,
+    "p50_ms": 3667.0655,
+    "p95_ms": 5338.528,
+    "qps": 0.33,
+    "cache": {
+      "miss": 10
+    },
+    "direct": 3,
+    "fallback": 0,
+    "cpu_s": 129.047,
+    "peak_gib": 1.672,
+    "generation": 7,
+    "verification": 0,
+    "prompt_tokens": 1814,
+    "output_tokens": 68
+  },
+  "rows": [
+    {
+      "uid": "extra-1",
+      "ms": 3645.572,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "refund#calendar"
+      ],
+      "answer": "Bộ dữ liệu minh họa dùng lịch làm việc từ thứ Hai đến thứ Sáu, bỏ qua thứ Bảy và Chủ nhật.\nNgày xảy ra sự kiện là ngày 0.\nVí dụ, nếu một giao dịch thanh toán thất bại vào thứ Sáu, ngày làm việc thứ nhất là thứ Hai kế tiếp và ngày làm việc thứ ba là thứ Tư.",
+      "signature": "8f0d3a800463e03859f7579ab7dc34dc92b78100ef17ae3a19813a22476fc5bc",
+      "ok": true
+    },
+    {
+      "uid": "extra-2",
+      "ms": 4475.805,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "refund#destination"
+      ],
+      "answer": "Tra cứu Nguồn thanh toán trên biên nhận gốc để xác định nơi nhận khoản hoàn. Khoản trả từ số dư ví quay về ví. Khoản trả trực tiếp qua tài khoản liên kết quay về tài khoản ban đầu. Đổi nguồn ưu tiên sau khi mua hàng không chuyển khoản hoàn sang nguồn mới.\nNếu nguồn gốc đã bị gỡ liên kết, chọn Trợ giúp trong bản ghi Hoàn tiền để mở yêu cầu đối chiếu. Đính kèm mã đơn mẫu và mã giao dịch ban đầu trong hồ sơ mô phỏng.",
+      "signature": "61b4dc82d30a34db4254e92ef18143e04579af72ab8187a63dbb4ceec2ab2a67",
+      "ok": true
+    },
+    {
+      "uid": "extra-3",
+      "ms": 5338.528,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "qr#dynamic"
+      ],
+      "answer": "Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét.\nMã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền.\nNếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.\nLoại mã: Mã động theo đơn · Nhập số tiền: Điền sẵn và khóa · Hiệu lực trong mô phỏng: 5 phút từ lúc tạo\nLoại mã: Mã động đã thanh toán · Nhập số tiền: Không nhập lại · Hiệu lực trong mô phỏng: Hết hiệu lực ngay khi thành công",
+      "signature": "5b5ba19fc8b7eeb84c8462c2c35c50a2342fa44c85d6fe2c8bd69ba7d8f9f2aa",
+      "ok": true
+    },
+    {
+      "uid": "extra-4",
+      "ms": 3688.559,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "qr#expired"
+      ],
+      "answer": "Nếu mã hết hạn trước khi chọn Xác nhận, màn hình không tạo giao dịch và cửa hàng có thể cấp mã khác. Nếu đã xác nhận rồi mới thấy thông báo hết hạn, hãy đối chiếu lịch sử theo mã đơn. Một lệnh đã ghi nhận có thể vẫn đang xử lý dù màn hình bán hàng đã trở về trang ban đầu.\nLưu ý: Thời hạn của mã QR và thời hạn của giao dịch đang xử lý là hai mốc khác nhau. Mã hết hạn không tự động làm lệnh đã gửi thất bại.",
+      "signature": "065e053f4d6b964d93b6a564911558a5e1b8d45f106d2d272ac2035ff5a64413",
+      "ok": true
+    },
+    {
+      "uid": "extra-5",
+      "ms": 3564.169,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "verify#review"
+      ],
+      "answer": "Thời hạn 24 giờ được tính từ lần nộp đủ hồ sơ gần nhất. Khoảng thời gian hồ sơ ở trạng thái Cần bổ sung không tính vào lượt xét duyệt mới. Nếu người dùng nộp lúc 08:00 thứ Hai rồi bổ sung mặt sau lúc 15:00, mốc xem xét tiếp theo là 15:00 thứ Ba.\nKhi quá mốc mà trạng thái vẫn là Chờ duyệt, mở Trợ giúp và chọn Kiểm tra hồ sơ. Nếu trạng thái là Cần bổ sung, xem lý do cụ thể ở phần kết quả trước khi gửi lại.",
+      "signature": "fa3ec65f338e0cf26b33b34d57ac6cf626582596f380d1109078d372ae61632c",
+      "ok": true
+    },
+    {
+      "uid": "extra-6",
+      "ms": 181.421,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "verify#quality"
+      ],
+      "answer": "Mã phản hồi: ID-01 · Nguyên nhân mô phỏng: Thiếu góc bên trái · Trường cần bổ sung: Ảnh đầy đủ bốn góc",
+      "signature": "1ab61b8dff64c004f46c00e02010709caf80649f378925dd68f05a018430a476",
+      "ok": true
+    },
+    {
+      "uid": "extra-7",
+      "ms": 201.156,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bank#slots"
+      ],
+      "answer": "Trạng thái liên kết: Đã hủy · Có chiếm vị trí?: Không · Có thể chọn để thanh toán?: Không",
+      "signature": "8bfadc4c781c1b315d087cce0bc770a672919a6acb7d677bac00834cb2e04ebf",
+      "ok": true
+    },
+    {
+      "uid": "extra-8",
+      "ms": 5096.511,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bank#default"
+      ],
+      "answer": "Nguồn ưu tiên được áp dụng cho lệnh mới sau lúc lưu thay đổi. Lệnh đã xác nhận vẫn tiếp tục dùng nguồn đã chọn ban đầu. Khi nguồn mặc định tạm ngưng, hệ thống yêu cầu chọn lại tại màn hình thanh toán thay vì tự động trừ tiền từ tài khoản còn lại.\nVí dụ, bạn tạo lệnh lúc 10:00 từ tài khoản A và đổi mặc định sang B lúc 10:02. Nếu lệnh hoàn tất lúc 10:05, mục Nguồn thanh toán trên biên nhận vẫn hiển thị tài khoản A.",
+      "signature": "e9f555b2e2a88fceb3152f17569d2ff4b1efcfb94a139280cdbf044f8f1f9056",
+      "ok": true
+    },
+    {
+      "uid": "extra-9",
+      "ms": 111.224,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "funding#balance"
+      ],
+      "answer": "Số dư khả dụng phải đủ cho cả tiền gốc và phí. Ví có 501.000 đồng khả dụng có thể rút 500.000 đồng với phí 1.000 đồng nếu chưa chạm hạn mức ngày. Một khoản đang chờ xử lý xuất hiện trong lịch sử nhưng chưa trở thành số dư khả dụng.",
+      "signature": "8445a7f1e5ac43a7c53978226ec6502e07416aa7e1f991be3384392a4e99e37c",
+      "ok": true
+    },
+    {
+      "uid": "extra-10",
+      "ms": 3955.846,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "trace#duplicate"
+      ],
+      "answer": "Khi một yêu cầu đang mở, bấm Tra soát lần nữa sẽ đưa bạn về hồ sơ cũ. Hãy thêm thông tin bằng nút Bổ sung trong chính hồ sơ đó. Với hai giao dịch có mã khác nhau, cần giữ hai hồ sơ độc lập để đối chiếu được kết quả riêng.\nLưu ý: Mã giao dịch bắt đầu bằng FM ghi nhận lần chuyển. Mã hồ sơ bắt đầu bằng TS đại diện cho quá trình tra soát. Hai mã không thay thế cho nhau.",
+      "signature": "e8fe0cf417d48714358071bd86db02262030709f441cd4fe1c872056b73f116d",
+      "ok": true
+    }
+  ]
+}

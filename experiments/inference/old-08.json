@@ -1,0 +1,150 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 24.443,
+    "p50_ms": 90.346,
+    "p95_ms": 12495.208,
+    "qps": 0.409,
+    "cache": {
+      "disabled": 10
+    },
+    "direct": 0,
+    "fallback": 0,
+    "cpu_s": 99.438,
+    "peak_gib": 1.696,
+    "generation": 4,
+    "verification": 1,
+    "prompt_tokens": 1178,
+    "output_tokens": 64
+  },
+  "rows": [
+    {
+      "uid": "fresh-7",
+      "ms": 2955.866,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "transfer-wallet"
+      ],
+      "answer": "Trong mô phỏng, chọn Chuyển đến ví và nhập số điện thoại giả lập của người nhận. Kiểm tra tên hiển thị và số tiền trước khi xác nhận.",
+      "signature": "cec679569ff2ddc142a1821fa1235f0e87bd66fe28a812b9b5012f3ca22e81f2",
+      "ok": null
+    },
+    {
+      "uid": "fresh-8",
+      "ms": 2832.919,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "cashout"
+      ],
+      "answer": "Chọn Rút tiền và chọn tài khoản ngân hàng liên kết cùng tên. Mỗi ngày ví giả lập cho phép rút tối đa 5 triệu đồng. Phí rút là 1.000 đồng mỗi lần.",
+      "signature": "2cca713b5d1dd81f3e4e662b25a7a9ee3bb87461ef6af69106e4e65ea36c2609",
+      "ok": null
+    },
+    {
+      "uid": "fresh-9",
+      "ms": 5829.463,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "qr#dynamic"
+      ],
+      "answer": "Loại mã: Mã tĩnh tại quầy · Nhập số tiền: Người mua nhập · Hiệu lực trong mô phỏng: Đến khi cửa hàng ngừng sử dụng\nLoại mã: Mã động theo đơn · Nhập số tiền: Điền sẵn và khóa · Hiệu lực trong mô phỏng: 5 phút từ lúc tạo\nLoại mã: Mã động đã thanh toán · Nhập số tiền: Không nhập lại · Hiệu lực trong mô phỏng: Hết hiệu lực ngay khi thành công",
+      "signature": "e5973101d130830463715292839c57567a7b9bde5c9f76498737abde1e16d127",
+      "ok": null
+    },
+    {
+      "uid": "fresh-10",
+      "ms": 12495.208,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "bank#default"
+      ],
+      "answer": "Nguồn ưu tiên được áp dụng cho lệnh mới sau lúc lưu thay đổi. Lệnh đã xác nhận vẫn tiếp tục dùng nguồn đã chọn ban đầu. Khi nguồn mặc định tạm ngưng, hệ thống yêu cầu chọn lại tại màn hình thanh toán thay vì tự động trừ tiền từ tài khoản còn lại.\nVí dụ, bạn tạo lệnh lúc 10:00 từ tài khoản A và đổi mặc định sang B lúc 10:02. Nếu lệnh hoàn tất lúc 10:05, mục Nguồn thanh toán trên biên nhận vẫn hiển thị tài khoản A.",
+      "signature": "e9f555b2e2a88fceb3152f17569d2ff4b1efcfb94a139280cdbf044f8f1f9056",
+      "ok": null
+    },
+    {
+      "uid": "fresh-11",
+      "ms": 85.859,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "fresh-12",
+      "ms": 94.833,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "fresh-13",
+      "ms": 6.219,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "fresh-14",
+      "ms": 79.453,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "fresh-15",
+      "ms": 3.682,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "fresh-16",
+      "ms": 54.689,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    }
+  ]
+}

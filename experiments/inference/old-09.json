@@ -1,0 +1,158 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 19.908,
+    "p50_ms": 2321.1235,
+    "p95_ms": 3359.933,
+    "qps": 0.502,
+    "cache": {
+      "disabled": 10
+    },
+    "direct": 0,
+    "fallback": 0,
+    "cpu_s": 78.453,
+    "peak_gib": 1.702,
+    "generation": 8,
+    "verification": 0,
+    "prompt_tokens": 1229,
+    "output_tokens": 54
+  },
+  "rows": [
+    {
+      "uid": "fresh-17",
+      "ms": 1848.623,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "lock"
+      ],
+      "answer": "Trên trang hỗ trợ giả lập FinMate, chọn Khóa ví khẩn cấp rồi xác minh chủ tài khoản. Sau khi khóa, ví tạm dừng các giao dịch đi.",
+      "signature": "9482d860f5db50634b20400e1d4464b7184a897b06a8e1bdc9aa670b7fc4c4f1",
+      "ok": null
+    },
+    {
+      "uid": "fresh-18",
+      "ms": 85.164,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "fresh-19",
+      "ms": 66.926,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": null
+    },
+    {
+      "uid": "fresh-20",
+      "ms": 3359.933,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "transfer-fee"
+      ],
+      "answer": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+      "signature": "7a5f33dcc417b26db82d795800898ac5ee731ecce8057bae306550da45ea76f8",
+      "ok": null
+    },
+    {
+      "uid": "blind-1",
+      "ms": 2276.201,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "transfer-fee"
+      ],
+      "answer": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+      "signature": "7a5f33dcc417b26db82d795800898ac5ee731ecce8057bae306550da45ea76f8",
+      "ok": null
+    },
+    {
+      "uid": "blind-2",
+      "ms": 2319.869,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "cashin"
+      ],
+      "answer": "Chọn Nạp tiền, chọn ngân hàng đã liên kết rồi nhập số tiền và xác nhận. Mỗi lần nạp tối thiểu 10.000 đồng và không mất phí trong bản mô phỏng.",
+      "signature": "5d28d03b7ca94f577d2a2ca290315b31a3d989733b935674c572e4d7767d52ae",
+      "ok": null
+    },
+    {
+      "uid": "blind-3",
+      "ms": 2863.031,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "history"
+      ],
+      "answer": "Chọn Lịch sử trên màn hình chính rồi lọc theo tháng hoặc trạng thái. Chạm vào từng giao dịch để xem mã tham chiếu, số tiền và thời gian ghi nhận.",
+      "signature": "b9a8378aa6d6cd21e718dce2b5fe02299deb9d45ba6dc378629f3752d6cd09a9",
+      "ok": null
+    },
+    {
+      "uid": "blind-4",
+      "ms": 2383.64,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "reminder"
+      ],
+      "answer": "Khi lưu hóa đơn, bật Nhắc thanh toán và chọn ngày nhắc. Tính năng này chỉ tạo thông báo và không tự trừ tiền.",
+      "signature": "71d9009e614e574ce4a3556f98dfe21c3765cb9dacd507eaf901ff6e5261a31c",
+      "ok": null
+    },
+    {
+      "uid": "blind-5",
+      "ms": 2378.44,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "cashout-time"
+      ],
+      "answer": "Thời gian xử lý lệnh rút giả lập là 15 phút. Nếu sau 15 phút tài khoản chưa nhận tiền, mở chi tiết lệnh rút và chọn Tra soát.",
+      "signature": "8b5e3ce1fc1c3b6ce88a937a966749d47ab31f57379c5c5aca271c7246614843",
+      "ok": null
+    },
+    {
+      "uid": "blind-6",
+      "ms": 2322.378,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "disabled",
+      "fallback": null,
+      "sources": [
+        "verify-time"
+      ],
+      "answer": "Kết quả định danh giả lập xuất hiện trong mục Cá nhân sau tối đa 24 giờ. Nếu trạng thái vẫn là Chờ duyệt, mở Trợ giúp và chọn Kiểm tra hồ sơ.",
+      "signature": "22452b042c66e5e2d6dfff0faf30049fe210650f6486c0f3cc11ffce02ffbad3",
+      "ok": null
+    }
+  ]
+}

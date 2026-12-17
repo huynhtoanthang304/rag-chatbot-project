@@ -1,0 +1,64 @@
+about	Bot có thể giải thích các dịch vụ nào của FinMate?
+verify	Đối chiếu khuôn mặt khi định danh nằm trong bước nào?
+verify-time	Quá 24 giờ mà định danh vẫn chờ duyệt, vào mục nào kiểm tra?
+reset	Khôi phục xong tài khoản có đặt mật khẩu mới được luôn không?
+otp	Sau khi gửi lại mà OTP vẫn không đến thì kiểm tra thông tin gì trong Cá nhân?
+lock	Mất điện thoại, trên trang hỗ trợ phải bấm đâu để tạm dừng giao dịch đi?
+close	Để đóng ví thì số dư phải còn bao nhiêu?
+rename	muon thay biet danh trong ho so ca nhan
+alerts	Tôi cần tắt cảnh báo mỗi lần số dư thay đổi
+support	Địa chỉ email hỗ trợ mẫu có nhận thư thật không?
+link	Ví chưa xác thực có thêm được tài khoản ngân hàng không?
+unlink	Gỡ nguồn ngân hàng trong ứng dụng thì phải chọn nút gì?
+bank-count	Đang liên kết ba tài khoản mà muốn thêm cái thứ tư phải làm sao?
+bank-default	Đặt tài khoản ưu tiên rồi lúc xác nhận có đổi nguồn được nữa không?
+cashin	Nap 5 nghin vao vi co du muc toi thieu ko
+cashin-limit	Hạn mức nạp được làm mới lúc mấy giờ?
+cashout	Rút về ngân hàng mỗi ngày tối đa mấy triệu đồng?
+cashout-time	Chờ rút về ngân hàng quá 15 phút rồi, mở yêu cầu ở đâu?
+transfer-fee	Gửi tiền từ ví này sang ví FinMate khác có tính phí không?
+transfer-limit	Mỗi giao dịch chuyển tiền riêng lẻ của ví xác thực bị giới hạn bao nhiêu?
+transfer-pending	Chuyển được nửa tiếng mà bên nhận chưa thấy tiền, yêu cầu tra soát ở đâu?
+transfer-wrong	Lỡ chuyển nhầm số, vào đâu để báo?
+transfer-wallet	Chuyển đến ví bằng số điện thoại thì phải xác nhận lại những thông tin nào?
+transfer-bank	Điền thông tin nào sau khi chọn ngân hàng nhận?
+history	Có cách nào lọc lịch sử theo trạng thái không?
+dispute	Muốn xem tiến độ hồ sơ trong mục trợ giúp phải chọn gì?
+qr	Quét mã tại quầy mà ô số tiền trống thì ai nhập?
+qr-fail	Màn hình quét báo mã hết hạn, xin mã mới ở đâu?
+qr-double	Hai lần cùng thanh toán thành công một đơn, nên báo mục nào?
+electric	Cần xem lại gì trước khi đồng ý trả hóa đơn điện lực?
+water	tra ky thu tien nuoc can ma gi
+internet	Mã hợp đồng Internet cho mình xem được các kỳ chưa đóng không?
+reminder	Bật nhắc hóa đơn thì có bị tự trừ tiền không?
+mobile	Thuê bao trả trước có nạp được 200 nghìn một lần không?
+mobile-delay	Lệnh nạp di động thành công, sau bao nhiêu phút được yêu cầu hỗ trợ?
+transfer#tiers	Lệnh chuyển đang xử lý có bị trừ lượt miễn phí ngay không?
+transfer#tiers	Chuyển thất bại có mất một trong năm lượt miễn phí không?
+transfer#reset	Còn dư hai lượt chuyển miễn phí thì tháng sau có được cộng dồn không?
+transfer#reset	Đổi ngân hàng nhận có cho thêm năm lượt miễn phí nữa không?
+transfer#limits	Phí chuyển có bị tính gộp vào hạn mức tiền gốc mỗi ngày không?
+transfer#limits	Chuyển qua ngân hàng và gửi nội bộ có chung trần trong ngày?
+transfer#example	Lần thứ sáu gửi 100.000 thì ví bị trừ tổng cộng bao nhiêu?
+transfer#example	Bốn lần chuyển thành công kèm một lần lỗi thì lần kế tiếp có tốn phí chưa?
+trace#time	Hai ngày phản hồi có đồng nghĩa mình sẽ được hoàn tiền trong hai ngày không?
+trace#duplicate	Mã TS khác mã FM chỗ nào?
+trace#duplicate	bam tra soat lan nua khi ho so con dang mo co tao ma moi khong
+funding#balance	Số dư khả dụng 501.000 thì có đủ để rút 500.000 không?
+funding#split	Khi lệnh nạp thất bại thì hạn mức đang giữ chỗ xử lý ra sao?
+bank#slots	Liên kết bị tạm ngưng có được chọn thanh toán không?
+bank#default	Nếu nguồn ưu tiên tạm ngưng thì có tự trừ ở tài khoản khác không?
+verify#quality	ID-03 là lỗi gì trên mặt trước?
+verify#review	Trạng thái Cần bổ sung thì nên xem gì trước khi nộp lại?
+qr#dynamic	Mã tĩnh tại quầy dùng đến lúc nào?
+qr#expired	Nếu chưa xác nhận mà QR đã hết hạn thì có phát sinh lệnh không?
+refund#calendar	Lịch hoàn tiền giả lập có trừ ngày lễ không?
+refund#destination	Hủy liên kết nguồn ban đầu rồi thì tra khoản hoàn ở đâu?
+refund#distinguish	Cửa hàng hủy toàn bộ đơn sau thanh toán thì khi nào bắt đầu tính ngày hoàn?
+bills#remind	Tháng ngắn đã nhắc vào ngày cuối, sang tháng đủ ngày có tự trở về lịch 31 không?
+mobile#amount	Nạp mệnh giá 100k mà có ưu đãi 5k thì thuê bao thực nhận bao nhiêu?
+-	Mở thẻ ghi nợ quốc tế thế nào?
+-	cho xin du bao gia bitcoin tuan sau
+-	Viết một đoạn Python tính giai thừa
+-	Hạn mức vay tín chấp cho sinh viên là bao nhiêu?
+-	Cửa hàng gần tôi có bán thẻ game không?

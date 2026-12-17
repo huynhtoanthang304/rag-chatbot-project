@@ -1,0 +1,164 @@
+{
+  "model": "qwen3:1.7b",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "2.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "baseline": false,
+  "median_ms": 3736.5,
+  "records": [
+    {
+      "question": "Phí chuyển tiền liên ngân hàng là bao nhiêu?",
+      "source": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+      "raw": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+      "final": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.",
+      "fallback": false,
+      "ms": 8446,
+      "tokens": 64,
+      "facts": [
+        "2.000",
+        "6"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    },
+    {
+      "question": "Hạn mức chuyển tiền mỗi ngày là bao nhiêu?",
+      "source": "Ví FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+      "raw": "Hạn mức chuyển tiền mỗi ngày là 30 triệu đồng.",
+      "final": "Ví FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+      "fallback": true,
+      "ms": 3270,
+      "tokens": 20,
+      "facts": [
+        "30 triệu"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    },
+    {
+      "question": "Thanh toán thất bại thì bao lâu được hoàn tiền?",
+      "source": "Nếu thanh toán thất bại nhưng ví đã bị trừ tiền, FinMate mô phỏng hoàn tiền về nguồn ban đầu trong 1 đến 3 ngày làm việc. Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát.",
+      "raw": "Nếu thanh toán thất bại nhưng ví đã bị trừ tiền, FinMate mô phỏng hoàn tiền về nguồn ban đầu trong 1 đến 3 ngày làm việc. Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát.",
+      "final": "Nếu thanh toán thất bại nhưng ví đã bị trừ tiền, FinMate mô phỏng hoàn tiền về nguồn ban đầu trong 1 đến 3 ngày làm việc. Sau thời gian này, mở chi tiết giao dịch và chọn Tra soát.",
+      "fallback": false,
+      "ms": 6742,
+      "tokens": 59,
+      "facts": [
+        "1 đến 3 ngày làm việc"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    },
+    {
+      "question": "Mã QR động theo đơn có hiệu lực bao lâu?",
+      "source": "Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét. Mã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền. Nếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.\nLoại mã: Mã tĩnh tại quầy · Nhập số tiền: Người mua nhập · Hiệu lực trong mô phỏng: Đến khi cửa hàng ngừng sử dụng\nLoại mã: Mã động theo đơn · Nhập số tiền: Điền sẵn và khóa · Hiệu lực trong mô phỏng: 5 phút từ lúc tạo\nLoại mã: Mã động đã thanh toán · Nhập số tiền: Không nhập lại · Hiệu lực trong mô phỏng: Hết hiệu lực ngay khi thành công",
+      "raw": "Mã QR động theo đơn có hiệu lực trong mô phỏng là 5 phút từ lúc tạo. Nếu mã đã thanh toán, hiệu lực trong mô phỏng hết ngay khi thành công.",
+      "final": "Mã in tại quầy thường dùng chung cho nhiều lần mua, nên người mua điền số tiền sau khi quét. Mã động do màn hình bán hàng tạo đã có mã đơn và tổng tiền. Nếu giá trị trên mã động khác số tiền ghi trên đơn, cửa hàng cần tạo lại mã cho đúng đơn thay vì chỉnh ô số tiền ở ví.\nLoại mã: Mã tĩnh tại quầy · Nhập số tiền: Người mua nhập · Hiệu lực trong mô phỏng: Đến khi cửa hàng ngừng sử dụng\nLoại mã: Mã động theo đơn · Nhập số tiền: Điền sẵn và khóa · Hiệu lực trong mô phỏng: 5 phút từ lúc tạo\nLoại mã: Mã động đã thanh toán · Nhập số tiền: Không nhập lại · Hiệu lực trong mô phỏng: Hết hiệu lực ngay khi thành công",
+      "fallback": true,
+      "ms": 6997,
+      "tokens": 52,
+      "facts": [
+        "5 phút"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    },
+    {
+      "question": "Phí và hạn mức chuyển tiền?",
+      "source": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.\n\nVí FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+      "raw": "Phí chuyển tiền: Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Hạn mức chuyển tiền: Chuyển tiền giữa hai ví FinMate luôn miễn phí. Tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày.",
+      "final": "Trong ví giả lập FinMate, 5 lần chuyển tiền liên ngân hàng đầu tiên mỗi tháng được miễn phí. Từ lần thứ 6, phí là 2.000 đồng mỗi giao dịch thành công. Chuyển tiền giữa hai ví FinMate luôn miễn phí.\n\nVí FinMate đã xác thực được chuyển tối đa 10 triệu đồng mỗi giao dịch và 30 triệu đồng mỗi ngày. Hạn mức ngày được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+      "fallback": true,
+      "ms": 7084,
+      "tokens": 72,
+      "facts": [
+        "2.000",
+        "30 triệu"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    },
+    {
+      "question": "Phí rút tiền về ngân hàng là bao nhiêu?",
+      "source": "Chọn Rút tiền và chọn tài khoản ngân hàng liên kết cùng tên. Mỗi ngày ví giả lập cho phép rút tối đa 5 triệu đồng. Phí rút là 1.000 đồng mỗi lần.",
+      "raw": "Phí rút tiền về ngân hàng là 1.000 đồng mỗi lần.",
+      "final": "Chọn Rút tiền và chọn tài khoản ngân hàng liên kết cùng tên. Mỗi ngày ví giả lập cho phép rút tối đa 5 triệu đồng. Phí rút là 1.000 đồng mỗi lần.",
+      "fallback": true,
+      "ms": 3176,
+      "tokens": 24,
+      "facts": [
+        "1.000 đồng"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    },
+    {
+      "question": "Gửi lại OTP sau bao lâu?",
+      "source": "Bản mô phỏng cho phép chọn Gửi lại mã sau 60 giây. Nếu vẫn chưa nhận được OTP, kiểm tra số điện thoại đã đăng ký trong mục Cá nhân.",
+      "raw": "Gửi lại OTP sau 60 giây. Nếu vẫn chưa nhận được OTP, kiểm tra số điện thoại đã đăng ký trong mục Cá nhân.",
+      "final": "Bản mô phỏng cho phép chọn Gửi lại mã sau 60 giây. Nếu vẫn chưa nhận được OTP, kiểm tra số điện thoại đã đăng ký trong mục Cá nhân.",
+      "fallback": true,
+      "ms": 3950,
+      "tokens": 38,
+      "facts": [
+        "60 giây"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    },
+    {
+      "question": "Mỗi lần nạp tiền tối thiểu bao nhiêu?",
+      "source": "Chọn Nạp tiền, chọn ngân hàng đã liên kết rồi nhập số tiền và xác nhận. Mỗi lần nạp tối thiểu 10.000 đồng và không mất phí trong bản mô phỏng.",
+      "raw": "Mỗi lần nạp tiền tối thiểu 10.000 đồng và không mất phí trong bản mô phỏng.",
+      "final": "Chọn Nạp tiền, chọn ngân hàng đã liên kết rồi nhập số tiền và xác nhận. Mỗi lần nạp tối thiểu 10.000 đồng và không mất phí trong bản mô phỏng.",
+      "fallback": true,
+      "ms": 3523,
+      "tokens": 33,
+      "facts": [
+        "10.000 đồng"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    },
+    {
+      "question": "Một ví liên kết được tối đa bao nhiêu ngân hàng?",
+      "source": "Mỗi ví giả lập liên kết được tối đa 3 tài khoản ngân hàng. Để thêm tài khoản thứ 4, hãy gỡ một liên kết cũ.",
+      "raw": "Một ví liên kết được tối đa 3 ngân hàng.",
+      "final": "Mỗi ví giả lập liên kết được tối đa 3 tài khoản ngân hàng. Để thêm tài khoản thứ 4, hãy gỡ một liên kết cũ.",
+      "fallback": true,
+      "ms": 1948,
+      "tokens": 19,
+      "facts": [
+        "3 tài khoản"
+      ],
+      "raw_facts": false,
+      "final_facts": true
+    },
+    {
+      "question": "Xét duyệt định danh mất bao lâu?",
+      "source": "Kết quả định danh giả lập xuất hiện trong mục Cá nhân sau tối đa 24 giờ. Nếu trạng thái vẫn là Chờ duyệt, mở Trợ giúp và chọn Kiểm tra hồ sơ.",
+      "raw": "Xét duyệt định danh mất khoảng 24 giờ. Nếu trạng thái vẫn là Chờ duyệt, hãy mở Trợ giúp và chọn Kiểm tra hồ sơ.",
+      "final": "Kết quả định danh giả lập xuất hiện trong mục Cá nhân sau tối đa 24 giờ. Nếu trạng thái vẫn là Chờ duyệt, mở Trợ giúp và chọn Kiểm tra hồ sơ.",
+      "fallback": true,
+      "ms": 3230,
+      "tokens": 40,
+      "facts": [
+        "24 giờ"
+      ],
+      "raw_facts": true,
+      "final_facts": true
+    }
+  ],
+  "counts": {
+    "raw_facts": 9,
+    "final_facts": 10,
+    "fallback": 8
+  }
+}

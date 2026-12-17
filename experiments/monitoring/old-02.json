@@ -1,0 +1,474 @@
+[
+  {
+    "id": "6b3eaec231b64659a80da1ce4a392fae",
+    "timestamp": 1797280274.6035504,
+    "stages": {
+      "rewrite": 0.039,
+      "bm25": 1.58,
+      "semantic": 79.073,
+      "verification": 6525.397,
+      "context": 0.004,
+      "generation": 4281.054,
+      "render": 1.563
+    },
+    "calls": [
+      {
+        "stage": "verification",
+        "prompt": 334,
+        "output": 20,
+        "load": 116.755,
+        "prefill": 4359.032,
+        "decode": 1090.971,
+        "total": 6185.367
+      },
+      {
+        "stage": "generation",
+        "prompt": 270,
+        "output": 8,
+        "load": 93.866,
+        "prefill": 3297.984,
+        "decode": 481.894,
+        "total": 4006.843
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 29.9328,
+    "checks": [
+      {
+        "doc": "funding#matrix",
+        "score": -0.53405,
+        "verified": true,
+        "accepted": true,
+        "evidence": 5,
+        "reason": "supported"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "funding#matrix"
+    ],
+    "ms": 10894.337,
+    "wall_ms": 10918.827,
+    "uid": "test-21",
+    "signature": "2e46336b6f2b05ce26d2a8ad34648c054f7da84436f82ffe764328a59a55d564",
+    "ok": true
+  },
+  {
+    "id": "a8ee94742e454ccbb0ab3032d76345db",
+    "timestamp": 1797280285.5231547,
+    "stages": {
+      "rewrite": 0.04,
+      "bm25": 1.1,
+      "semantic": 70.962,
+      "context": 0.005,
+      "generation": 3404.94,
+      "render": 1.032
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 272,
+        "output": 8,
+        "load": 92.514,
+        "prefill": 2523.864,
+        "decode": 392.045,
+        "total": 3130.918
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 48.3768,
+    "checks": [
+      {
+        "doc": "funding#matrix",
+        "score": 2.76019,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "funding#matrix"
+    ],
+    "ms": 3486.886,
+    "wall_ms": 3516.828,
+    "uid": "test-22",
+    "signature": "4f194d616df731264fcaadde62e8a17fdf80c444c247a310d3f25be3ee2ae07a",
+    "ok": true
+  },
+  {
+    "id": "0e87e1d0e15f417084ccaf30cee31e64",
+    "timestamp": 1797280289.0403535,
+    "stages": {
+      "rewrite": 0.032,
+      "bm25": 0.888,
+      "semantic": 114.626
+    },
+    "calls": [],
+    "status": "ok",
+    "bm25_top": 39.9061,
+    "checks": [
+      {
+        "doc": "profile#otp",
+        "score": -4.48378,
+        "verified": false,
+        "accepted": false,
+        "reason": "unsupported_concept"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "abstain",
+    "fallback": null,
+    "direct": false,
+    "sources": [],
+    "ms": 118.588,
+    "wall_ms": 127.904,
+    "uid": "test-23",
+    "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+    "ok": false
+  },
+  {
+    "id": "6081f265d00844b49806138745bf2741",
+    "timestamp": 1797280289.1683147,
+    "stages": {
+      "rewrite": 0.04,
+      "bm25": 0.66,
+      "semantic": 160.209,
+      "context": 0.006,
+      "generation": 5343.318,
+      "render": 0.738
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 335,
+        "output": 18,
+        "load": 113.949,
+        "prefill": 3481.59,
+        "decode": 1151.18,
+        "total": 4897.14
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 18.2499,
+    "checks": [
+      {
+        "doc": "profile#otp",
+        "score": 4.56133,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "profile#otp"
+    ],
+    "ms": 5508.916,
+    "wall_ms": 5553.984,
+    "uid": "test-24",
+    "signature": "9af18dcad05fe73b9776fdae1414f68fc0fb9e4c82716c9799362d2af68457e2",
+    "ok": true
+  },
+  {
+    "id": "ab991c68d1fd4226ba4b08ceb41e5f8b",
+    "timestamp": 1797280294.7225194,
+    "stages": {
+      "rewrite": 0.048,
+      "bm25": 1.794,
+      "semantic": 85.608,
+      "context": 0.003,
+      "generation": 3897.785,
+      "render": 1.464
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 257,
+        "output": 10,
+        "load": 98.28,
+        "prefill": 2546.09,
+        "decode": 752.195,
+        "total": 3552.133
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 33.1193,
+    "checks": [
+      {
+        "doc": "profile#channels",
+        "score": 8.19731,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "profile#channels"
+    ],
+    "ms": 3992.039,
+    "wall_ms": 4063.794,
+    "uid": "test-25",
+    "signature": "26c0a3cfbd68da90bd1237550d425ec9da7734eed4d920ec0b376aa4f1f38329",
+    "ok": true
+  },
+  {
+    "id": "c4edf921e2514b4785eeb80238c81d50",
+    "timestamp": 1797280298.7861047,
+    "stages": {
+      "rewrite": 0.062,
+      "bm25": 1.89,
+      "semantic": 363.97,
+      "context": 0.004,
+      "generation": 2534.607,
+      "render": 0.177
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 141,
+        "output": 6,
+        "load": 104.414,
+        "prefill": 1359.712,
+        "decode": 401.276,
+        "total": 2048.189
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 32.1385,
+    "checks": [
+      {
+        "doc": "alerts",
+        "score": -2.75066,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "alerts"
+    ],
+    "ms": 2939.207,
+    "wall_ms": 2953.646,
+    "uid": "test-26",
+    "signature": "af3c37ed8d652e49bf4aab49518ace0b65ec7384ce1a0da335bb812e57324de4",
+    "ok": false
+  },
+  {
+    "id": "b6aaa4291365486090523bcacda9d3c0",
+    "timestamp": 1797280301.7399375,
+    "stages": {
+      "rewrite": 0.065,
+      "bm25": 2.115,
+      "semantic": 84.603,
+      "context": 0.004,
+      "generation": 1996.277,
+      "render": 0.294
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 149,
+        "output": 6,
+        "load": 110.344,
+        "prefill": 1107.065,
+        "decode": 242.677,
+        "total": 1593.058
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 38.3529,
+    "checks": [
+      {
+        "doc": "lock",
+        "score": 1.00488,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "lock"
+    ],
+    "ms": 2107.108,
+    "wall_ms": 2130.843,
+    "uid": "test-27",
+    "signature": "9482d860f5db50634b20400e1d4464b7184a897b06a8e1bdc9aa670b7fc4c4f1",
+    "ok": false
+  },
+  {
+    "id": "bb86a91d5d1e4206a6b26ba20e9f3560",
+    "timestamp": 1797280303.8708365,
+    "stages": {
+      "rewrite": 0.05,
+      "bm25": 0.683,
+      "semantic": 65.455,
+      "context": 0.005,
+      "generation": 2939.635,
+      "render": 2.489
+    },
+    "calls": [
+      {
+        "stage": "generation",
+        "prompt": 232,
+        "output": 6,
+        "load": 88.404,
+        "prefill": 2187.494,
+        "decode": 276.105,
+        "total": 2671.87
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 21.6448,
+    "checks": [
+      {
+        "doc": "profile#freeze",
+        "score": 7.63012,
+        "verified": false,
+        "accepted": true
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "profile#freeze"
+    ],
+    "ms": 3014.362,
+    "wall_ms": 3037.025,
+    "uid": "test-28",
+    "signature": "37cd1a92bafda4002437184357d5b11e7e36c4aea0ff4ee820d58eea9148eca9",
+    "ok": true
+  },
+  {
+    "id": "896cf429af634bf9a0dd2cdaa15fa34c",
+    "timestamp": 1797280306.9082706,
+    "stages": {
+      "rewrite": 0.041,
+      "bm25": 1.182,
+      "semantic": 81.143,
+      "verification": 5174.085,
+      "context": 0.004,
+      "generation": 4614.521,
+      "render": 1.15
+    },
+    "calls": [
+      {
+        "stage": "verification",
+        "prompt": 330,
+        "output": 8,
+        "load": 91.333,
+        "prefill": 4082.056,
+        "decode": 439.282,
+        "total": 4886.144
+      },
+      {
+        "stage": "generation",
+        "prompt": 266,
+        "output": 16,
+        "load": 88.999,
+        "prefill": 3250.745,
+        "decode": 855.307,
+        "total": 4330.31
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 26.2712,
+    "checks": [
+      {
+        "doc": "trace#evidence",
+        "score": -0.30659,
+        "verified": true,
+        "accepted": true,
+        "evidence": 6,
+        "reason": "supported"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "trace#evidence"
+    ],
+    "ms": 9879.22,
+    "wall_ms": 9902.51,
+    "uid": "test-29",
+    "signature": "504fc26eb37e32591703af753b8e5d07ba6d8123d20ced22f5109fcb15dcc3fd",
+    "ok": true
+  },
+  {
+    "id": "656f93a200bc4010ad29d47e698eb901",
+    "timestamp": 1797280316.8104446,
+    "stages": {
+      "rewrite": 0.038,
+      "bm25": 0.736,
+      "semantic": 69.757,
+      "verification": 5076.121,
+      "context": 0.005,
+      "generation": 4159.956,
+      "render": 1.206
+    },
+    "calls": [
+      {
+        "stage": "verification",
+        "prompt": 328,
+        "output": 8,
+        "load": 93.441,
+        "prefill": 3999.986,
+        "decode": 426.406,
+        "total": 4800.176
+      },
+      {
+        "stage": "generation",
+        "prompt": 264,
+        "output": 8,
+        "load": 89.406,
+        "prefill": 3252.417,
+        "decode": 427.166,
+        "total": 3901.973
+      }
+    ],
+    "status": "ok",
+    "bm25_top": 19.1349,
+    "checks": [
+      {
+        "doc": "trace#evidence",
+        "score": -6.98615,
+        "verified": true,
+        "accepted": true,
+        "evidence": 6,
+        "reason": "supported"
+      }
+    ],
+    "cache": "disabled",
+    "engine": "qwen3:1.7b",
+    "fallback": null,
+    "direct": false,
+    "sources": [
+      "trace#evidence"
+    ],
+    "ms": 9315.816,
+    "wall_ms": 9356.789,
+    "uid": "test-30",
+    "signature": "345ec21b3c64b126d596c49d4e69832611a0b03fe980321f5a9a8bca95e175da",
+    "ok": true
+  }
+]

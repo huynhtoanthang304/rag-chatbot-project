@@ -1,0 +1,162 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 54.563,
+    "p50_ms": 4670.701,
+    "p95_ms": 11874.776,
+    "qps": 0.183,
+    "cache": {
+      "miss": 10
+    },
+    "direct": 2,
+    "fallback": 0,
+    "cpu_s": 222.047,
+    "peak_gib": 3.023,
+    "generation": 8,
+    "verification": 3,
+    "prompt_tokens": 2809,
+    "output_tokens": 106
+  },
+  "rows": [
+    {
+      "uid": "test-11",
+      "ms": 4843.88,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "verify#profile"
+      ],
+      "answer": "Tên hiển thị giúp phân biệt các ví khi tìm kiếm trong danh sách bạn bè.\nTên đã xác minh là giá trị dùng để đối chiếu chủ tài khoản ngân hàng trong bản mô phỏng.\nChỉnh sửa tên hiển thị không gửi lại hồ sơ định danh và không thay đổi hạn mức của ví.",
+      "signature": "07df146de621296500fcc2441893bbb27efc8c8f6aa7d05a507243108dbc7f3f",
+      "ok": true
+    },
+    {
+      "uid": "test-12",
+      "ms": 133.339,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "verify#profile"
+      ],
+      "answer": "Trường thông tin: Ảnh đại diện · Nơi cập nhật: Trang Cá nhân · Tác động đến hồ sơ: Không thay ảnh đối chiếu",
+      "signature": "0b58249eb4bd902a93143c0e00192598a0869cf480bc6fe84bfe20b140a83d47",
+      "ok": true
+    },
+    {
+      "uid": "test-13",
+      "ms": 11874.776,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "verify#flow"
+      ],
+      "answer": "Để thử quy trình xác thực, mở Cá nhân và chọn Xác thực tài khoản.\nDùng thẻ mẫu mặt trước, mặt sau và kết quả đối chiếu khuôn mặt do kịch bản cung cấp.\nKhông nhập dữ liệu cá nhân hoặc gửi ảnh giấy tờ thật vào chatbot.",
+      "signature": "925bb2d06f6e15d8193ee91b86638b50dc59292e8ce9d68d716e6976d0ad5c3d",
+      "ok": true
+    },
+    {
+      "uid": "test-14",
+      "ms": 3850.012,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "verify#flow"
+      ],
+      "answer": "Chọn Gửi hồ sơ và lưu mã hồ sơ trên màn hình xác nhận.",
+      "signature": "fb47eaa753c649407f81a7cb67c7fadd14aaf62ac58a5ca05cb5ed7c439468fc",
+      "ok": true
+    },
+    {
+      "uid": "test-15",
+      "ms": 11782.028,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bank#link"
+      ],
+      "answer": "Trong Nguồn tiền, chọn Thêm ngân hàng và chọn ngân hàng mẫu. Khi đối chiếu tên, hệ thống bỏ khoảng trắng lặp và không phân biệt chữ hoa chữ thường. Thứ tự họ tên vẫn phải khớp với hồ sơ đã xác thực. Tên hiển thị trên trang cá nhân không tham gia bước đối chiếu này.\nNếu kết quả là Không khớp chủ tài khoản, mở Hồ sơ định danh để xem lại tên đã xác minh. Đổi biệt danh của ví không làm thay đổi kết quả kiểm tra chủ tài khoản.",
+      "signature": "4ce8901785506944082754784bfd8fa9c667eada72982493ba116489cd734fbd",
+      "ok": true
+    },
+    {
+      "uid": "test-16",
+      "ms": 4689.264,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bank#link"
+      ],
+      "answer": "Trong Nguồn tiền, chọn Thêm ngân hàng và chọn ngân hàng mẫu. Khi đối chiếu tên, hệ thống bỏ khoảng trắng lặp và không phân biệt chữ hoa chữ thường. Thứ tự họ tên vẫn phải khớp với hồ sơ đã xác thực. Tên hiển thị trên trang cá nhân không tham gia bước đối chiếu này.\nNếu kết quả là Không khớp chủ tài khoản, mở Hồ sơ định danh để xem lại tên đã xác minh. Đổi biệt danh của ví không làm thay đổi kết quả kiểm tra chủ tài khoản.",
+      "signature": "4ce8901785506944082754784bfd8fa9c667eada72982493ba116489cd734fbd",
+      "ok": true
+    },
+    {
+      "uid": "test-17",
+      "ms": 4022.153,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bank#unlink"
+      ],
+      "answer": "Kiểm tra danh sách lệnh chưa hoàn tất của riêng nguồn đó.\nKhi không còn lệnh chờ, chọn Hủy liên kết và xác nhận.\nNếu vừa gỡ nguồn mặc định, chọn lại tài khoản ưu tiên ở lần thanh toán kế tiếp.\nLưu ý: Hủy liên kết giữ nguyên các biên nhận đã tạo.\nLịch sử vẫn ghi tên nguồn ở thời điểm giao dịch, kể cả sau khi tài khoản được liên kết lại.",
+      "signature": "bbd5a44786580e9d62ba16b16fb7bcd4375973551a432b3edaa65c101b31b9b6",
+      "ok": true
+    },
+    {
+      "uid": "test-18",
+      "ms": 4652.138,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "bank#unlink"
+      ],
+      "answer": "Khi không còn lệnh chờ, chọn Hủy liên kết và xác nhận.\nNếu vừa gỡ nguồn mặc định, chọn lại tài khoản ưu tiên ở lần thanh toán kế tiếp.\nLưu ý: Hủy liên kết giữ nguyên các biên nhận đã tạo.\nLịch sử vẫn ghi tên nguồn ở thời điểm giao dịch, kể cả sau khi tài khoản được liên kết lại.",
+      "signature": "6ce87058ed4dc4e572dfcadf29d83b051cf08fa493de1e4038e974b9ac7b6d4c",
+      "ok": true
+    },
+    {
+      "uid": "test-19",
+      "ms": 3774.756,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "funding#channels"
+      ],
+      "answer": "Danh sách Nguồn tiền hiển thị cả tài khoản vừa thêm và tài khoản đã xác minh. Màn hình Rút tiền chỉ liệt kê tài khoản cùng tên với chủ ví, có trạng thái Hoạt động và hỗ trợ nhận khoản rút. Vì thế, tài khoản hiện ở màn hình đầu chưa chắc đã xuất hiện ở màn hình sau.\nLưu ý: Trong ví mô phỏng, nạp và rút có hai bộ đếm riêng. Rút một khoản vừa nạp không khôi phục phần hạn mức nạp đã sử dụng.",
+      "signature": "67c36ee6ef7dc1e3fba9ac8361560f5cb775c806333ab95e5d8715e03ce52f21",
+      "ok": true
+    },
+    {
+      "uid": "test-20",
+      "ms": 4938.209,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "cashin-limit"
+      ],
+      "answer": "Ví đã xác thực nạp được tối đa 20 triệu đồng mỗi ngày từ tất cả tài khoản liên kết cộng lại. Hạn mức nạp được đặt lại lúc 0 giờ theo giờ Việt Nam.",
+      "signature": "0c7dec049d4c3b366cb26b5333411392eebedb714525b65870d109316bf5a379",
+      "ok": false
+    }
+  ]
+}

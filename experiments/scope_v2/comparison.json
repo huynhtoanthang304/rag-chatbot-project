@@ -1,0 +1,215 @@
+{
+  "llama3.2:1b": {
+    "baseline": {
+      "rejected": 2,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 38,
+      "supported_passed": 36,
+      "exact": 3,
+      "mean_sentences": 4.925,
+      "live_f1": 0.4501,
+      "f1": 0.4952,
+      "recall": 0.9875,
+      "precision": 0.3594
+    },
+    "compact": {
+      "rejected": 5,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 32,
+      "supported_passed": 27,
+      "exact": 7,
+      "mean_sentences": 2.95,
+      "live_f1": 0.5495,
+      "f1": 0.6137,
+      "recall": 0.875,
+      "precision": 0.5262
+    },
+    "current": {
+      "rejected": 10,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 46,
+      "supported_passed": 36,
+      "exact": 4,
+      "mean_sentences": 4.125,
+      "live_f1": 0.5127,
+      "f1": 0.572,
+      "recall": 1.0,
+      "precision": 0.4352
+    },
+    "comparison": {
+      "baseline_timing": {
+        "n": 40,
+        "p50_s": 3.74,
+        "p95_s": 4.601,
+        "cpu_seconds": 16.132,
+        "run_peak_gib": 1.644
+      },
+      "new_timing": {
+        "n": 40,
+        "p50_s": 4.386,
+        "p95_s": 6.287,
+        "cpu_seconds": 18.053,
+        "run_peak_gib": 1.634
+      },
+      "final_f1_delta_ci95": [
+        0.0768,
+        0.0225,
+        0.1438
+      ]
+    }
+  },
+  "qwen3:1.7b": {
+    "baseline": {
+      "rejected": 2,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 38,
+      "supported_passed": 36,
+      "exact": 3,
+      "mean_sentences": 4.975,
+      "live_f1": 0.4534,
+      "f1": 0.5028,
+      "recall": 1.0,
+      "precision": 0.3652
+    },
+    "compact": {
+      "rejected": 5,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 34,
+      "supported_passed": 29,
+      "exact": 11,
+      "mean_sentences": 2.5,
+      "live_f1": 0.6325,
+      "f1": 0.7033,
+      "recall": 0.9,
+      "precision": 0.6479
+    },
+    "current": {
+      "rejected": 10,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 46,
+      "supported_passed": 36,
+      "exact": 5,
+      "mean_sentences": 3.9,
+      "live_f1": 0.5232,
+      "f1": 0.5932,
+      "recall": 1.0,
+      "precision": 0.4579
+    },
+    "comparison": {
+      "baseline_timing": {
+        "n": 40,
+        "p50_s": 2.639,
+        "p95_s": 3.73,
+        "cpu_seconds": 14.598,
+        "run_peak_gib": 1.982
+      },
+      "new_timing": {
+        "n": 40,
+        "p50_s": 2.379,
+        "p95_s": 3.297,
+        "cpu_seconds": 13.625,
+        "run_peak_gib": 1.975
+      },
+      "final_f1_delta_ci95": [
+        0.0904,
+        0.0477,
+        0.1358
+      ]
+    }
+  },
+  "qwen3:4b": {
+    "baseline": {
+      "rejected": 2,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 38,
+      "supported_passed": 36,
+      "exact": 3,
+      "mean_sentences": 4.95,
+      "live_f1": 0.4451,
+      "f1": 0.4969,
+      "recall": 0.9875,
+      "precision": 0.3727
+    },
+    "compact": {
+      "rejected": 5,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 34,
+      "supported_passed": 29,
+      "exact": 20,
+      "mean_sentences": 1.85,
+      "live_f1": 0.7342,
+      "f1": 0.8175,
+      "recall": 0.8958,
+      "precision": 0.8237
+    },
+    "current": {
+      "rejected": 10,
+      "unsupported": 10,
+      "supported": 40,
+      "false_rejections": 0,
+      "matched": 36,
+      "total": 50,
+      "passed": 46,
+      "supported_passed": 36,
+      "exact": 8,
+      "mean_sentences": 3.525,
+      "live_f1": 0.5804,
+      "f1": 0.6462,
+      "recall": 1.0,
+      "precision": 0.5237
+    },
+    "comparison": {
+      "baseline_timing": {
+        "n": 40,
+        "p50_s": 7.079,
+        "p95_s": 9.749,
+        "cpu_seconds": 40.846,
+        "run_peak_gib": 3.474
+      },
+      "new_timing": {
+        "n": 40,
+        "p50_s": 10.763,
+        "p95_s": 16.135,
+        "cpu_seconds": 49.33,
+        "run_peak_gib": 3.457
+      },
+      "final_f1_delta_ci95": [
+        0.1493,
+        0.0911,
+        0.2123
+      ]
+    }
+  }
+}

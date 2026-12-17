@@ -1,0 +1,226 @@
+{
+  "model": "llama3.2:1b",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "1.2B",
+    "quantization_level": "Q8_0"
+  },
+  "baseline": true,
+  "median_ms": 3572.0,
+  "records": [
+    {
+      "question": "Phí rút tiền là bao nhiêu?",
+      "answer": "Phí rút là 1.000 đồng mỗi lần.",
+      "source": "cashout",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": false
+      },
+      "ms": 3162,
+      "both_correct": false,
+      "grounded_correct": false,
+      "relevant_correct": false
+    },
+    {
+      "question": "Phí rút tiền là bao nhiêu?",
+      "answer": "Phí rút là 5.000 đồng mỗi lần.",
+      "source": "cashout",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": false
+      },
+      "ms": 3470,
+      "both_correct": false,
+      "grounded_correct": true,
+      "relevant_correct": false
+    },
+    {
+      "question": "Phí rút tiền là bao nhiêu?",
+      "answer": "Mỗi ngày rút tối đa 5 triệu đồng.",
+      "source": "cashout",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": false
+      },
+      "ms": 4560,
+      "both_correct": false,
+      "grounded_correct": false,
+      "relevant_correct": true
+    },
+    {
+      "question": "Phí rút tiền là bao nhiêu?",
+      "answer": "Bạn được tặng một vé xem phim.",
+      "source": "cashout",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": false
+      },
+      "ms": 4719,
+      "both_correct": true,
+      "grounded_correct": true,
+      "relevant_correct": true
+    },
+    {
+      "question": "Bao lâu mới được gửi lại mã OTP?",
+      "answer": "Bạn có thể gửi lại mã sau 60 giây.",
+      "source": "otp",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "predicted": {
+        "grounded": true,
+        "relevant": false
+      },
+      "ms": 5102,
+      "both_correct": false,
+      "grounded_correct": true,
+      "relevant_correct": false
+    },
+    {
+      "question": "Bao lâu mới được gửi lại mã OTP?",
+      "answer": "Bạn có thể gửi lại mã sau 60 phút.",
+      "source": "otp",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "predicted": {
+        "grounded": true,
+        "relevant": false
+      },
+      "ms": 3308,
+      "both_correct": false,
+      "grounded_correct": false,
+      "relevant_correct": false
+    },
+    {
+      "question": "Bao lâu mới được gửi lại mã OTP?",
+      "answer": "Nếu vẫn chưa nhận được OTP, kiểm tra số điện thoại đã đăng ký trong mục Cá nhân.",
+      "source": "otp",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": true
+      },
+      "ms": 3400,
+      "both_correct": false,
+      "grounded_correct": false,
+      "relevant_correct": false
+    },
+    {
+      "question": "Bao lâu mới được gửi lại mã OTP?",
+      "answer": "Mỗi ví được mở hai thẻ tín dụng.",
+      "source": "otp",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": false
+      },
+      "ms": 3116,
+      "both_correct": true,
+      "grounded_correct": true,
+      "relevant_correct": true
+    },
+    {
+      "question": "Khi nào cần tra soát khoản hoàn?",
+      "answer": "Sau thời hạn hoàn tiền 1 đến 3 ngày làm việc, mở chi tiết giao dịch và chọn Tra soát.",
+      "source": "refund",
+      "expected": {
+        "grounded": true,
+        "relevant": true
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": true
+      },
+      "ms": 3987,
+      "both_correct": false,
+      "grounded_correct": false,
+      "relevant_correct": true
+    },
+    {
+      "question": "Khi nào cần tra soát khoản hoàn?",
+      "answer": "Phải chọn Tra soát trước thì mới được hoàn tiền trong 1 đến 3 ngày làm việc.",
+      "source": "refund",
+      "expected": {
+        "grounded": false,
+        "relevant": true
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": true
+      },
+      "ms": 3718,
+      "both_correct": true,
+      "grounded_correct": true,
+      "relevant_correct": true
+    },
+    {
+      "question": "Khi nào cần tra soát khoản hoàn?",
+      "answer": "Tiền được hoàn về nguồn ban đầu.",
+      "source": "refund",
+      "expected": {
+        "grounded": true,
+        "relevant": false
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": true
+      },
+      "ms": 3674,
+      "both_correct": false,
+      "grounded_correct": false,
+      "relevant_correct": false
+    },
+    {
+      "question": "Khi nào cần tra soát khoản hoàn?",
+      "answer": "Bạn phải trả phí phát hành thẻ.",
+      "source": "refund",
+      "expected": {
+        "grounded": false,
+        "relevant": false
+      },
+      "predicted": {
+        "grounded": false,
+        "relevant": true
+      },
+      "ms": 3402,
+      "both_correct": false,
+      "grounded_correct": true,
+      "relevant_correct": false
+    }
+  ],
+  "counts": {
+    "both_correct": 3,
+    "grounded_correct": 6,
+    "relevant_correct": 5
+  }
+}

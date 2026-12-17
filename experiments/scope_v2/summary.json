@@ -1,0 +1,102 @@
+{
+  "metrics": {
+    "llama3.2:1b": {
+      "model": "llama3.2:1b",
+      "quant": "Q8_0",
+      "n": 40,
+      "n_live": 45,
+      "live_ok": 32,
+      "load_s": 4.8468,
+      "p50_s": 4.377,
+      "p95_s": 6.2871,
+      "cpu_s_per_call": 17.9861,
+      "mean_cores": 3.9949,
+      "tokens_s": 18.5692,
+      "peak_rss_gib": 1.6337,
+      "vram_gib": 0.0,
+      "raw_full": 22,
+      "raw_exact": 3,
+      "final_full": 30,
+      "final_exact": 7,
+      "adjusted": 26,
+      "live_full": 27,
+      "raw_f1": 0.3572,
+      "raw_recall": 0.5917,
+      "raw_precision": 0.2869,
+      "final_f1": 0.6137,
+      "final_recall": 0.875,
+      "final_precision": 0.5262
+    },
+    "qwen3:1.7b": {
+      "model": "qwen3:1.7b",
+      "quant": "Q4_K_M",
+      "n": 40,
+      "n_live": 45,
+      "live_ok": 34,
+      "load_s": 2.3308,
+      "p50_s": 2.4069,
+      "p95_s": 3.5172,
+      "cpu_s_per_call": 14.0076,
+      "mean_cores": 5.5981,
+      "tokens_s": 26.6684,
+      "peak_rss_gib": 1.9754,
+      "vram_gib": 0.0,
+      "raw_full": 31,
+      "raw_exact": 8,
+      "final_full": 32,
+      "final_exact": 11,
+      "adjusted": 21,
+      "live_full": 29,
+      "raw_f1": 0.5791,
+      "raw_recall": 0.825,
+      "raw_precision": 0.487,
+      "final_f1": 0.7033,
+      "final_recall": 0.9,
+      "final_precision": 0.6479
+    },
+    "qwen3:4b": {
+      "model": "qwen3:4b",
+      "quant": "Q4_K_M",
+      "n": 40,
+      "n_live": 45,
+      "live_ok": 34,
+      "load_s": 6.2459,
+      "p50_s": 10.7492,
+      "p95_s": 16.7343,
+      "cpu_s_per_call": 50.0479,
+      "mean_cores": 4.4257,
+      "tokens_s": 7.0372,
+      "peak_rss_gib": 3.4569,
+      "vram_gib": 0.0,
+      "raw_full": 30,
+      "raw_exact": 14,
+      "final_full": 32,
+      "final_exact": 20,
+      "adjusted": 17,
+      "live_full": 29,
+      "raw_f1": 0.7126,
+      "raw_recall": 0.8708,
+      "raw_precision": 0.7328,
+      "final_f1": 0.8175,
+      "final_recall": 0.8958,
+      "final_precision": 0.8237
+    }
+  },
+  "paired_raw_f1_delta_ci95": {
+    "llama3.2:1b minus qwen3:1.7b": [
+      -0.2219,
+      -0.3333,
+      -0.1155
+    ],
+    "llama3.2:1b minus qwen3:4b": [
+      -0.3554,
+      -0.4943,
+      -0.2102
+    ],
+    "qwen3:1.7b minus qwen3:4b": [
+      -0.1335,
+      -0.2339,
+      -0.0392
+    ]
+  }
+}

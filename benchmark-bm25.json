@@ -1,0 +1,54 @@
+{
+  "corpus": "all",
+  "chunks": 79,
+  "supported": 74,
+  "unsupported": 12,
+  "retrieval": {
+    "bm25": {
+      "recall@1": 0.9054,
+      "recall@5": 1.0,
+      "mrr@10": 0.9482
+    }
+  },
+  "mode": "bm25",
+  "correct_after_filter": 67,
+  "correct_rejections": 12,
+  "retrieval_p95_ms": 0.55,
+  "errors": [
+    {
+      "query": "han muc chuyen khoan trong ngay",
+      "expected": "transfer-limit",
+      "predicted": "transfer#limits"
+    },
+    {
+      "query": "lam sao nap tien tu ngan hang",
+      "expected": "cashin",
+      "predicted": "funding#split"
+    },
+    {
+      "query": "cach quet ma khi di mua hang",
+      "expected": "qr",
+      "predicted": "qr-fail"
+    },
+    {
+      "query": "cach lien ket the",
+      "expected": "link",
+      "predicted": "bank-count"
+    },
+    {
+      "query": "Có thể đặt nhắc hạn hóa đơn hàng tháng không?",
+      "expected": "reminder",
+      "predicted": "bills#remind"
+    },
+    {
+      "query": "Chuyển liên ngân hàng từ lượt thứ sáu mất phí gì?",
+      "expected": "transfer#tiers",
+      "predicted": "transfer#example"
+    },
+    {
+      "query": "Phản hồi đầu tiên khi tra soát mất mấy ngày làm việc?",
+      "expected": "trace#time",
+      "predicted": "dispute"
+    }
+  ]
+}

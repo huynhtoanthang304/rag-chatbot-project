@@ -1,0 +1,152 @@
+{
+  "stats": {
+    "n": 10,
+    "seconds": 23.438,
+    "p50_ms": 191.2765,
+    "p95_ms": 9084.81,
+    "qps": 0.427,
+    "cache": {
+      "miss": 10
+    },
+    "direct": 2,
+    "fallback": 0,
+    "cpu_s": 95.719,
+    "peak_gib": 1.72,
+    "generation": 3,
+    "verification": 2,
+    "prompt_tokens": 1308,
+    "output_tokens": 48
+  },
+  "rows": [
+    {
+      "uid": "extra-11",
+      "ms": 4565.169,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "transfer#reset"
+      ],
+      "answer": "Bộ đếm lượt được đặt lại lúc 00:00 ngày đầu tháng theo giờ Việt Nam. Nếu lệnh khởi tạo lúc 23:58 ngày 30/11 nhưng hoàn tất lúc 00:02 ngày 01/12, lệnh thuộc bộ đếm tháng 12. Thời điểm tạo lệnh chỉ dùng để tìm giao dịch trong lịch sử.\nLưu ý: Lượt miễn phí chưa dùng hết trong tháng trước không được cộng dồn sang tháng sau. Đổi ngân hàng nhận cũng không tạo bộ đếm mới.",
+      "signature": "ce8ecc44df191be89daaa9653151dd523730a3b4b8a6f0f11476048ecc9886ff",
+      "ok": true
+    },
+    {
+      "uid": "extra-12",
+      "ms": 5269.025,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "transfer#limits"
+      ],
+      "answer": "Mỗi lệnh của ví đã xác thực được chuyển tối đa 10 triệu đồng. Tổng tiền gốc của các lệnh chuyển thành công trong ngày không vượt 30 triệu đồng. Hai kênh ví và ngân hàng dùng chung hạn mức ngày. Phí chuyển khoản được hạch toán riêng, không cộng vào tiền gốc khi xét hạn mức.\nVí dụ, bạn đã chuyển 24 triệu đồng trong ngày. Một lệnh mới 7 triệu đồng thấp hơn trần từng lần nhưng làm tổng ngày thành 31 triệu đồng. Phần hạn mức còn dùng được chỉ là 6 triệu đồng.",
+      "signature": "4a28e78f4ae727dbe88994c82be3da9b97a0e1d8b66423a2a28d199d4d365c46",
+      "ok": true
+    },
+    {
+      "uid": "extra-13",
+      "ms": 4.746,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "extra-14",
+      "ms": 6.776,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "extra-15",
+      "ms": 4106.587,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "qr"
+      ],
+      "answer": "Chọn Quét QR, hướng camera vào mã tại quầy và nhập số tiền nếu ô này còn trống. Kiểm tra tên cửa hàng và số tiền trên màn hình trước khi xác nhận.",
+      "signature": "858ee11afbcaccc4d60193fb8836f8cf0b9ba4d5f0f459ab13c04d8046a06a9f",
+      "ok": false
+    },
+    {
+      "uid": "extra-16",
+      "ms": 9084.81,
+      "engine": "qwen3:1.7b",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "funding#matrix"
+      ],
+      "answer": "Thao tác: Nạp từ ngân hàng liên kết · Hạn mức mỗi ngày: 20.000.000 đồng · Phí mỗi lần thành công: Miễn phí\nThao tác: Rút về tài khoản cùng tên · Hạn mức mỗi ngày: 5.000.000 đồng · Phí mỗi lần thành công: 1.000 đồng\nSố tiền nạp tối thiểu mỗi lệnh là 10.000 đồng. Hạn mức ngày áp dụng trên toàn ví, cộng các tài khoản liên kết và đặt lại lúc 0 giờ theo giờ Việt Nam. Phí rút trừ từ ví ngoài khoản gốc chuyển về ngân hàng.",
+      "signature": "4f194d616df731264fcaadde62e8a17fdf80c444c247a310d3f25be3ee2ae07a",
+      "ok": false
+    },
+    {
+      "uid": "extra-17",
+      "ms": 298.589,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "extra-18",
+      "ms": 11.515,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "extra-19",
+      "ms": 5.387,
+      "engine": "abstain",
+      "direct": false,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [],
+      "answer": "Mình chưa tìm thấy thông tin phù hợp trong tài liệu FinMate.",
+      "signature": "266087af12b413408b847d39d7331646b3586995d80af6f74c88632f332b937d",
+      "ok": true
+    },
+    {
+      "uid": "extra-20",
+      "ms": 83.964,
+      "engine": "extractive",
+      "direct": true,
+      "cache": "miss",
+      "fallback": null,
+      "sources": [
+        "water"
+      ],
+      "answer": "Mở Hóa đơn, chọn Nước rồi chọn nhà cung cấp mẫu. Nhập mã danh bộ để xem kỳ thu và số tiền cần trả.",
+      "signature": "8c6da1f4c4612af7197e4ed5c5eceec0bed2869490cd004c05eb70fe3a0bae42",
+      "ok": false
+    }
+  ]
+}
